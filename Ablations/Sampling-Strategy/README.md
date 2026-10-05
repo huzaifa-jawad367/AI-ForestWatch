@@ -6,6 +6,16 @@ The original saved seed-42 config supplies every training hyperparameter.
 
 ## Run or resume
 
+The active random-only suite uses maximum sampling epochs 480/960/1,920 and
+early-stopping patience 50 **budget epochs**, preserving matched update intervals:
+
+```powershell
+.venv\Scripts\python.exe Ablations\Sampling-Strategy\run.py --output Ablations\Sampling-Strategy\max-sampling-p50 --early-stop 50 --strategies random-32 random-16 random-8
+```
+
+Its live report is `max-sampling-p50/SUMMARY.md`. The earlier baseline suite was
+interrupted at the user's request; its last validation checkpoints remain intact.
+
 From the repository root:
 
 ```powershell

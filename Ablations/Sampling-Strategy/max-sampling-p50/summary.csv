@@ -1,0 +1,5 @@
+strategy,status
+baseline,not scheduled
+random-32,running
+random-16,pending
+random-8,pending

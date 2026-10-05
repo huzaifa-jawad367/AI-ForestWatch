@@ -1,0 +1,54 @@
+{
+  "reference_config": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\saved\\experiments_3seeds\\models\\Landsat8_UNet_MS_v3\\UNet\\unet_ms_s42_complete_2\\config.json",
+  "reference_config_sha256": "81b717ae40c86311ad2a8d1b1feb6f02bf8e518a4af63a9013e92ccdc3792fe7",
+  "branch": "ablations/sampling-strategy",
+  "commit": "416f9ca8e9b7c3746d655e128ef7a64e1c5c78c6",
+  "seed": 42,
+  "crop_size": 128,
+  "batch_size": 32,
+  "dropout": 0.6,
+  "budget_epochs": 60,
+  "early_stop_patience": 50,
+  "source_tile_counts": {
+    "train": 295,
+    "val": 37,
+    "test": 37
+  },
+  "reference_crops_per_budget_epoch": 75520,
+  "updates_per_budget_epoch": 2360,
+  "max_optimizer_steps": 141600,
+  "planned_crop_exposures": 4531200,
+  "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+  "normalization_sha256": "5835d8c93a1904ebe06d81ce00058d5f23bf3f5bc930d717e4168dabf676f0be",
+  "augmentation": "Existing A1: inherited paired horizontal/vertical flips, unchanged",
+  "random_validity": "In bounds, >=1 source pixel labelled 1 or 2; uniform origins without replacement within tile/epoch",
+  "validation_test": "Exact frozen manifest crop coordinates, unchanged",
+  "early_stopping_unit": "budget epochs (matched optimizer-update intervals)",
+  "scheduler_unit": "budget epochs (original CosineAnnealingLR, T_max=60)",
+  "strategies": {
+    "baseline": {
+      "crops_per_tile": 256,
+      "crops_per_sampling_epoch": 75520,
+      "sampling_epochs_per_budget_epoch": 1,
+      "max_sampling_epochs": 60
+    },
+    "random-32": {
+      "crops_per_tile": 32,
+      "crops_per_sampling_epoch": 9440,
+      "sampling_epochs_per_budget_epoch": 8,
+      "max_sampling_epochs": 480
+    },
+    "random-16": {
+      "crops_per_tile": 16,
+      "crops_per_sampling_epoch": 4720,
+      "sampling_epochs_per_budget_epoch": 16,
+      "max_sampling_epochs": 960
+    },
+    "random-8": {
+      "crops_per_tile": 8,
+      "crops_per_sampling_epoch": 2360,
+      "sampling_epochs_per_budget_epoch": 32,
+      "max_sampling_epochs": 1920
+    }
+  }
+}

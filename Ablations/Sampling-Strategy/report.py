@@ -27,6 +27,8 @@ def finite_values(value):
 
 def build_reports(output):
     output = Path(output)
+    suite_path = output / "suite_status.json"
+    selected = set(json.loads(suite_path.read_text()).get("strategies", STRATEGIES)) if suite_path.exists() else set(STRATEGIES)
     rows, histories = [], {}
     for strategy in STRATEGIES:
         status_path = output / "runs" / strategy / "status.json"
@@ -35,7 +37,7 @@ def build_reports(output):
         if len(summaries) > 1:
             raise ValueError(f"Ambiguous results for {strategy}")
         if not summaries:
-            rows.append({"strategy": strategy, "status": status.get("status", "pending")})
+            rows.append({"strategy": strategy, "status": status.get("status", "pending" if strategy in selected else "not scheduled")})
             continue
         summary = json.loads(summaries[0].read_text(encoding="utf-8"))
         best, last = summary.get("best", {}), summary.get("last", {})
