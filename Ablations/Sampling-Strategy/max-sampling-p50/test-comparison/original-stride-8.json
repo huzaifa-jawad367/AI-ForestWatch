@@ -1,0 +1,88 @@
+{
+  "strategy": "original-stride-8",
+  "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\saved\\experiments_3seeds\\models\\Landsat8_UNet_MS_v3\\UNet\\unet_ms_s42_complete_2\\model_best.pth",
+  "checkpoint_sha256": "e2ff2aa9bbbfdb28c03b24d3d367180222bc1322a560228cde4dd39da2e6ff45",
+  "checkpoint_epoch": 1,
+  "checkpoint_rule": "min val_loss",
+  "test_crops": 9472,
+  "test_batches": 296,
+  "loss": 0.09733184494801972,
+  "metrics": {
+    "accuracy": 0.8418265997170208,
+    "f1_score": 0.7440198448220772,
+    "precision": 0.7137174995466833,
+    "recall": 0.777009377009995,
+    "compute_iou": 0.693498305025166
+  },
+  "additional_metrics": {
+    "iou_per_class": {
+      "Non-Forest": 0.7946147624910616,
+      "Forest": 0.5923818475592704
+    },
+    "dice_per_class": {
+      "Non-Forest": 0.885554692961598,
+      "Forest": 0.7440198448220772
+    },
+    "boundary_iou_per_class": {
+      "Non-Forest": 0.09465198785200098,
+      "Forest": 0.10348055344941448
+    },
+    "mean_iou": 0.693498305025166,
+    "mean_dice": 0.8147872688918376,
+    "mean_boundary_iou": 0.09906627065070772,
+    "labelled_pixels": 102841470,
+    "boundary_radius_pixels": [
+      4
+    ]
+  },
+  "confusion_matrix": [
+    [
+      62934550,
+      9482403
+    ],
+    [
+      6784382,
+      23640135
+    ]
+  ],
+  "classification_report": "\n              precision    recall  f1-score   support\n\n  Non-Forest       0.9027    0.8691    0.8856   72416953\n      Forest       0.7137    0.7770    0.7440   30424517\n\n    accuracy                           0.8418  102841470\n   macro avg       0.8082    0.8230    0.8148  102841470\nweighted avg       0.8468    0.8418    0.8437  102841470",
+  "runtime_seconds": 42.17769699999917,
+  "precision": "fp32",
+  "test_loader": {
+    "type": "Landsat8TrainDataLoader",
+    "args": {
+      "data_dir": "Data/train/training_2015_pickled_data_18bands",
+      "data_split_lists_path": "Data/train/temp_split_18bands",
+      "batch_size": 32,
+      "model_input_size": 128,
+      "bands": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "num_classes": 2,
+      "one_hot": true,
+      "split_manifest": "config/protocol_v3/artifacts/small/split.json",
+      "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+      "normalization_path": "config/protocol_v3/artifacts/small/normalization.json",
+      "normalization_sha256": "5835d8c93a1904ebe06d81ce00058d5f23bf3f5bc930d717e4168dabf676f0be",
+      "input_clip": 10.0,
+      "num_workers": 0
+    }
+  }
+}
