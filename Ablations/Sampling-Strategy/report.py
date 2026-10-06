@@ -28,7 +28,8 @@ def finite_values(value):
 def build_reports(output):
     output = Path(output)
     suite_path = output / "suite_status.json"
-    selected = set(json.loads(suite_path.read_text()).get("strategies", STRATEGIES)) if suite_path.exists() else set(STRATEGIES)
+    suite_status = json.loads(suite_path.read_text()) if suite_path.exists() else {}
+    selected = set(suite_status.get("strategies", STRATEGIES))
     rows, histories = [], {}
     for strategy in STRATEGIES:
         status_path = output / "runs" / strategy / "status.json"
@@ -74,8 +75,12 @@ def build_reports(output):
                "best_val_f1_forest", "best_val_iou_forest", "best_val_mean_iou",
                "best_val_boundary_iou_forest", "best_gap_f1_forest", "total_optimizer_steps",
                "crop_exposures", "runtime_seconds"]
+    report_status = suite_status.get("status", "running")
+    status_note = ("Suite interrupted at user request. Random-8 has complete validation through budget epoch 46; its resumable last checkpoint is epoch 46."
+                   if report_status == "interrupted" else
+                   "Live results; pending/running rows are not final conclusions.")
     lines = ["# UNet-MS sampling ablation — seed 42", "",
-             "Live results; pending/running rows are not final conclusions. Best means minimum validation focal loss.", "",
+             f"{status_note} Best means minimum validation focal loss.", "",
              "Budget epoch = one reference epoch's optimizer updates. Loss gap = val − train; F1/IoU gaps = train − val.", "",
              "| " + " | ".join(columns) + " |", "| " + " | ".join("---" for _ in columns) + " |"]
     lines += ["| " + " | ".join(fmt(row.get(k)) for k in columns) + " |" for row in rows]
