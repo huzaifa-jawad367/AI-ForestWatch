@@ -1,4 +1,4 @@
-"""Evaluate both retained models on the supplied historical datamap."""
+"""Evaluate both retained models with stride-8 crops on datamap test sources."""
 import hashlib
 import json
 import pickle
@@ -34,15 +34,29 @@ def main():
     normalization = load_normalization(args['normalization_path'], args['normalization_sha256'],
                                        args['split_manifest_sha256'], args['bands'])
     frozen = [(str((ROOT/Path(p)).resolve()), r, c) for p, r, c in samples]
-    dataset = BaseTrainDataset(sources, None, 128, args['model_input_size'], args['bands'],
+    dataset = BaseTrainDataset(sources, None, 8, args['model_input_size'], args['bands'],
                                args['num_classes'], args['one_hot'], mode='test',
                                transforms=ToTensor(), frozen_samples=frozen,
                                normalization=normalization, input_clip=args['input_clip'])
-    for p, r, c in frozen:
+    crop_size = args['model_input_size']
+    dense = []
+    for p in dict.fromkeys(p for p, _, _ in frozen):
+        _, mask = dataset.cache[p]
+        # Match the existing fixed grid: upper bound excluded, origins 0..120
+        # on a 256x256 tile. Do not add the endpoint at 128.
+        for r in range(0, mask.shape[0] - crop_size, 8):
+            for c in range(0, mask.shape[1] - crop_size, 8):
+                dense.append((p, r, c))
+    if not dense:
+        raise ValueError('No stride-8 test crops')
+    dataset.all_images = dense
+    dataset.total_images = len(dense)
+    for p, r, c in dense:
         image, mask = dataset.cache[p]
-        if r < 0 or c < 0 or r+128 > mask.shape[0] or c+128 > mask.shape[1]:
+        if r < 0 or c < 0 or r+crop_size > mask.shape[0] or c+crop_size > mask.shape[1]:
             raise ValueError(f'Invalid crop: {p}, {r}, {c}')
     loader = DataLoader(dataset, batch_size=32, shuffle=False, num_workers=0)
+    print(f'Stride-8 evaluation: {len(dataset.cache)} source tiles, {len(dataset)} crops, {len(loader)} batches', flush=True)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     manifest = json.loads((ROOT/args['split_manifest']).read_text())
     names = {Path(p).name for p in sources}
@@ -62,7 +76,9 @@ def main():
                       checkpoint_sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
                       checkpoint_rule='min val_loss', datamap=str(map_path),
                       datamap_sha256=hashlib.sha256(map_path.read_bytes()).hexdigest(),
-                      source_tiles=len({p for p,_,_ in frozen}), test_crops=len(dataset),
+                      source_tiles=len(dataset.cache), test_crops=len(dataset), test_batches=len(loader),
+                      sampling=dict(stride=8, crop_size=crop_size, upper_bound_excluded=True,
+                                    coordinates_sha256=hashlib.sha256(json.dumps(dense).encode()).hexdigest()),
                       precision='fp32', training_preprocessing=args,
                       source_filename_overlap_with_training_protocol=overlap,
                       loss=loss, metrics=metrics, additional_metrics=additional,
@@ -84,7 +100,7 @@ def main():
     report_path=output/'RESULTS.md'
     existing=report_path.read_text(encoding='utf-8').split(marker)[0].rstrip()
     lines=['',marker,'',f'Datamap: `{map_path.relative_to(ROOT).as_posix()}`.',
-           f'Exact saved coordinates: {len(dataset)} crops, one top-left 128×128 crop per source tile. Training normalization, derived spectral indices, unknown masking and FP32 are preserved.',
+           f'The datamap supplies the fixed test source tiles. Evaluation uses {len(dataset):,} dense 128×128 crops at stride 8 over {len(dataset.cache)} source tiles, matching the original fixed-grid convention (origins 0, 8, …, 120; endpoint 128 excluded on 256×256 tiles). Training normalization, derived spectral indices, unknown masking and FP32 are preserved.',
            f'Both checkpoints are selected by minimum validation loss (epochs {results[0]["checkpoint_epoch"]} and {results[1]["checkpoint_epoch"]}).','',
            '| Metric | Original stride-8 | Random-16 | Difference (Random-16 - original) |',
            '| --- | ---: | ---: | ---: |']
@@ -92,7 +108,8 @@ def main():
         lines.append(f'| {label} | {a:.6f} | {b:.6f} | {b-a:+.6f} |')
     lines+=['',f'Labelled pixels: {results[0]["additional_metrics"]["labelled_pixels"]:,}.',
             f'Source filename overlap with the original protocol: train {len(overlap["train"])}, validation {len(overlap["val"])}, test {len(overlap["test"])}. Filename checks do not establish geographic independence.',
-            'This table uses a different source collection and crop sampling from the first table; differences between tables cannot be attributed to model changes alone.']
+            'This table replaces the earlier single-crop evaluation. Metrics aggregate overlapping crops rather than stitched source tiles.',
+            'This table uses a different source collection from the first table; both now use the same dense stride-8 sampling.']
     report_path.write_text(existing+'\n'+'\n'.join(lines)+'\n',encoding='utf-8')
 
 

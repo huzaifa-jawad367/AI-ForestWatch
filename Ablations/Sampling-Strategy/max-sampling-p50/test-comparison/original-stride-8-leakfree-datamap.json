@@ -7,7 +7,14 @@
   "datamap": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\temp_split_seed42_leakfree\\test_datamap.pkl",
   "datamap_sha256": "78190fb21286c7faf6667c2242ed3aab4d57fcbb4d4a1c3d53ebb0367a2db859",
   "source_tiles": 117,
-  "test_crops": 117,
+  "test_crops": 29952,
+  "test_batches": 936,
+  "sampling": {
+    "stride": 8,
+    "crop_size": 128,
+    "upper_bound_excluded": true,
+    "coordinates_sha256": "677d52566af757518e2b8a1ddcf609927ff8fb2c9bd50d64786f6ee7dfeb90f2"
+  },
   "precision": "fp32",
   "training_preprocessing": {
     "data_dir": "Data/train/training_2015_pickled_data_18bands",
@@ -66,44 +73,44 @@
       "kohistan_2015_60.pkl"
     ]
   },
-  "loss": 0.10518422649493597,
+  "loss": 0.11282874072788082,
   "metrics": {
-    "accuracy": 0.8070163592099426,
-    "f1_score": 0.6784414591418976,
-    "precision": 0.6472805762038876,
-    "recall": 0.7127543290593511,
-    "compute_iou": 0.6355248296943938
+    "accuracy": 0.7894774144792678,
+    "f1_score": 0.6550629692624208,
+    "precision": 0.6269684379885581,
+    "recall": 0.6857934567155333,
+    "compute_iou": 0.6119691284171986
   },
   "additional_metrics": {
     "iou_per_class": {
-      "Non-Forest": 0.7576849932262294,
-      "Forest": 0.5133646661625584
+      "Non-Forest": 0.7368797891950786,
+      "Forest": 0.48705846763931876
     },
     "dice_per_class": {
-      "Non-Forest": 0.8621396850359394,
-      "Forest": 0.6784414591418976
+      "Non-Forest": 0.848509832147417,
+      "Forest": 0.6550629692624207
     },
     "boundary_iou_per_class": {
-      "Non-Forest": 0.08640426845049673,
-      "Forest": 0.09519284595373956
+      "Non-Forest": 0.09102919416629947,
+      "Forest": 0.09585181508983238
     },
-    "mean_iou": 0.6355248296943938,
-    "mean_dice": 0.7702905720889185,
-    "mean_boundary_iou": 0.09079855720211814,
-    "labelled_pixels": 1377267,
+    "mean_iou": 0.6119691284171986,
+    "mean_dice": 0.7517864007049189,
+    "mean_boundary_iou": 0.09344050462806593,
+    "labelled_pixels": 356923628,
     "boundary_radius_pixels": [
       4
     ]
   },
   "confusion_matrix": [
     [
-      831088,
-      152791
+      210434252,
+      42450922
     ],
     [
-      112999,
-      280389
+      32689563,
+      71348891
     ]
   ],
-  "classification_report": "\n              precision    recall  f1-score   support\n\n  Non-Forest       0.8803    0.8447    0.8621     983879\n      Forest       0.6473    0.7128    0.6784     393388\n\n    accuracy                           0.8070    1377267\n   macro avg       0.7638    0.7787    0.7703    1377267\nweighted avg       0.8137    0.8070    0.8097    1377267"
+  "classification_report": "\n              precision    recall  f1-score   support\n\n  Non-Forest       0.8655    0.8321    0.8485  252885174\n      Forest       0.6270    0.6858    0.6551  104038454\n\n    accuracy                           0.7895  356923628\n   macro avg       0.7463    0.7590    0.7518  356923628\nweighted avg       0.7960    0.7895    0.7921  356923628"
 }

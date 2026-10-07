@@ -22,21 +22,22 @@ The peak-validation-F1 epoch is not the retained model_best checkpoint.
 ## Additional test: seed42 leakfree datamap
 
 Datamap: `Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/test_datamap.pkl`.
-Exact saved coordinates: 117 crops, one top-left 128×128 crop per source tile. Training normalization, derived spectral indices, unknown masking and FP32 are preserved.
+The datamap supplies the fixed test source tiles. Evaluation uses 29,952 dense 128×128 crops at stride 8 over 117 source tiles, matching the original fixed-grid convention (origins 0, 8, …, 120; endpoint 128 excluded on 256×256 tiles). Training normalization, derived spectral indices, unknown masking and FP32 are preserved.
 Both checkpoints are selected by minimum validation loss (epochs 1 and 1).
 
 | Metric | Original stride-8 | Random-16 | Difference (Random-16 - original) |
 | --- | ---: | ---: | ---: |
-| Focal loss | 0.105184 | 0.104239 | -0.000945 |
-| Accuracy | 0.807016 | 0.813552 | +0.006535 |
-| Forest precision | 0.647281 | 0.666175 | +0.018895 |
-| Forest recall | 0.712754 | 0.696015 | -0.016739 |
-| Forest F1 / Dice | 0.678441 | 0.680768 | +0.002327 |
-| Forest IoU | 0.513365 | 0.516034 | +0.002669 |
-| mIoU | 0.635525 | 0.641661 | +0.006136 |
-| Forest Boundary IoU | 0.095193 | 0.094194 | -0.000999 |
-| Mean Boundary IoU | 0.090799 | 0.091754 | +0.000956 |
+| Focal loss | 0.112829 | 0.111321 | -0.001508 |
+| Accuracy | 0.789477 | 0.795423 | +0.005945 |
+| Forest precision | 0.626968 | 0.643340 | +0.016372 |
+| Forest recall | 0.685793 | 0.669100 | -0.016694 |
+| Forest F1 / Dice | 0.655063 | 0.655967 | +0.000904 |
+| Forest IoU | 0.487058 | 0.488059 | +0.001001 |
+| mIoU | 0.611969 | 0.616958 | +0.004989 |
+| Forest Boundary IoU | 0.095852 | 0.099065 | +0.003213 |
+| Mean Boundary IoU | 0.093441 | 0.095565 | +0.002125 |
 
-Labelled pixels: 1,377,267.
+Labelled pixels: 356,923,628.
 Source filename overlap with the original protocol: train 0, validation 0, test 17. Filename checks do not establish geographic independence.
-This table uses a different source collection and crop sampling from the first table; differences between tables cannot be attributed to model changes alone.
+This table replaces the earlier single-crop evaluation. Metrics aggregate overlapping crops rather than stitched source tiles.
+This table uses a different source collection from the first table; both now use the same dense stride-8 sampling.
