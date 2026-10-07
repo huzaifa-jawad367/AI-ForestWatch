@@ -47,3 +47,23 @@ This table uses a different source collection from the first table; both now use
 Checkpoint: `Data/models/model_69_topologyENC_4_DEC_4_lr1e-06_bands18.pt`. Weights load strictly into the 18-band ENC_4_DEC_4 UNet with two output classes.
 Model 69 uses raw bands and spectral indices, as in the historical loader; the two v3 models use their fitted training normalization. All three use identical stride-8 crop coordinates within each table, FP32, masked unknown labels, and the same global metrics and corrected focal loss.
 This weights-only file contains no epoch, training config, split, or checkpoint-selection metadata. The filename does not verify the training epoch. Its results cannot establish performance on independent held-out data because its original training split is unknown.
+
+## Non-overlapping full-tile test
+
+The same 117 source tiles from `Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/test_datamap.pkl` are each divided into four disjoint 128×128 quadrants: origins (0,0), (0,128), (128,0), (128,128). Total: 468 crops, covering all 256×256 pixels in every tile.
+Original stride-8 and Random-16 use their fitted v3 normalization. Model 69 uses raw inputs from its historical loader; its original training split is unknown. All use the same crop coordinates, FP32 evaluation, masked unknown labels, and aggregate metric implementation.
+
+| Metric | Original stride-8 | Random-16 | Model 69 (.pt) |
+| --- | ---: | ---: | ---: |
+| Focal loss ↓ | 0.111119 | 0.109361 | 0.197539 |
+| Accuracy | 0.801188 | 0.806761 | 0.809672 |
+| Forest precision | 0.644794 | 0.661676 | 0.708301 |
+| Forest recall | 0.701363 | 0.683870 | 0.585253 |
+| Forest F1 / Dice | 0.671890 | 0.672590 | 0.640925 |
+| Forest IoU | 0.505899 | 0.506694 | 0.471589 |
+| mIoU | 0.628137 | 0.632801 | 0.621158 |
+| Forest Boundary IoU | 0.092813 | 0.094315 | 0.103610 |
+| Mean Boundary IoU | 0.090071 | 0.090474 | 0.098535 |
+
+Labelled pixels: 5,633,002. Metrics aggregate the four separate crops per tile; crop-edge pixels are excluded from Boundary IoU per the shared metric implementation.
+Because this uses non-overlapping quadrants, it differs from the dense stride-8 tables above. Model 69 results are descriptive; its checkpoint has no training provenance, so data leakage cannot be ruled out.
