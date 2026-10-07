@@ -1,0 +1,55 @@
+{
+  "model": "model_69_topologyENC_4_DEC_4_lr1e-06_bands18.pt",
+  "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\models\\model_69_topologyENC_4_DEC_4_lr1e-06_bands18.pt",
+  "checkpoint_sha256": "0f7d4353e1507e93ee8b835c0da4a734c99288a4abdf43164369adf5be3aecd8",
+  "checkpoint_epoch": null,
+  "original_training_split": "unknown",
+  "preprocessing": "Raw 18 bands/indices; float32, no standardization or clipping, matching historical loader",
+  "preprocessing_evidence": "old code/dataset.py: get_dataloaders_generated_data and toTensor",
+  "loss_function": "Corrected focal loss evaluated on logits; unknown labels masked",
+  "test_set": "small",
+  "test_crops": 9472,
+  "test_batches": 296,
+  "precision": "fp32",
+  "crop_coordinates_sha256": "d60af2c783d4f5776e0aae0de6847892c9e6ba499c94be3d7dcd6b0f010da68c",
+  "loss": 0.15606240275854547,
+  "metrics": {
+    "accuracy": 0.8371424581931783,
+    "f1_score": 0.7227880084729484,
+    "precision": 0.7279853257287591,
+    "recall": 0.7176643757401309,
+    "compute_iou": 0.6795782999628235
+  },
+  "additional_metrics": {
+    "iou_per_class": {
+      "Non-Forest": 0.793245840186558,
+      "Forest": 0.5659107597390889
+    },
+    "dice_per_class": {
+      "Non-Forest": 0.8847039512485736,
+      "Forest": 0.7227880084729484
+    },
+    "boundary_iou_per_class": {
+      "Non-Forest": 0.09630628688323213,
+      "Forest": 0.09955291467681726
+    },
+    "mean_iou": 0.6795782999628235,
+    "mean_dice": 0.803745979860761,
+    "mean_boundary_iou": 0.09792960078002469,
+    "labelled_pixels": 102841470,
+    "boundary_radius_pixels": [
+      4
+    ]
+  },
+  "confusion_matrix": [
+    [
+      64258369,
+      8158584
+    ],
+    [
+      8589925,
+      21834592
+    ]
+  ],
+  "classification_report": "\n              precision    recall  f1-score   support\n\n  Non-Forest       0.8821    0.8873    0.8847   72416953\n      Forest       0.7280    0.7177    0.7228   30424517\n\n    accuracy                           0.8371  102841470\n   macro avg       0.8050    0.8025    0.8037  102841470\nweighted avg       0.8365    0.8371    0.8368  102841470"
+}
