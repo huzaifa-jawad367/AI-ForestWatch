@@ -1,0 +1,4 @@
+job,status,lr,best_epoch,best_step,val_loss,val_common_unweighted_focal_loss,val_precision_forest,val_recall_forest,val_f1_forest,val_iou_forest,val_mean_iou,val_precision_non_forest,val_recall_non_forest,val_f1_non_forest,val_iou_non_forest,gap_f1_forest,gap_loss,total_steps,runtime_seconds
+lr-3e-4,running,0.0003,,,,,,,,,,,,,,,,,
+lr-1e-4,pending,0.0001,,,,,,,,,,,,,,,,,
+lr-5e-5,pending,5e-05,,,,,,,,,,,,,,,,,

@@ -1,0 +1,25 @@
+{
+  "unique_valid_training_pixels": [
+    10282514,
+    4008973
+  ],
+  "class_order": [
+    "non_forest",
+    "forest"
+  ],
+  "frequencies": [
+    0.7194852432080721,
+    0.28051475679192794
+  ],
+  "W0": [
+    10.0,
+    10.0
+  ],
+  "W1": [
+    10.0,
+    16.015226643744583
+  ],
+  "formula": "alpha_c proportional to 1/sqrt(f_c), normalized so alpha_non_forest=10",
+  "counting": "Each frozen training source tile counted once, full tile, labels 1 and 2 only",
+  "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1"
+}

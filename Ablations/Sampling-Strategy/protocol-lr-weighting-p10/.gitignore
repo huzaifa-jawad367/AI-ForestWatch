@@ -1,0 +1,6 @@
+jobs/
+suite_status.json
+suite-console.txt
+suite-error.txt
+*.png
+__pycache__/

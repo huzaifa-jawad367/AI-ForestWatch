@@ -1,0 +1,51 @@
+{
+  "reference": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\saved\\experiments_3seeds\\models\\Landsat8_UNet_MS_v3\\UNet\\unet_ms_s42_complete_2\\config.json",
+  "reference_sha256": "81b717ae40c86311ad2a8d1b1feb6f02bf8e518a4af63a9013e92ccdc3792fe7",
+  "branch": "ablations/sampling-strategy",
+  "seed": 42,
+  "max_epochs": 60,
+  "patience": 10,
+  "sampling": "fixed dense stride-8 grid, 256 crops/tile",
+  "augmentation": "Existing A1 paired flips",
+  "updates_per_epoch": 2360,
+  "max_optimizer_steps": 141600,
+  "class_weights": {
+    "unique_valid_training_pixels": [
+      10282514,
+      4008973
+    ],
+    "class_order": [
+      "non_forest",
+      "forest"
+    ],
+    "frequencies": [
+      0.7194852432080721,
+      0.28051475679192794
+    ],
+    "W0": [
+      10.0,
+      10.0
+    ],
+    "W1": [
+      10.0,
+      16.015226643744583
+    ],
+    "formula": "alpha_c proportional to 1/sqrt(f_c), normalized so alpha_non_forest=10",
+    "counting": "Each frozen training source tile counted once, full tile, labels 1 and 2 only",
+    "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1"
+  },
+  "queue": [
+    "lr-3e-4",
+    "lr-1e-4",
+    "lr-5e-5",
+    "select-lr",
+    "weighting-W0 (reuse selected LR run)",
+    "weighting-W1",
+    "freeze-recipe",
+    "test-all-candidates"
+  ],
+  "lr_selection": "Lowest minimum validation focal loss (W0); ties by higher Forest F1 at that loss-selected checkpoint",
+  "weight_selection": "Higher validation Forest F1 at each objective-loss-selected checkpoint; ties by higher mIoU then lower common unweighted validation focal loss; exact ties retain W0",
+  "interpretation": "Single-seed exploratory margins; later best epoch alone is not an improvement",
+  "test_policy": "No test evaluation before LR and weighting decisions are frozen; tests never enter selection"
+}
