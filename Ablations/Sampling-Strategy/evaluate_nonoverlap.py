@@ -18,6 +18,8 @@ import model.model as architectures
 from utils.training_protocol import load_normalization, load_checkpoint
 
 
+from Docs.document_paths import source_path
+
 def raw_tensor(array):
     return ToTensor()(array).float()
 
@@ -33,7 +35,7 @@ def main():
         ('Original stride-8', 'original-stride-8', ROOT/'saved/experiments_3seeds/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42_complete_2'),
         ('Random-16', 'random-16', ROOT/'Ablations/Sampling-Strategy/max-sampling-p50/runs/random-16/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42'),
     ]
-    configs = [json.loads((folder/'config.json').read_text()) for _,_,folder in runs]
+    configs = [json.loads((source_path(folder/'config.json')).read_text()) for _,_,folder in runs]
     for config in configs:
         config['train_data_loader']['args'].setdefault('num_workers',0)
     args = configs[0]['train_data_loader']['args']
@@ -102,7 +104,7 @@ def main():
                 a['iou_per_class']['Forest'],a['mean_iou'],a['boundary_iou_per_class']['Forest'],a['mean_boundary_iou']]
     vals=list(map(metric_values,results))
     path=output/'RESULTS.md'
-    text=path.read_text(encoding='utf-8').split('## Non-overlapping full-tile test')[0].rstrip()
+    text=source_path(path).read_text(encoding='utf-8').split('## Non-overlapping full-tile test')[0].rstrip()
     lines=['','## Non-overlapping full-tile test','',
            f'The same 117 source tiles from `{map_path.relative_to(ROOT).as_posix()}` are each divided into four disjoint 128×128 quadrants: origins (0,0), (0,128), (128,0), (128,128). Total: 468 crops, covering all 256×256 pixels in every tile.',
            'Original stride-8 and Random-16 use their fitted v3 normalization. Model 69 uses raw inputs from its historical loader; its original training split is unknown. All use the same crop coordinates, FP32 evaluation, masked unknown labels, and aggregate metric implementation.','',

@@ -17,6 +17,8 @@ import model.model as architectures
 import model.loss as losses
 
 
+from Docs.document_paths import source_path
+
 def raw_tensor(array):
     return ToTensor()(array).float()
 
@@ -31,7 +33,7 @@ def metric_values(result):
 def main():
     output = ROOT/'Ablations/Sampling-Strategy/max-sampling-p50/test-comparison'
     checkpoint = ROOT/'Data/models/model_69_topologyENC_4_DEC_4_lr1e-06_bands18.pt'
-    config = json.loads((ROOT/'saved/experiments_3seeds/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42_complete_2/config.json').read_text())
+    config = json.loads((source_path(ROOT/'saved/experiments_3seeds/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42_complete_2/config.json')).read_text())
     args = config['train_data_loader']['args']
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     model = architectures.UNet(**config['arch']['args'])
@@ -58,7 +60,7 @@ def main():
         loss, metrics, report, confusion, additional, _, _ = evaluation.evaluate(
             model, loader, losses.focal_loss2d, [], device, use_amp=False,
             unknown_label=0, ignore_index=-100, boundary_dilation_ratio=0.02)
-        existing = json.loads((output/existing_name).read_text())
+        existing = json.loads((source_path(output/existing_name)).read_text())
         if additional['labelled_pixels'] != existing['additional_metrics']['labelled_pixels']:
             raise ValueError('Labelled pixel counts differ from existing table')
         if len(loader.dataset) != existing['test_crops']:
@@ -77,7 +79,7 @@ def main():
         results.append(result)
         print(json.dumps(result,indent=2),flush=True)
     path = output/'RESULTS.md'
-    text = path.read_text(encoding='utf-8')
+    text = source_path(path).read_text(encoding='utf-8')
     text = text.replace('Both retained checkpoints selected by minimum validation loss (epoch 1).',
                         'Original stride-8 and Random-16 checkpoints selected by minimum validation loss (epoch 1).')
     text = text.replace('Both checkpoints are selected by minimum validation loss (epochs 1 and 1).',

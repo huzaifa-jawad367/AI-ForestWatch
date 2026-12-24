@@ -74,6 +74,7 @@ class EpochCropSampler(Sampler):
         self.plan = []
         self.order = []
         self.cursor = 0
+        self.exposures = {path: 0 for path in self.paths}
 
     def _next_epoch(self):
         self.sampling_epoch += 1
@@ -103,6 +104,7 @@ class EpochCropSampler(Sampler):
                 self._next_epoch()
             coordinate = self.plan[self.order[self.cursor]]
             self.cursor += 1
+            self.exposures[coordinate[0]] += 1
             yield coordinate
 
     def __len__(self):
@@ -117,7 +119,8 @@ class EpochCropSampler(Sampler):
     def state_dict(self):
         return {"strategy": self.strategy, "seed": self.seed,
                 "sampling_epoch": self.sampling_epoch, "plan": self.plan,
-                "order": self.order, "cursor": self.cursor}
+                "order": self.order, "cursor": self.cursor,
+                "exposures": self.exposures}
 
     def load_state_dict(self, state):
         if state["strategy"] != self.strategy or state["seed"] != self.seed:
@@ -126,6 +129,8 @@ class EpochCropSampler(Sampler):
         self.plan = [tuple(row) for row in state["plan"]]
         self.order = state["order"]
         self.cursor = state["cursor"]
+        self.exposures = {str(k): int(v) for k, v in state.get(
+            "exposures", {path: 0 for path in self.paths}).items()}
 
 
 def make_loader(original_loader, strategy, seed, history=None):
@@ -141,4 +146,5 @@ def make_loader(original_loader, strategy, seed, history=None):
                         num_workers=0, pin_memory=original_loader.pin_memory)
     loader.n_samples = reference_crops
     loader.crop_sampler = sampler
+    loader.exposure_tracker = sampler
     return loader
