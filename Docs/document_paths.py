@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parent.parent
 
 @lru_cache(maxsize=1)
 def _sources():
-    manifest = json.loads((ROOT/'Docs/document_manifest.json').read_text(encoding='utf-8'))
+    manifest_path = ROOT / 'Docs/document_manifest.json'
+    if not manifest_path.is_file():
+        return {}
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
     return {str((ROOT/r['source']).resolve()).casefold(): ROOT/r['source_archive']
         for r in manifest['documents']}
 

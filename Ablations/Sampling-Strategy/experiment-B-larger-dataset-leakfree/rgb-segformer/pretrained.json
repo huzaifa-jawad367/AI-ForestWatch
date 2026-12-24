@@ -1,0 +1,9 @@
+{
+  "model": "nvidia/mit-b3",
+  "revision": "0e0522cf0515903a0d35abc5adc9df78a25fde7c",
+  "snapshot_path": "~/.cache/huggingface/hub/models--nvidia--mit-b3/snapshots/0e0522cf0515903a0d35abc5adc9df78a25fde7c",
+  "files": {
+    "config.json": "7a10fb664fa9f10a32361cb7191298e977b3f80a259b65682d2854c15bfc3345",
+    "pytorch_model.bin": "5670aa22de1b1848b1d715cc97d8fef77761701dedc8b3d3e44525fd71012896"
+  }
+}

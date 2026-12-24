@@ -119,7 +119,7 @@ def validate_training_config(config, verify_content=True):
     if (trainer.get('amp') is not False or trainer.get('precision', 'fp32') != 'fp32'
             or trainer.get('mask_unknown_labels') is not True
             or trainer.get('monitor') != 'min val_loss'
-            # or trainer.get('early_stop') != 10
+            or trainer.get('early_stop') != 10
             or trainer.get('grad_clip_max_norm') != 0.5
             or trainer.get('unknown_label', 0) != 0 or trainer.get('ignore_index', -100) != -100):
         raise ValueError('v3 requires strict FP32, unknown masking, min val_loss monitoring, '

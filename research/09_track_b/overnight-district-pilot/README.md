@@ -26,3 +26,27 @@ Launch from the repository root with .venv/Scripts/python.exe -u research/09_tra
 ## Overnight handoff
 
 The first launch exposed the Random-16 wrapper's requirement for a dense reference index. The pilot now constructs that index in memory for the wrapper, which then replaces it with fresh random crops. The failed startup logs are retained. A second serial pass is already scheduled to retry any failed job after the current pass exits, reusing completed outputs and available last checkpoints. A Windows execution-state request keeps the machine awake while the primary or retry queue is active.
+
+## Testing the paper workflow
+
+Run these checks from the repository root using the project Python environment.
+
+```powershell
+python "Ablations/Sampling-Strategy/checks.py"
+python research/09_track_b/overnight-district-pilot/check_stitching.py
+```
+
+The first command exercises synthetic CPU training, crop sampling, early stopping,
+and checkpoint resume. The second checks the real stride-8 stitching and scoring
+functions using a synthetic 256-pixel tile. Neither command downloads model weights.
+
+For a dataset-backed check, install the data at the paths recorded in the frozen
+manifests, then run one of the pilot smoke jobs. SegFormer also requires the pinned
+Hugging Face snapshot recorded in the Experiment B pretrained metadata.
+
+```powershell
+python research/09_track_b/overnight-district-pilot/run_queue.py smoke karak UNet
+```
+
+Use a workspace with the original checkpoint and prediction artifacts for replaying
+the completed evaluation and calibration analyses.

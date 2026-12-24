@@ -39,7 +39,7 @@ def modules():
     def segformer(**kwargs):
         pretrained = q.read(q.BASE / "rgb-segformer/pretrained.json")
         assert kwargs["base_model"] == pretrained["model"]
-        kwargs["base_model"] = pretrained["snapshot_path"]
+        kwargs["base_model"] = str(Path(pretrained["snapshot_path"]).expanduser())
         return CustomSegformer(**kwargs)
 
     b.module_arch.UNetMFF = mff
