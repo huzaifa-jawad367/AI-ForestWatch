@@ -1,0 +1,11 @@
+# Checkpoint and source inventory
+
+27 eligible checkpoint artifacts; 1162 source tiles. Gate A passed for all included models; see preflight.json.
+
+Source label mapping verified in utils/labels.py, model/segmentation_metrics.py and base/datagen.py: raw 0 ignored, raw 1 nonforest, raw 2 forest. Softmax channel 1 is forest. This is annotation semantics, not independent validation of annotation correctness.
+
+Checkpoint and source hashes are in inventory.csv and source_inventory.csv. Partial runs are explicitly marked. Models use their own frozen normalization and channels. Model 69 remains eligible with unknown training membership and uncertain historical preprocessing, using the previously validated raw-input path.
+
+Gate A passed: every included model strictly loads, produces finite normalized probabilities, and reconstructs the same source labels and pixel coordinates. See preflight.json.
+
+Gate A passed: every included model strictly loads, produces finite normalized probabilities, and reconstructs the same source labels and pixel coordinates. See preflight.json.

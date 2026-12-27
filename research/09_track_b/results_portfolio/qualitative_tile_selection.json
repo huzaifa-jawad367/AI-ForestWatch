@@ -1,0 +1,16 @@
+[
+  {
+    "run": "karak-unet-ms-s42",
+    "source": "karak_2015_65.pkl",
+    "forest_fraction": 0.04825339981167899,
+    "transferred_threshold": 0.5934419631958008,
+    "ceiling_threshold": 0.4967708885669708
+  },
+  {
+    "run": "hangu-unet-ms-s42",
+    "source": "hangu_2015_23.pkl",
+    "forest_fraction": 0.01929505869422522,
+    "transferred_threshold": 0.6206396222114563,
+    "ceiling_threshold": 0.5782157182693481
+  }
+]

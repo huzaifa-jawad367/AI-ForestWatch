@@ -1,0 +1,3 @@
+run_id,global_step,budget_epoch,epoch,learning_rate,batch_loss_weighted_focal,batch_common_unweighted_focal,preclip_grad_norm,clip_threshold,clipped,crops_this_step,crops_seen,source_exposures_cumulative,unique_training_sources_seen,data_loader_wait_seconds,step_wall_seconds,elapsed_seconds,scheduler_epoch_position
+unet-rgb-s42,1,0.002150537634408602,1,0.0003,0.16556093096733093,0.14573281329403248,0.9411259293556213,0.5,True,32,32,32,32,0.09586440000566654,0.16684499999973923,0.3581467000039993,0
+unet-rgb-s42,2,0.004301075268817204,1,0.0003,0.1525551825761795,0.1326446839961036,0.3922826051712036,0.5,False,32,64,64,64,0.07592050000675954,0.15438139998877887,3.852232000004733,0

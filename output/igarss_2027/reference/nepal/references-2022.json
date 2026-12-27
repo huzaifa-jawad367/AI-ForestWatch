@@ -1,0 +1,247 @@
+{
+  "districts": [
+    {
+      "country": "NP",
+      "district": "achham",
+      "year": 2022,
+      "boundary": "achham-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "baitadi",
+      "year": 2022,
+      "boundary": "baitadi-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "bajhang",
+      "year": 2022,
+      "boundary": "bajhang-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "bajura",
+      "year": 2022,
+      "boundary": "bajura-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "dadeldhura",
+      "year": 2022,
+      "boundary": "dadeldhura-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "darchula",
+      "year": 2022,
+      "boundary": "darchula-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "doti",
+      "year": 2022,
+      "boundary": "doti-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "kailali",
+      "year": 2022,
+      "boundary": "kailali-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    },
+    {
+      "country": "NP",
+      "district": "kanchanpur",
+      "year": 2022,
+      "boundary": "kanchanpur-geoboundaries.geojson",
+      "label": "nlcms_2022.tif",
+      "reference": "FRTC/ICIMOD Nepal NLCMS 2022, DOI 10.26066/RDS.1972729; user-supplied ZIP",
+      "verified_by": "Archive metadata, raster CRS and nodata, supplied class legend",
+      "forest_code": 4,
+      "other_wooded_code": 11,
+      "nonforest_codes": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "ignore_codes": [
+        0,
+        15
+      ]
+    }
+  ]
+}

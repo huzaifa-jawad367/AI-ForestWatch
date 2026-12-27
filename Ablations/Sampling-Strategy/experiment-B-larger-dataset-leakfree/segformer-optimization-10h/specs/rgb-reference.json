@@ -1,0 +1,14 @@
+{
+  "modality": "RGB",
+  "encoder_lr": 6e-05,
+  "head_mult": 1.0,
+  "weight_decay": 0.01,
+  "no_decay_norm_bias": false,
+  "warmup": 0.05,
+  "gamma": 2.0,
+  "forest_weight": 16.015226643744583,
+  "input_norm": "dataset",
+  "augmentation": "A1",
+  "grad_clip": 0.5,
+  "ms_input_init": "random"
+}

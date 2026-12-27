@@ -1,0 +1,22 @@
+{
+  "modality": "MS",
+  "models": 10,
+  "validation_sources": 116,
+  "common_fn": 201613,
+  "common_fp": 353133,
+  "common_error_fraction_valid": 0.09719225792164224,
+  "common_error_fraction_any_error": 0.365801244029929,
+  "common_error_within_3px_boundary": 0.5785206202478251,
+  "models_included": [
+    "unet-mff-se-ms-s123",
+    "unet-mff-se-ms-s2024",
+    "unet-mff-se-ms-s42",
+    "unet-se-ms-s123",
+    "unet-se-ms-s2024",
+    "unet-se-ms-s42",
+    "vanilla-unet-ms-s123",
+    "vanilla-unet-ms-s2024",
+    "vanilla-unet-ms-s42",
+    "segformerb3-ms-s42"
+  ]
+}

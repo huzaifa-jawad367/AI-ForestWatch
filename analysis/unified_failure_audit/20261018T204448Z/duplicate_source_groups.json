@@ -1,0 +1,5 @@
+{
+  "identical_image_mask_groups": [],
+  "definition": "identical full original image-array dtype, shape and bytes plus encoded mask; file hashes separately inventoried",
+  "source_ids_unique": true
+}

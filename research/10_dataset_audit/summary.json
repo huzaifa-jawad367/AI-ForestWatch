@@ -1,0 +1,66 @@
+{
+  "sources": 1162,
+  "districts": [
+    "abbottabad",
+    "battagram",
+    "buner",
+    "chitral",
+    "hangu",
+    "haripur",
+    "karak",
+    "kohat",
+    "kohistan",
+    "lower_dir",
+    "malakand",
+    "mansehra",
+    "nowshehra",
+    "shangla",
+    "swat",
+    "tor_ghar",
+    "upper_dir"
+  ],
+  "filename_years": [
+    "2015"
+  ],
+  "exact_duplicate_groups": {
+    "sha256": [],
+    "image_sha256": [],
+    "mask_sha256": [
+      {
+        "sources": [
+          "chitral_2015_15.pkl",
+          "kohistan_2015_11.pkl",
+          "kohistan_2015_150.pkl",
+          "kohistan_2015_153.pkl",
+          "kohistan_2015_85.pkl",
+          "swat_2015_15.pkl",
+          "swat_2015_16.pkl",
+          "swat_2015_17.pkl",
+          "swat_2015_23.pkl",
+          "swat_2015_25.pkl",
+          "swat_2015_26.pkl",
+          "swat_2015_32.pkl",
+          "swat_2015_55.pkl",
+          "swat_2015_56.pkl",
+          "swat_2015_9.pkl"
+        ],
+        "cross_roles": [
+          "kohistan:test/train",
+          "kohistan:train/test",
+          "temp_split_seed42:train/val;karak:val/calibration;hangu:val/calibration;kohistan:test/calibration",
+          "temp_split_seed42_leakfree:train/val;karak:train/val;hangu:train/val",
+          "temp_split_seed42_leakfree:train/val;karak:train/val;hangu:train/val;kohistan:train/test",
+          "temp_split_seed42_leakfree:train/val;temp_split_seed42:train/val;karak:train/calibration;hangu:train/calibration;kohistan:test/calibration",
+          "temp_split_seed42_leakfree:train/val;temp_split_seed42:train/val;karak:train/calibration;hangu:train/calibration;kohistan:train/calibration",
+          "temp_split_seed42_leakfree:val/train;karak:val/train;hangu:val/train;kohistan:test/train",
+          "temp_split_seed42_leakfree:val/train;temp_split_seed42:val/train;karak:calibration/train;hangu:calibration/train;kohistan:calibration/train"
+        ]
+      }
+    ]
+  },
+  "aligned_candidates": 2,
+  "shift_hits": 0,
+  "shift_cross_role_hits": 0,
+  "unique_anchors": 228874,
+  "translations_verified": 1
+}

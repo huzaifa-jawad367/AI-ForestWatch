@@ -1,0 +1,12 @@
+{
+  "unet": {
+    "batch": 8,
+    "loss": 1.2764787673950195,
+    "finite": true
+  },
+  "prithvi": {
+    "batch": 8,
+    "loss": 1.2957323789596558,
+    "finite": true
+  }
+}

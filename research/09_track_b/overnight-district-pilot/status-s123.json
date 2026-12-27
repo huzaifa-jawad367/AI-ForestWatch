@@ -1,0 +1,68 @@
+{
+  "stage": "finished",
+  "pid": 11044,
+  "started_utc": "2026-12-17T21:26:48.402577+00:00",
+  "jobs": [
+    {
+      "district": "karak",
+      "architecture": "UNet",
+      "run_id": "karak-unet-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-17T21:26:48.404340+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T22:32:40.980052+00:00",
+      "runtime_seconds": 3952.57
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetSE",
+      "run_id": "karak-unetse-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-17T22:32:41.043319+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T23:20:26.659717+00:00",
+      "runtime_seconds": 2865.62
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNet",
+      "run_id": "hangu-unet-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-17T23:20:26.679330+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-18T00:13:19.415698+00:00",
+      "runtime_seconds": 3173.17
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetSE",
+      "run_id": "hangu-unetse-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-18T00:13:19.422324+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-18T00:56:01.428364+00:00",
+      "runtime_seconds": 2562.25
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNet",
+      "run_id": "kohistan-unet-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-18T00:56:01.434635+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-18T01:36:31.087733+00:00",
+      "runtime_seconds": 2429.76
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetSE",
+      "run_id": "kohistan-unetse-ms-s123",
+      "state": "completed",
+      "started_utc": "2026-12-18T01:36:31.094883+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-18T02:24:38.775270+00:00",
+      "runtime_seconds": 2887.73
+    }
+  ],
+  "ended_utc": "2026-12-18T02:24:38.782343+00:00"
+}

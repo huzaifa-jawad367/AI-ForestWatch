@@ -1,0 +1,84 @@
+{
+  "status": "completed",
+  "architecture": "ResearchUNet",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 9.532397599999967,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.1719735040516883,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive-followups\\smokes\\se-only-s42\\artifacts\\models\\PairedDepth60_Followups\\ResearchUNet\\se-only-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "22fbc306d6e375b020a6033131778ec23a609288a63e37f9a4220453a59f028e"
+    },
+    "best_val_forest_iou": {
+      "value": 0.3984750389277992,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive-followups\\smokes\\se-only-s42\\artifacts\\models\\PairedDepth60_Followups\\ResearchUNet\\se-only-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "4a21ecfdeef5d593e855805cb9c699c3f1efa1fe3524b054fbbf9dd3487114d8"
+    },
+    "best_val_miou": {
+      "value": 0.48450309600872643,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive-followups\\smokes\\se-only-s42\\artifacts\\models\\PairedDepth60_Followups\\ResearchUNet\\se-only-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "aceed343f9f461945fa0eac8a46f4b1f4424209673f4ddae47b7121d739f4689"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive-followups\\smokes\\se-only-s42\\artifacts\\models\\PairedDepth60_Followups\\ResearchUNet\\se-only-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping_enabled": false,
+  "early_stopping_patience": null,
+  "full_epochs_requested": 60,
+  "paired_depth": {
+    "seed": 42,
+    "early_stopping": false,
+    "full_epochs": 60,
+    "optimizer_steps": 27900,
+    "diagnostic_epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "shared_initialization": "copy every canonical Vanilla state tensor with identical name and shape",
+    "sampling": "independent coordinate/shuffle/per-sample A1 seeds; identical across architectures",
+    "full_width": false,
+    "encoder_se_only": true,
+    "test_evaluation": false,
+    "smoke": true,
+    "followup": true,
+    "decision_file": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive_decision.json",
+    "variant": "se-only-s42",
+    "reference_batches": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\jobs\\vanilla-s42\\batch_stream.csv",
+    "residual_fusion": false
+  }
+}

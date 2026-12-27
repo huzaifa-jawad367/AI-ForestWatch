@@ -1,0 +1,6 @@
+{
+    "status":  "paused_for_segformer_priority",
+    "last_validated_step":  "7440",
+    "last_validated_epoch":  "16.0",
+    "checkpoint":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\adaptive-followups\\jobs\\se-only-s42\\artifacts\\models\\PairedDepth60_Followups\\ResearchUNet\\se-only-s42\\model_last.pth"
+}

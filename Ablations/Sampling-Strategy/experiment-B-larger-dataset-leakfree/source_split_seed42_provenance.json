@@ -1,0 +1,102 @@
+{
+  "algorithm": "author_single_shuffle_80_10_10_deterministic_v1_leakfree_rebalance",
+  "complete_source_coverage": true,
+  "data_directory": "Data/AI_ForestWatch/Forest-Dataset/pickle_data",
+  "description": "Reorganization of seed42 80/10/10 split ensuring zero overlap between Big Val/Test and Small Train/Val",
+  "input_order_before_shuffle": "case-insensitive filename sort",
+  "membership_csv": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/split_membership.csv",
+  "membership_csv_sha256": "1F5982DBA30244EAA2C1DDCB60135DBB51EF61588815CA6AA7C44BBBECEFF0A6",
+  "output_directory": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree",
+  "pairwise_overlap": {
+    "train_test": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    },
+    "train_val": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    },
+    "val_test": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    }
+  },
+  "remainder_policy": "floor train count; split remainder in half; odd extra goes to test",
+  "schema_version": 1,
+  "seed": 42,
+  "small_dataset_overlap": {
+    "small_test_in_big_test": 17,
+    "small_test_in_big_train": 7,
+    "small_test_in_big_val": 13,
+    "small_train_in_big_test": 0,
+    "small_train_in_big_val": 0,
+    "small_val_in_big_test": 0,
+    "small_val_in_big_val": 0
+  },
+  "sorted_source_filename_sha256": "A6A4F44F2445497AB426336F146AABDA898481613BFE931B56C8481DBC9D01D1",
+  "source_file_count": 1162,
+  "source_inventory_name_size_sha256": "FDA6DD38AD0347F717F85253ED07198105E089CA7FADC82D318BAA353C80887C",
+  "splits": {
+    "test": {
+      "assigned_file_count": 117,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/test_datamap.pkl",
+      "datamap_sha256": "78190FB21286C7FAF6667C2242ED3AAB4D57FCBB4D4A1C3D53EBB0367A2DB859",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 117
+      },
+      "label_shape_counts": {
+        "(256, 256)": 117
+      },
+      "membership_filename_sha256": "C6E7E63D67F8F820EB0172FD93A3569C351B820BF4C7143B6F17803D299598B3",
+      "stride": 128,
+      "unique_window_count": 117,
+      "window_count": 117,
+      "window_eligible_file_count": 117
+    },
+    "train": {
+      "assigned_file_count": 929,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/train_datamap.pkl",
+      "datamap_sha256": "C2CE33D0B601EDA7AE0EE24F9A28B9DF5DC6D6813E861768DEBB5A536DA6B52F",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 929
+      },
+      "label_shape_counts": {
+        "(256, 256)": 929
+      },
+      "membership_filename_sha256": "9BC811C566BDAADDDD4062DAD8787AD71974712FDC89ED6A7B993F3666E4AB59",
+      "stride": 8,
+      "unique_window_count": 237824,
+      "window_count": 237824,
+      "window_eligible_file_count": 929
+    },
+    "val": {
+      "assigned_file_count": 116,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/val_datamap.pkl",
+      "datamap_sha256": "49620178850B4B39E22EFCB867C83AF0C647A80804CB8AA0A6E6AF0C0EEE53DE",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 116
+      },
+      "label_shape_counts": {
+        "(256, 256)": 116
+      },
+      "membership_filename_sha256": "375181CA529A022A0FA0CEA987D2548E1F4495221F1AA6A07BAB2BA1B8EDF6F3",
+      "stride": 128,
+      "unique_window_count": 116,
+      "window_count": 116,
+      "window_eligible_file_count": 116
+    }
+  },
+  "train_fraction": 0.8
+}

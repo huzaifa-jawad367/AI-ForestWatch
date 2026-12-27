@@ -1,0 +1,2 @@
+experiment_id,record_type,checkpoint_count,target_tiles,status,result,documentation
+AFW-TRACK-A-FOLLOWUP-01,frozen_calibration,45,292,complete,joint criterion unmet,research/08_track_a/followup/REPORT.md

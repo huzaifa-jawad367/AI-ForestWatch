@@ -1,0 +1,62 @@
+[
+  {
+    "path": "base/base_dataset.py",
+    "sha256": "18010152514cca5f8ca7451cd8d8952f07da9728ce9c3128e4ccc94b3dcf4d9a",
+    "snapshot": "source_code_snapshot\\base\\base_dataset.py"
+  },
+  {
+    "path": "base/datagen.py",
+    "sha256": "b0da877c56487b093f37841963e9100fe830bafe778c0e36e53b4575ae56aac1",
+    "snapshot": "source_code_snapshot\\base\\datagen.py"
+  },
+  {
+    "path": "utils/labels.py",
+    "sha256": "036fdeba57ecd5033c3bd8c139eef3d7910ef13ce379a9f5f007366f3d8fced8",
+    "snapshot": "source_code_snapshot\\utils\\labels.py"
+  },
+  {
+    "path": "utils/training_protocol.py",
+    "sha256": "ca918277254a822c2d9b1dc817f2d4beac37143335ce77ed3ca9d0eeaae14bad",
+    "snapshot": "source_code_snapshot\\utils\\training_protocol.py"
+  },
+  {
+    "path": "model/model.py",
+    "sha256": "f640bd59dde990d856b2e8c1d0a131d48000882889158531d3bedc17472ffca5",
+    "snapshot": "source_code_snapshot\\model\\model.py"
+  },
+  {
+    "path": "model/models/unet.py",
+    "sha256": "e205e3101b621b4c3cdf242e6aedb311cd780aebf315444257d203ae94fbab21",
+    "snapshot": "source_code_snapshot\\model\\models\\unet.py"
+  },
+  {
+    "path": "model/models/se_blocks.py",
+    "sha256": "190681175e69fbd411d34154c29df0e5e026c03efbdd026791a5d44dee3aa0af",
+    "snapshot": "source_code_snapshot\\model\\models\\se_blocks.py"
+  },
+  {
+    "path": "model/models/segformer.py",
+    "sha256": "9f3416bcb56c387bbfd8505349c460e287f445979470da9256df52fec56ac385",
+    "snapshot": "source_code_snapshot\\model\\models\\segformer.py"
+  },
+  {
+    "path": "model/segmentation_metrics.py",
+    "sha256": "b1323292180eb90e7a185d0ed1b7ef67ea36520bf96cf26b3d38e7469f585819",
+    "snapshot": "source_code_snapshot\\model\\segmentation_metrics.py"
+  },
+  {
+    "path": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/run_experiment_B.py",
+    "sha256": "44f158b050592723ad8cd38b65e5c6d7fdabe10d04f80b7ca83ebf25e2f7e39b",
+    "snapshot": "source_code_snapshot\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\run_experiment_B.py"
+  },
+  {
+    "path": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/models.py",
+    "sha256": "77e00e8d19a5591df7115d7b169a68bece63cc8d3a8e5d631c66ce434610fb9f",
+    "snapshot": "source_code_snapshot\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\architecture-improvement\\models.py"
+  },
+  {
+    "path": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/run_diagnostics.py",
+    "sha256": "88c13274fabdb0af9a98188f3dd433f5d305e09d90ad95adee1c3e85dbdc65b3",
+    "snapshot": "source_code_snapshot\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\diagnostics\\run_diagnostics.py"
+  }
+]

@@ -1,0 +1,1195 @@
+{
+  "binding": "e3ca93b16e19a369d6066b319a85aa5dd726461497ef411f56477495731a309a",
+  "tiles": {
+    "KP-abbottabad_2015_21": {
+      "district": "abbottabad",
+      "region": "C",
+      "all": {
+        "tn": 18522,
+        "fp": 3259,
+        "fn": 5949,
+        "tp": 2177
+      },
+      "no_wooded": {
+        "tn": 18522,
+        "fp": 3259,
+        "fn": 5949,
+        "tp": 2177
+      },
+      "wooded_pixels": 0
+    },
+    "KP-battagram_2015_13": {
+      "district": "battagram",
+      "region": "D",
+      "all": {
+        "tn": 21501,
+        "fp": 9574,
+        "fn": 3813,
+        "tp": 15288
+      },
+      "no_wooded": {
+        "tn": 21501,
+        "fp": 9574,
+        "fn": 3813,
+        "tp": 15288
+      },
+      "wooded_pixels": 0
+    },
+    "KP-battagram_2015_16": {
+      "district": "battagram",
+      "region": "D",
+      "all": {
+        "tn": 43973,
+        "fp": 0,
+        "fn": 6189,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 43973,
+        "fp": 0,
+        "fn": 6189,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-battagram_2015_25": {
+      "district": "battagram",
+      "region": "D",
+      "all": {
+        "tn": 23309,
+        "fp": 0,
+        "fn": 2886,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 23309,
+        "fp": 0,
+        "fn": 2886,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-battagram_2015_32": {
+      "district": "battagram",
+      "region": "D",
+      "all": {
+        "tn": 11149,
+        "fp": 12289,
+        "fn": 942,
+        "tp": 25248
+      },
+      "no_wooded": {
+        "tn": 11149,
+        "fp": 12289,
+        "fn": 942,
+        "tp": 25248
+      },
+      "wooded_pixels": 0
+    },
+    "KP-buner_2015_2": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 12333,
+        "fp": 1581,
+        "fn": 8623,
+        "tp": 5663
+      },
+      "no_wooded": {
+        "tn": 12333,
+        "fp": 1581,
+        "fn": 8623,
+        "tp": 5663
+      },
+      "wooded_pixels": 0
+    },
+    "KP-buner_2015_44": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 39148,
+        "fp": 6956,
+        "fn": 3109,
+        "tp": 963
+      },
+      "no_wooded": {
+        "tn": 39148,
+        "fp": 6956,
+        "fn": 3109,
+        "tp": 963
+      },
+      "wooded_pixels": 0
+    },
+    "KP-buner_2015_9": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 14296,
+        "fp": 1846,
+        "fn": 17301,
+        "tp": 13860
+      },
+      "no_wooded": {
+        "tn": 14296,
+        "fp": 1846,
+        "fn": 17301,
+        "tp": 13860
+      },
+      "wooded_pixels": 0
+    },
+    "KP-hangu_2015_33": {
+      "district": "hangu",
+      "region": "A",
+      "all": {
+        "tn": 22440,
+        "fp": 3320,
+        "fn": 1120,
+        "tp": 490
+      },
+      "no_wooded": {
+        "tn": 22440,
+        "fp": 3320,
+        "fn": 1120,
+        "tp": 490
+      },
+      "wooded_pixels": 0
+    },
+    "KP-haripur_2015_25": {
+      "district": "haripur",
+      "region": "C",
+      "all": {
+        "tn": 45509,
+        "fp": 0,
+        "fn": 4245,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 45509,
+        "fp": 0,
+        "fn": 4245,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-haripur_2015_38": {
+      "district": "haripur",
+      "region": "C",
+      "all": {
+        "tn": 42354,
+        "fp": 263,
+        "fn": 5538,
+        "tp": 1863
+      },
+      "no_wooded": {
+        "tn": 42354,
+        "fp": 263,
+        "fn": 5538,
+        "tp": 1863
+      },
+      "wooded_pixels": 0
+    },
+    "KP-haripur_2015_39": {
+      "district": "haripur",
+      "region": "C",
+      "all": {
+        "tn": 29704,
+        "fp": 4930,
+        "fn": 4681,
+        "tp": 10612
+      },
+      "no_wooded": {
+        "tn": 29704,
+        "fp": 4930,
+        "fn": 4681,
+        "tp": 10612
+      },
+      "wooded_pixels": 0
+    },
+    "KP-haripur_2015_46": {
+      "district": "haripur",
+      "region": "C",
+      "all": {
+        "tn": 35767,
+        "fp": 183,
+        "fn": 1037,
+        "tp": 166
+      },
+      "no_wooded": {
+        "tn": 35767,
+        "fp": 183,
+        "fn": 1037,
+        "tp": 166
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_15": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 44486,
+        "fp": 2345,
+        "fn": 1036,
+        "tp": 532
+      },
+      "no_wooded": {
+        "tn": 44486,
+        "fp": 2345,
+        "fn": 1036,
+        "tp": 532
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_24": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 47752,
+        "fp": 0,
+        "fn": 340,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 47752,
+        "fp": 0,
+        "fn": 340,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_27": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 40620,
+        "fp": 846,
+        "fn": 3009,
+        "tp": 5187
+      },
+      "no_wooded": {
+        "tn": 40620,
+        "fp": 846,
+        "fn": 3009,
+        "tp": 5187
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_28": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 39105,
+        "fp": 360,
+        "fn": 4850,
+        "tp": 4260
+      },
+      "no_wooded": {
+        "tn": 39105,
+        "fp": 360,
+        "fn": 4850,
+        "tp": 4260
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_33": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 48714,
+        "fp": 0,
+        "fn": 455,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 48714,
+        "fp": 0,
+        "fn": 455,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_34": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 44813,
+        "fp": 3996,
+        "fn": 707,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 44813,
+        "fp": 3996,
+        "fn": 707,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-karak_2015_49": {
+      "district": "karak",
+      "region": "A",
+      "all": {
+        "tn": 13765,
+        "fp": 3003,
+        "fn": 14745,
+        "tp": 11621
+      },
+      "no_wooded": {
+        "tn": 13765,
+        "fp": 3003,
+        "fn": 14745,
+        "tp": 11621
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_10": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 17641,
+        "fp": 1036,
+        "fn": 6736,
+        "tp": 2097
+      },
+      "no_wooded": {
+        "tn": 17641,
+        "fp": 1036,
+        "fn": 6736,
+        "tp": 2097
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_14": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 18983,
+        "fp": 1130,
+        "fn": 950,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 18983,
+        "fp": 1130,
+        "fn": 950,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_22": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 33371,
+        "fp": 0,
+        "fn": 16790,
+        "tp": 15
+      },
+      "no_wooded": {
+        "tn": 33371,
+        "fp": 0,
+        "fn": 16790,
+        "tp": 15
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_35": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 28525,
+        "fp": 8258,
+        "fn": 5709,
+        "tp": 7667
+      },
+      "no_wooded": {
+        "tn": 28525,
+        "fp": 8258,
+        "fn": 5709,
+        "tp": 7667
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_36": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 43499,
+        "fp": 0,
+        "fn": 6554,
+        "tp": 36
+      },
+      "no_wooded": {
+        "tn": 43499,
+        "fp": 0,
+        "fn": 6554,
+        "tp": 36
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_40": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 50090,
+        "fp": 0,
+        "fn": 68,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 50090,
+        "fp": 0,
+        "fn": 68,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohat_2015_66": {
+      "district": "kohat",
+      "region": "A",
+      "all": {
+        "tn": 29342,
+        "fp": 551,
+        "fn": 13903,
+        "tp": 6361
+      },
+      "no_wooded": {
+        "tn": 29342,
+        "fp": 551,
+        "fn": 13903,
+        "tp": 6361
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_106": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 21043,
+        "fp": 3100,
+        "fn": 4663,
+        "tp": 21370
+      },
+      "no_wooded": {
+        "tn": 21043,
+        "fp": 3100,
+        "fn": 4663,
+        "tp": 21370
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_109": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 12668,
+        "fp": 4841,
+        "fn": 9006,
+        "tp": 23661
+      },
+      "no_wooded": {
+        "tn": 12668,
+        "fp": 4841,
+        "fn": 9006,
+        "tp": 23661
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_115": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 18181,
+        "fp": 7927,
+        "fn": 233,
+        "tp": 23835
+      },
+      "no_wooded": {
+        "tn": 18181,
+        "fp": 7927,
+        "fn": 233,
+        "tp": 23835
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_120": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 24431,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 24431,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_138": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 48359,
+        "fp": 0,
+        "fn": 1817,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 48359,
+        "fp": 0,
+        "fn": 1817,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_141": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 7869,
+        "fp": 7932,
+        "fn": 613,
+        "tp": 33762
+      },
+      "no_wooded": {
+        "tn": 7869,
+        "fp": 7932,
+        "fn": 613,
+        "tp": 33762
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_15": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 22503,
+        "fp": 0,
+        "fn": 988,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 22503,
+        "fp": 0,
+        "fn": 988,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_171": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 30793,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 30793,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_175": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 9085,
+        "fp": 14464,
+        "fn": 2979,
+        "tp": 15000
+      },
+      "no_wooded": {
+        "tn": 9085,
+        "fp": 14464,
+        "fn": 2979,
+        "tp": 15000
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_179": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 43508,
+        "fp": 0,
+        "fn": 3096,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 43508,
+        "fp": 0,
+        "fn": 3096,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_180": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 31174,
+        "fp": 3138,
+        "fn": 5247,
+        "tp": 10617
+      },
+      "no_wooded": {
+        "tn": 31174,
+        "fp": 3138,
+        "fn": 5247,
+        "tp": 10617
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_184": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 32464,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 32464,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_6": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 20665,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 20665,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_60": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 30673,
+        "fp": 10235,
+        "fn": 1490,
+        "tp": 7640
+      },
+      "no_wooded": {
+        "tn": 30673,
+        "fp": 10235,
+        "fn": 1490,
+        "tp": 7640
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_77": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 23490,
+        "fp": 10449,
+        "fn": 5447,
+        "tp": 10790
+      },
+      "no_wooded": {
+        "tn": 23490,
+        "fp": 10449,
+        "fn": 5447,
+        "tp": 10790
+      },
+      "wooded_pixels": 0
+    },
+    "KP-kohistan_2015_98": {
+      "district": "kohistan",
+      "region": "D",
+      "all": {
+        "tn": 25099,
+        "fp": 4982,
+        "fn": 10049,
+        "tp": 10046
+      },
+      "no_wooded": {
+        "tn": 25099,
+        "fp": 4982,
+        "fn": 10049,
+        "tp": 10046
+      },
+      "wooded_pixels": 0
+    },
+    "KP-lower_dir_2015_11": {
+      "district": "lower_dir",
+      "region": "B",
+      "all": {
+        "tn": 43841,
+        "fp": 88,
+        "fn": 6043,
+        "tp": 204
+      },
+      "no_wooded": {
+        "tn": 43841,
+        "fp": 88,
+        "fn": 6043,
+        "tp": 204
+      },
+      "wooded_pixels": 0
+    },
+    "KP-malakand_2015_15": {
+      "district": "malakand",
+      "region": "B",
+      "all": {
+        "tn": 37291,
+        "fp": 4200,
+        "fn": 1421,
+        "tp": 7264
+      },
+      "no_wooded": {
+        "tn": 37291,
+        "fp": 4200,
+        "fn": 1421,
+        "tp": 7264
+      },
+      "wooded_pixels": 0
+    },
+    "KP-malakand_2015_21": {
+      "district": "malakand",
+      "region": "B",
+      "all": {
+        "tn": 33177,
+        "fp": 743,
+        "fn": 3663,
+        "tp": 1859
+      },
+      "no_wooded": {
+        "tn": 33177,
+        "fp": 743,
+        "fn": 3663,
+        "tp": 1859
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_112": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 26387,
+        "fp": 293,
+        "fn": 353,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 26387,
+        "fp": 293,
+        "fn": 353,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_14": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 49111,
+        "fp": 0,
+        "fn": 1049,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 49111,
+        "fp": 0,
+        "fn": 1049,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_19": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 32684,
+        "fp": 2061,
+        "fn": 10217,
+        "tp": 5122
+      },
+      "no_wooded": {
+        "tn": 32684,
+        "fp": 2061,
+        "fn": 10217,
+        "tp": 5122
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_2": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 33928,
+        "fp": 0,
+        "fn": 96,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 33928,
+        "fp": 0,
+        "fn": 96,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_50": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 17360,
+        "fp": 7211,
+        "fn": 4090,
+        "tp": 21403
+      },
+      "no_wooded": {
+        "tn": 17360,
+        "fp": 7211,
+        "fn": 4090,
+        "tp": 21403
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_52": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 12206,
+        "fp": 8203,
+        "fn": 7891,
+        "tp": 21808
+      },
+      "no_wooded": {
+        "tn": 12206,
+        "fp": 8203,
+        "fn": 7891,
+        "tp": 21808
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_53": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 19389,
+        "fp": 12243,
+        "fn": 6651,
+        "tp": 11861
+      },
+      "no_wooded": {
+        "tn": 19389,
+        "fp": 12243,
+        "fn": 6651,
+        "tp": 11861
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_62": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 12204,
+        "fp": 10101,
+        "fn": 4720,
+        "tp": 23135
+      },
+      "no_wooded": {
+        "tn": 12204,
+        "fp": 10101,
+        "fn": 4720,
+        "tp": 23135
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_82": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 17308,
+        "fp": 9433,
+        "fn": 5964,
+        "tp": 17427
+      },
+      "no_wooded": {
+        "tn": 17308,
+        "fp": 9433,
+        "fn": 5964,
+        "tp": 17427
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_89": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 18618,
+        "fp": 7060,
+        "fn": 10243,
+        "tp": 14175
+      },
+      "no_wooded": {
+        "tn": 18618,
+        "fp": 7060,
+        "fn": 10243,
+        "tp": 14175
+      },
+      "wooded_pixels": 0
+    },
+    "KP-mansehra_2015_92": {
+      "district": "mansehra",
+      "region": "C",
+      "all": {
+        "tn": 35631,
+        "fp": 3123,
+        "fn": 6242,
+        "tp": 5052
+      },
+      "no_wooded": {
+        "tn": 35631,
+        "fp": 3123,
+        "fn": 6242,
+        "tp": 5052
+      },
+      "wooded_pixels": 0
+    },
+    "KP-nowshehra_2015_37": {
+      "district": "nowshera",
+      "region": "B",
+      "all": {
+        "tn": 12692,
+        "fp": 9816,
+        "fn": 9463,
+        "tp": 18141
+      },
+      "no_wooded": {
+        "tn": 12692,
+        "fp": 9816,
+        "fn": 9463,
+        "tp": 18141
+      },
+      "wooded_pixels": 0
+    },
+    "KP-nowshehra_2015_5": {
+      "district": "nowshera",
+      "region": "B",
+      "all": {
+        "tn": 36889,
+        "fp": 0,
+        "fn": 1796,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 36889,
+        "fp": 0,
+        "fn": 1796,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-shangla_2015_17": {
+      "district": "shangla",
+      "region": "E",
+      "all": {
+        "tn": 26112,
+        "fp": 18573,
+        "fn": 608,
+        "tp": 3901
+      },
+      "no_wooded": {
+        "tn": 26112,
+        "fp": 18573,
+        "fn": 608,
+        "tp": 3901
+      },
+      "wooded_pixels": 0
+    },
+    "KP-shangla_2015_29": {
+      "district": "shangla",
+      "region": "E",
+      "all": {
+        "tn": 30903,
+        "fp": 3074,
+        "fn": 1682,
+        "tp": 3968
+      },
+      "no_wooded": {
+        "tn": 30903,
+        "fp": 3074,
+        "fn": 1682,
+        "tp": 3968
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_105": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 32231,
+        "fp": 8923,
+        "fn": 2203,
+        "tp": 6819
+      },
+      "no_wooded": {
+        "tn": 32231,
+        "fp": 8923,
+        "fn": 2203,
+        "tp": 6819
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_113": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 38128,
+        "fp": 1494,
+        "fn": 7288,
+        "tp": 3266
+      },
+      "no_wooded": {
+        "tn": 38128,
+        "fp": 1494,
+        "fn": 7288,
+        "tp": 3266
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_124": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 32896,
+        "fp": 9213,
+        "fn": 1487,
+        "tp": 1258
+      },
+      "no_wooded": {
+        "tn": 32896,
+        "fp": 9213,
+        "fn": 1487,
+        "tp": 1258
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_140": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 6342,
+        "fp": 6294,
+        "fn": 4993,
+        "tp": 10502
+      },
+      "no_wooded": {
+        "tn": 6342,
+        "fp": 6294,
+        "fn": 4993,
+        "tp": 10502
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_60": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 31402,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 31402,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_71": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 11752,
+        "fp": 10072,
+        "fn": 1320,
+        "tp": 27032
+      },
+      "no_wooded": {
+        "tn": 11752,
+        "fp": 10072,
+        "fn": 1320,
+        "tp": 27032
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_82": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 22332,
+        "fp": 4769,
+        "fn": 1617,
+        "tp": 11771
+      },
+      "no_wooded": {
+        "tn": 22332,
+        "fp": 4769,
+        "fn": 1617,
+        "tp": 11771
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_90": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 9859,
+        "fp": 7499,
+        "fn": 4308,
+        "tp": 28510
+      },
+      "no_wooded": {
+        "tn": 9859,
+        "fp": 7499,
+        "fn": 4308,
+        "tp": 28510
+      },
+      "wooded_pixels": 0
+    },
+    "KP-tor_ghar_2015_10": {
+      "district": "tor_ghar",
+      "region": "D",
+      "all": {
+        "tn": 15242,
+        "fp": 7396,
+        "fn": 3306,
+        "tp": 19098
+      },
+      "no_wooded": {
+        "tn": 15242,
+        "fp": 7396,
+        "fn": 3306,
+        "tp": 19098
+      },
+      "wooded_pixels": 0
+    }
+  }
+}

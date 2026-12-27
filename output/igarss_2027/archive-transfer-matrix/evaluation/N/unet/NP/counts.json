@@ -1,0 +1,1280 @@
+{
+  "binding": "140c6842593e61144210f4552c6c468f96a073005815b0cb9734ea80e5992666",
+  "tiles": {
+    "NP-64-473": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 23764,
+        "fp": 2260,
+        "fn": 445,
+        "tp": 23707
+      },
+      "no_wooded": {
+        "tn": 23711,
+        "fp": 1938,
+        "fn": 445,
+        "tp": 23707
+      },
+      "wooded_pixels": 375
+    },
+    "NP-64-474": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 14267,
+        "fp": 303,
+        "fn": 3205,
+        "tp": 32401
+      },
+      "no_wooded": {
+        "tn": 13519,
+        "fp": 251,
+        "fn": 3205,
+        "tp": 32401
+      },
+      "wooded_pixels": 800
+    },
+    "NP-64-475": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 23237,
+        "fp": 646,
+        "fn": 255,
+        "tp": 26038
+      },
+      "no_wooded": {
+        "tn": 23236,
+        "fp": 625,
+        "fn": 255,
+        "tp": 26038
+      },
+      "wooded_pixels": 22
+    },
+    "NP-64-478": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 2047,
+        "fp": 338,
+        "fn": 1541,
+        "tp": 25371
+      },
+      "no_wooded": {
+        "tn": 1901,
+        "fp": 322,
+        "fn": 1541,
+        "tp": 25371
+      },
+      "wooded_pixels": 162
+    },
+    "NP-64-479": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 15223,
+        "fp": 790,
+        "fn": 1622,
+        "tp": 32541
+      },
+      "no_wooded": {
+        "tn": 15066,
+        "fp": 747,
+        "fn": 1622,
+        "tp": 32541
+      },
+      "wooded_pixels": 200
+    },
+    "NP-64-483": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 26866,
+        "fp": 3825,
+        "fn": 994,
+        "tp": 15756
+      },
+      "no_wooded": {
+        "tn": 26761,
+        "fp": 3515,
+        "fn": 994,
+        "tp": 15756
+      },
+      "wooded_pixels": 415
+    },
+    "NP-65-472": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 42399,
+        "fp": 280,
+        "fn": 45,
+        "tp": 7452
+      },
+      "no_wooded": {
+        "tn": 42383,
+        "fp": 257,
+        "fn": 45,
+        "tp": 7452
+      },
+      "wooded_pixels": 39
+    },
+    "NP-65-473": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 30004,
+        "fp": 1026,
+        "fn": 124,
+        "tp": 19022
+      },
+      "no_wooded": {
+        "tn": 29999,
+        "fp": 995,
+        "fn": 124,
+        "tp": 19022
+      },
+      "wooded_pixels": 36
+    },
+    "NP-65-474": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 33840,
+        "fp": 700,
+        "fn": 77,
+        "tp": 15559
+      },
+      "no_wooded": {
+        "tn": 33840,
+        "fp": 684,
+        "fn": 77,
+        "tp": 15559
+      },
+      "wooded_pixels": 16
+    },
+    "NP-65-475": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 22032,
+        "fp": 1062,
+        "fn": 353,
+        "tp": 26729
+      },
+      "no_wooded": {
+        "tn": 22016,
+        "fp": 1047,
+        "fn": 353,
+        "tp": 26729
+      },
+      "wooded_pixels": 31
+    },
+    "NP-65-478": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 6051,
+        "fp": 314,
+        "fn": 1249,
+        "tp": 26359
+      },
+      "no_wooded": {
+        "tn": 5679,
+        "fp": 299,
+        "fn": 1249,
+        "tp": 26359
+      },
+      "wooded_pixels": 387
+    },
+    "NP-65-479": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 6372,
+        "fp": 448,
+        "fn": 1247,
+        "tp": 42109
+      },
+      "no_wooded": {
+        "tn": 6315,
+        "fp": 445,
+        "fn": 1247,
+        "tp": 42109
+      },
+      "wooded_pixels": 60
+    },
+    "NP-65-482": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 8811,
+        "fp": 2172,
+        "fn": 971,
+        "tp": 38087
+      },
+      "no_wooded": {
+        "tn": 8786,
+        "fp": 2095,
+        "fn": 971,
+        "tp": 38087
+      },
+      "wooded_pixels": 102
+    },
+    "NP-65-483": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 23027,
+        "fp": 1993,
+        "fn": 1271,
+        "tp": 10970
+      },
+      "no_wooded": {
+        "tn": 22915,
+        "fp": 1808,
+        "fn": 1271,
+        "tp": 10970
+      },
+      "wooded_pixels": 297
+    },
+    "NP-66-471": {
+      "district": "kanchanpur",
+      "region": null,
+      "all": {
+        "tn": 24808,
+        "fp": 37,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 24804,
+        "fp": 31,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 10
+    },
+    "NP-66-480": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 4534,
+        "fp": 442,
+        "fn": 2913,
+        "tp": 42287
+      },
+      "no_wooded": {
+        "tn": 4277,
+        "fp": 373,
+        "fn": 2913,
+        "tp": 42287
+      },
+      "wooded_pixels": 326
+    },
+    "NP-66-481": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 1600,
+        "fp": 234,
+        "fn": 885,
+        "tp": 47457
+      },
+      "no_wooded": {
+        "tn": 1446,
+        "fp": 165,
+        "fn": 885,
+        "tp": 47457
+      },
+      "wooded_pixels": 223
+    },
+    "NP-66-486": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 10064,
+        "fp": 2640,
+        "fn": 1403,
+        "tp": 36069
+      },
+      "no_wooded": {
+        "tn": 9833,
+        "fp": 1902,
+        "fn": 1403,
+        "tp": 36069
+      },
+      "wooded_pixels": 969
+    },
+    "NP-66-487": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 12452,
+        "fp": 6116,
+        "fn": 573,
+        "tp": 21267
+      },
+      "no_wooded": {
+        "tn": 12076,
+        "fp": 4701,
+        "fn": 573,
+        "tp": 21267
+      },
+      "wooded_pixels": 1791
+    },
+    "NP-66-490": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 4300,
+        "fp": 3729,
+        "fn": 462,
+        "tp": 20774
+      },
+      "no_wooded": {
+        "tn": 3993,
+        "fp": 2148,
+        "fn": 462,
+        "tp": 20774
+      },
+      "wooded_pixels": 1888
+    },
+    "NP-67-480": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 6320,
+        "fp": 583,
+        "fn": 2983,
+        "tp": 40290
+      },
+      "no_wooded": {
+        "tn": 5979,
+        "fp": 421,
+        "fn": 2983,
+        "tp": 40290
+      },
+      "wooded_pixels": 503
+    },
+    "NP-67-481": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 2473,
+        "fp": 549,
+        "fn": 412,
+        "tp": 46742
+      },
+      "no_wooded": {
+        "tn": 2447,
+        "fp": 515,
+        "fn": 412,
+        "tp": 46742
+      },
+      "wooded_pixels": 60
+    },
+    "NP-67-486": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 12107,
+        "fp": 3724,
+        "fn": 1613,
+        "tp": 32732
+      },
+      "no_wooded": {
+        "tn": 11656,
+        "fp": 3061,
+        "fn": 1613,
+        "tp": 32732
+      },
+      "wooded_pixels": 1114
+    },
+    "NP-67-487": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 19278,
+        "fp": 7912,
+        "fn": 818,
+        "tp": 22168
+      },
+      "no_wooded": {
+        "tn": 18876,
+        "fp": 6684,
+        "fn": 818,
+        "tp": 22168
+      },
+      "wooded_pixels": 1630
+    },
+    "NP-67-490": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 12829,
+        "fp": 6330,
+        "fn": 1066,
+        "tp": 24909
+      },
+      "no_wooded": {
+        "tn": 12066,
+        "fp": 4619,
+        "fn": 1066,
+        "tp": 24909
+      },
+      "wooded_pixels": 2474
+    },
+    "NP-68-478": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 7611,
+        "fp": 655,
+        "fn": 2552,
+        "tp": 26346
+      },
+      "no_wooded": {
+        "tn": 7528,
+        "fp": 597,
+        "fn": 2552,
+        "tp": 26346
+      },
+      "wooded_pixels": 141
+    },
+    "NP-68-479": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 6818,
+        "fp": 572,
+        "fn": 3075,
+        "tp": 30066
+      },
+      "no_wooded": {
+        "tn": 6559,
+        "fp": 492,
+        "fn": 3075,
+        "tp": 30066
+      },
+      "wooded_pixels": 339
+    },
+    "NP-68-480": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 3236,
+        "fp": 310,
+        "fn": 1386,
+        "tp": 37058
+      },
+      "no_wooded": {
+        "tn": 3056,
+        "fp": 280,
+        "fn": 1386,
+        "tp": 37058
+      },
+      "wooded_pixels": 210
+    },
+    "NP-68-481": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 1453,
+        "fp": 162,
+        "fn": 352,
+        "tp": 48209
+      },
+      "no_wooded": {
+        "tn": 1343,
+        "fp": 146,
+        "fn": 352,
+        "tp": 48209
+      },
+      "wooded_pixels": 126
+    },
+    "NP-68-486": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 15437,
+        "fp": 3450,
+        "fn": 1718,
+        "tp": 29571
+      },
+      "no_wooded": {
+        "tn": 14910,
+        "fp": 2794,
+        "fn": 1718,
+        "tp": 29571
+      },
+      "wooded_pixels": 1183
+    },
+    "NP-68-487": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 15753,
+        "fp": 4762,
+        "fn": 1162,
+        "tp": 28499
+      },
+      "no_wooded": {
+        "tn": 15250,
+        "fp": 3348,
+        "fn": 1162,
+        "tp": 28499
+      },
+      "wooded_pixels": 1917
+    },
+    "NP-68-491": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 13350,
+        "fp": 7309,
+        "fn": 361,
+        "tp": 26966
+      },
+      "no_wooded": {
+        "tn": 13063,
+        "fp": 5984,
+        "fn": 361,
+        "tp": 26966
+      },
+      "wooded_pixels": 1612
+    },
+    "NP-69-477": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 7735,
+        "fp": 964,
+        "fn": 2097,
+        "tp": 36141
+      },
+      "no_wooded": {
+        "tn": 7574,
+        "fp": 827,
+        "fn": 2097,
+        "tp": 36141
+      },
+      "wooded_pixels": 298
+    },
+    "NP-69-478": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 7596,
+        "fp": 575,
+        "fn": 1829,
+        "tp": 30095
+      },
+      "no_wooded": {
+        "tn": 7455,
+        "fp": 516,
+        "fn": 1829,
+        "tp": 30095
+      },
+      "wooded_pixels": 200
+    },
+    "NP-69-479": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 11124,
+        "fp": 1092,
+        "fn": 2719,
+        "tp": 35241
+      },
+      "no_wooded": {
+        "tn": 10872,
+        "fp": 919,
+        "fn": 2719,
+        "tp": 35241
+      },
+      "wooded_pixels": 425
+    },
+    "NP-69-480": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 468,
+        "fp": 174,
+        "fn": 222,
+        "tp": 31187
+      },
+      "no_wooded": {
+        "tn": 441,
+        "fp": 55,
+        "fn": 222,
+        "tp": 31187
+      },
+      "wooded_pixels": 146
+    },
+    "NP-69-481": {
+      "district": "dadeldhura",
+      "region": null,
+      "all": {
+        "tn": 8307,
+        "fp": 1241,
+        "fn": 2036,
+        "tp": 38586
+      },
+      "no_wooded": {
+        "tn": 8264,
+        "fp": 1176,
+        "fn": 2036,
+        "tp": 38586
+      },
+      "wooded_pixels": 108
+    },
+    "NP-69-486": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 13764,
+        "fp": 2335,
+        "fn": 1570,
+        "tp": 32507
+      },
+      "no_wooded": {
+        "tn": 13291,
+        "fp": 1936,
+        "fn": 1570,
+        "tp": 32507
+      },
+      "wooded_pixels": 872
+    },
+    "NP-69-487": {
+      "district": "baitadi",
+      "region": null,
+      "all": {
+        "tn": 19598,
+        "fp": 4815,
+        "fn": 1512,
+        "tp": 24251
+      },
+      "no_wooded": {
+        "tn": 18960,
+        "fp": 3615,
+        "fn": 1512,
+        "tp": 24251
+      },
+      "wooded_pixels": 1838
+    },
+    "NP-69-490": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 17243,
+        "fp": 5752,
+        "fn": 520,
+        "tp": 26661
+      },
+      "no_wooded": {
+        "tn": 16803,
+        "fp": 3740,
+        "fn": 520,
+        "tp": 26661
+      },
+      "wooded_pixels": 2452
+    },
+    "NP-69-491": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 12191,
+        "fp": 8136,
+        "fn": 647,
+        "tp": 29202
+      },
+      "no_wooded": {
+        "tn": 11463,
+        "fp": 3351,
+        "fn": 647,
+        "tp": 29202
+      },
+      "wooded_pixels": 5513
+    },
+    "NP-70-471": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 18303,
+        "fp": 1931,
+        "fn": 187,
+        "tp": 29629
+      },
+      "no_wooded": {
+        "tn": 18269,
+        "fp": 1581,
+        "fn": 187,
+        "tp": 29629
+      },
+      "wooded_pixels": 384
+    },
+    "NP-70-490": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 9536,
+        "fp": 4929,
+        "fn": 1304,
+        "tp": 34407
+      },
+      "no_wooded": {
+        "tn": 8183,
+        "fp": 1573,
+        "fn": 1304,
+        "tp": 34407
+      },
+      "wooded_pixels": 4709
+    },
+    "NP-70-491": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 15314,
+        "fp": 6071,
+        "fn": 629,
+        "tp": 28162
+      },
+      "no_wooded": {
+        "tn": 14508,
+        "fp": 2812,
+        "fn": 629,
+        "tp": 28162
+      },
+      "wooded_pixels": 4065
+    },
+    "NP-71-470": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 36670,
+        "fp": 1742,
+        "fn": 77,
+        "tp": 10060
+      },
+      "no_wooded": {
+        "tn": 36653,
+        "fp": 1501,
+        "fn": 77,
+        "tp": 10060
+      },
+      "wooded_pixels": 258
+    },
+    "NP-71-490": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 19773,
+        "fp": 4018,
+        "fn": 1439,
+        "tp": 24946
+      },
+      "no_wooded": {
+        "tn": 18254,
+        "fp": 1796,
+        "fn": 1439,
+        "tp": 24946
+      },
+      "wooded_pixels": 3741
+    },
+    "NP-71-491": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 23450,
+        "fp": 4644,
+        "fn": 646,
+        "tp": 21335
+      },
+      "no_wooded": {
+        "tn": 22697,
+        "fp": 2305,
+        "fn": 646,
+        "tp": 21335
+      },
+      "wooded_pixels": 3092
+    },
+    "NP-71-494": {
+      "district": "darchula",
+      "region": null,
+      "all": {
+        "tn": 23548,
+        "fp": 5047,
+        "fn": 1264,
+        "tp": 9784
+      },
+      "no_wooded": {
+        "tn": 21529,
+        "fp": 3140,
+        "fn": 1264,
+        "tp": 9784
+      },
+      "wooded_pixels": 3926
+    },
+    "NP-72-470": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 1060,
+        "fp": 933,
+        "fn": 36,
+        "tp": 48147
+      },
+      "no_wooded": {
+        "tn": 1032,
+        "fp": 781,
+        "fn": 36,
+        "tp": 48147
+      },
+      "wooded_pixels": 180
+    },
+    "NP-72-478": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 7066,
+        "fp": 934,
+        "fn": 1961,
+        "tp": 40215
+      },
+      "no_wooded": {
+        "tn": 6867,
+        "fp": 781,
+        "fn": 1961,
+        "tp": 40215
+      },
+      "wooded_pixels": 352
+    },
+    "NP-72-479": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 181,
+        "fp": 191,
+        "fn": 209,
+        "tp": 49595
+      },
+      "no_wooded": {
+        "tn": 86,
+        "fp": 16,
+        "fn": 209,
+        "tp": 49595
+      },
+      "wooded_pixels": 270
+    },
+    "NP-73-470": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 21512,
+        "fp": 1509,
+        "fn": 205,
+        "tp": 26950
+      },
+      "no_wooded": {
+        "tn": 21385,
+        "fp": 1362,
+        "fn": 205,
+        "tp": 26950
+      },
+      "wooded_pixels": 274
+    },
+    "NP-73-474": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 1893,
+        "fp": 1407,
+        "fn": 167,
+        "tp": 46709
+      },
+      "no_wooded": {
+        "tn": 1870,
+        "fp": 1295,
+        "fn": 167,
+        "tp": 46709
+      },
+      "wooded_pixels": 135
+    },
+    "NP-73-478": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 8501,
+        "fp": 878,
+        "fn": 1804,
+        "tp": 38993
+      },
+      "no_wooded": {
+        "tn": 8030,
+        "fp": 537,
+        "fn": 1804,
+        "tp": 38993
+      },
+      "wooded_pixels": 812
+    },
+    "NP-73-479": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 4312,
+        "fp": 738,
+        "fn": 620,
+        "tp": 44506
+      },
+      "no_wooded": {
+        "tn": 4212,
+        "fp": 567,
+        "fn": 620,
+        "tp": 44506
+      },
+      "wooded_pixels": 271
+    },
+    "NP-74-471": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 35575,
+        "fp": 1019,
+        "fn": 72,
+        "tp": 13510
+      },
+      "no_wooded": {
+        "tn": 35562,
+        "fp": 938,
+        "fn": 72,
+        "tp": 13510
+      },
+      "wooded_pixels": 94
+    },
+    "NP-74-481": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 17555,
+        "fp": 1632,
+        "fn": 2832,
+        "tp": 28157
+      },
+      "no_wooded": {
+        "tn": 17494,
+        "fp": 1452,
+        "fn": 2832,
+        "tp": 28157
+      },
+      "wooded_pixels": 241
+    },
+    "NP-74-487": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 33707,
+        "fp": 3562,
+        "fn": 1641,
+        "tp": 11266
+      },
+      "no_wooded": {
+        "tn": 32202,
+        "fp": 2399,
+        "fn": 1641,
+        "tp": 11266
+      },
+      "wooded_pixels": 2668
+    },
+    "NP-74-488": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 26884,
+        "fp": 3396,
+        "fn": 2400,
+        "tp": 17179
+      },
+      "no_wooded": {
+        "tn": 24868,
+        "fp": 1925,
+        "fn": 2400,
+        "tp": 17179
+      },
+      "wooded_pixels": 3487
+    },
+    "NP-74-489": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 22797,
+        "fp": 2012,
+        "fn": 508,
+        "tp": 1360
+      },
+      "no_wooded": {
+        "tn": 22349,
+        "fp": 1537,
+        "fn": 508,
+        "tp": 1360
+      },
+      "wooded_pixels": 923
+    },
+    "NP-75-480": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 12259,
+        "fp": 1622,
+        "fn": 1197,
+        "tp": 15776
+      },
+      "no_wooded": {
+        "tn": 12242,
+        "fp": 1547,
+        "fn": 1197,
+        "tp": 15776
+      },
+      "wooded_pixels": 92
+    },
+    "NP-75-481": {
+      "district": "doti",
+      "region": null,
+      "all": {
+        "tn": 14051,
+        "fp": 1822,
+        "fn": 2522,
+        "tp": 31781
+      },
+      "no_wooded": {
+        "tn": 13920,
+        "fp": 1702,
+        "fn": 2522,
+        "tp": 31781
+      },
+      "wooded_pixels": 251
+    },
+    "NP-75-487": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 20940,
+        "fp": 3511,
+        "fn": 1702,
+        "tp": 24023
+      },
+      "no_wooded": {
+        "tn": 19554,
+        "fp": 1167,
+        "fn": 1702,
+        "tp": 24023
+      },
+      "wooded_pixels": 3730
+    },
+    "NP-76-474": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 1694,
+        "fp": 807,
+        "fn": 212,
+        "tp": 33148
+      },
+      "no_wooded": {
+        "tn": 1681,
+        "fp": 682,
+        "fn": 212,
+        "tp": 33148
+      },
+      "wooded_pixels": 138
+    },
+    "NP-76-492": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 22502,
+        "fp": 22,
+        "fn": 13,
+        "tp": 2
+      },
+      "no_wooded": {
+        "tn": 22482,
+        "fp": 21,
+        "fn": 13,
+        "tp": 2
+      },
+      "wooded_pixels": 21
+    },
+    "NP-77-474": {
+      "district": "kailali",
+      "region": null,
+      "all": {
+        "tn": 10411,
+        "fp": 1044,
+        "fn": 1086,
+        "tp": 22479
+      },
+      "no_wooded": {
+        "tn": 10362,
+        "fp": 898,
+        "fn": 1086,
+        "tp": 22479
+      },
+      "wooded_pixels": 195
+    },
+    "NP-77-486": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 31150,
+        "fp": 7028,
+        "fn": 284,
+        "tp": 11714
+      },
+      "no_wooded": {
+        "tn": 30894,
+        "fp": 5477,
+        "fn": 284,
+        "tp": 11714
+      },
+      "wooded_pixels": 1807
+    },
+    "NP-78-487": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 19125,
+        "fp": 3864,
+        "fn": 838,
+        "tp": 26349
+      },
+      "no_wooded": {
+        "tn": 18518,
+        "fp": 2632,
+        "fn": 838,
+        "tp": 26349
+      },
+      "wooded_pixels": 1839
+    },
+    "NP-79-486": {
+      "district": "bajhang",
+      "region": null,
+      "all": {
+        "tn": 10864,
+        "fp": 2674,
+        "fn": 745,
+        "tp": 29513
+      },
+      "no_wooded": {
+        "tn": 9898,
+        "fp": 1489,
+        "fn": 745,
+        "tp": 29513
+      },
+      "wooded_pixels": 2151
+    },
+    "NP-80-482": {
+      "district": "achham",
+      "region": null,
+      "all": {
+        "tn": 1789,
+        "fp": 347,
+        "fn": 1329,
+        "tp": 23243
+      },
+      "no_wooded": {
+        "tn": 1338,
+        "fp": 113,
+        "fn": 1329,
+        "tp": 23243
+      },
+      "wooded_pixels": 685
+    },
+    "NP-80-483": {
+      "district": "bajura",
+      "region": null,
+      "all": {
+        "tn": 6662,
+        "fp": 1181,
+        "fn": 1876,
+        "tp": 40457
+      },
+      "no_wooded": {
+        "tn": 6459,
+        "fp": 972,
+        "fn": 1876,
+        "tp": 40457
+      },
+      "wooded_pixels": 412
+    },
+    "NP-81-483": {
+      "district": "bajura",
+      "region": null,
+      "all": {
+        "tn": 24308,
+        "fp": 3149,
+        "fn": 2741,
+        "tp": 16320
+      },
+      "no_wooded": {
+        "tn": 20428,
+        "fp": 1991,
+        "fn": 2741,
+        "tp": 16320
+      },
+      "wooded_pixels": 5038
+    },
+    "NP-82-474": {
+      "district": "achham",
+      "region": null,
+      "all": {
+        "tn": 6909,
+        "fp": 1079,
+        "fn": 1154,
+        "tp": 19081
+      },
+      "no_wooded": {
+        "tn": 6606,
+        "fp": 607,
+        "fn": 1154,
+        "tp": 19081
+      },
+      "wooded_pixels": 775
+    },
+    "NP-83-492": {
+      "district": "bajura",
+      "region": null,
+      "all": {
+        "tn": 31982,
+        "fp": 629,
+        "fn": 33,
+        "tp": 35
+      },
+      "no_wooded": {
+        "tn": 31793,
+        "fp": 553,
+        "fn": 33,
+        "tp": 35
+      },
+      "wooded_pixels": 265
+    },
+    "NP-84-483": {
+      "district": "bajura",
+      "region": null,
+      "all": {
+        "tn": 25494,
+        "fp": 1975,
+        "fn": 1358,
+        "tp": 20331
+      },
+      "no_wooded": {
+        "tn": 25134,
+        "fp": 1610,
+        "fn": 1358,
+        "tp": 20331
+      },
+      "wooded_pixels": 725
+    }
+  }
+}

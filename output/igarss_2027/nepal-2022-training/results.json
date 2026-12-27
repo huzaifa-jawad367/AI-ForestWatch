@@ -1,0 +1,689 @@
+{
+  "provenance": {
+    "manifest_sha256": "15b53d744c280610770ac60c962580c19ff24b3df0a1a6d1e627d165acfaabea",
+    "seed": 42,
+    "batch": 8,
+    "maximum_epochs": 30,
+    "patience": 5,
+    "rates": {
+      "unet": 0.0003,
+      "prithvi": 0.001
+    },
+    "weight_decay": 0.01,
+    "normalization_mean": [
+      1087.0,
+      1342.0,
+      1433.0,
+      2734.0,
+      1958.0,
+      1363.0
+    ],
+    "normalization_std": [
+      2248.0,
+      2179.0,
+      2178.0,
+      1850.0,
+      1242.0,
+      1049.0
+    ],
+    "encoder": {
+      "config.json": "748bc314d9b0653b00e3a2eaf14b69b4c27a295d73eb0b85112fe21bd2c36aa8",
+      "prithvi_mae.py": "9cee9a8cb17c3859d6365a7e58f723e0f4c08e3e29aa4b8e6523506db70321da",
+      "Prithvi_EO_V2_300M.pt": "faab2c8b776f0723f93431747603a7ec586a54fc45473613b4322c29752486e7"
+    },
+    "vgg_sha256": "8a7190461cb581dbcbd2c3b58f43cf12a0bca3ccf92898f867e4a9e9b898c464",
+    "code": {
+      "nepal_pilot.py": "e7c1b2e10449892a44cf1235d7abf1b103ee18af138c723eea7ccf4b38ea93d7",
+      "models.py": "5ce305d72de8b27be0a77af6a5ed7fe32f2eec23ce57e605036eac03cd503025",
+      "protocol.py": "3bdf2d2e0bb29981f53d026be31b431291fab7854114d0663456e53af7d175da",
+      "unet.py": "e205e3101b621b4c3cdf242e6aedb311cd780aebf315444257d203ae94fbab21",
+      "se_blocks.py": "190681175e69fbd411d34154c29df0e5e026c03efbdd026791a5d44dee3aa0af"
+    },
+    "torch": "2.14.0.dev20260627+cu132",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti"
+  },
+  "models": {
+    "unet": {
+      "identity": "17f7ac6899e68545f519beb3546c7969b91dab342aa07019733012568cfd826c",
+      "complete": true,
+      "best_epoch": 18,
+      "best_validation_loss": 0.31039495865503947,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6509357265063694,
+          "validation_loss": 0.9166118542353312,
+          "seconds": 1.284286300000531
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4353110023907253,
+          "validation_loss": 0.5312600692113241,
+          "seconds": 0.8518502000006265
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3869034080278306,
+          "validation_loss": 0.4237153212229411,
+          "seconds": 0.851798300000155
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.37900082837967647,
+          "validation_loss": 0.38040938377380373,
+          "seconds": 0.8536581000007573
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3232388099034627,
+          "validation_loss": 0.367800768216451,
+          "seconds": 0.8533072999998694
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.3479481311071487,
+          "validation_loss": 0.38684364159901935,
+          "seconds": 0.8524851000001945
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.3628139126868475,
+          "validation_loss": 0.34872502088546753,
+          "seconds": 0.8594993999995495
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.330492031006586,
+          "validation_loss": 0.3478121399879456,
+          "seconds": 0.8538455999987491
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.3347231575420925,
+          "validation_loss": 0.3444668650627136,
+          "seconds": 0.8533308000005491
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.34220788308552336,
+          "validation_loss": 0.34585917790730797,
+          "seconds": 0.8519180999992386
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.33275389671325684,
+          "validation_loss": 0.3611296455065409,
+          "seconds": 0.8541371999999683
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.34577949557985577,
+          "validation_loss": 0.33234519958496095,
+          "seconds": 0.8523484000015742
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.32412180446443106,
+          "validation_loss": 0.3541661500930786,
+          "seconds": 0.8540201000014349
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.2906257396652585,
+          "validation_loss": 0.3256819725036621,
+          "seconds": 0.8544024000002537
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.2914579766137259,
+          "validation_loss": 0.3245463808377584,
+          "seconds": 0.8532067000014649
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.3263572199004037,
+          "validation_loss": 0.3530959924062093,
+          "seconds": 0.8539584000009199
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.30551300730024067,
+          "validation_loss": 0.33761560122172035,
+          "seconds": 0.8525994999999966
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.34026659102666945,
+          "validation_loss": 0.31039495865503947,
+          "seconds": 0.8539968000004592
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.31000353608812603,
+          "validation_loss": 0.3209599773089091,
+          "seconds": 0.8553902999992715
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.31401483217875165,
+          "validation_loss": 0.3733322223027547,
+          "seconds": 0.8520483000011154
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.3462787157013303,
+          "validation_loss": 0.32846010526021324,
+          "seconds": 0.8568605999989813
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.3394636029288882,
+          "validation_loss": 0.3422212481498718,
+          "seconds": 0.8523543999999674
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.29061101164136616,
+          "validation_loss": 0.36041324933369956,
+          "seconds": 0.8521360000013374
+        }
+      ],
+      "peak_mib": 2653.4,
+      "best_sha256": "873daed716c38995c84f4a2a26e23b43049609bd58d2003c0064a8089be74ebf"
+    },
+    "prithvi": {
+      "identity": "17f7ac6899e68545f519beb3546c7969b91dab342aa07019733012568cfd826c",
+      "complete": true,
+      "best_epoch": 23,
+      "best_validation_loss": 0.5580864906311035,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.9424701900709243,
+          "validation_loss": 0.7968691110610961,
+          "seconds": 0.07640379999975266
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.700870951016744,
+          "validation_loss": 0.8220722595850627,
+          "seconds": 0.04514510000080918
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6514396355265663,
+          "validation_loss": 0.6780094822247823,
+          "seconds": 0.045460600000296836
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5953406265803746,
+          "validation_loss": 0.6319151242574056,
+          "seconds": 0.04459540000061679
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.5521534397488549,
+          "validation_loss": 0.5993161837259928,
+          "seconds": 0.044328100000711856
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.528719839595613,
+          "validation_loss": 0.6098777453104655,
+          "seconds": 0.04456019999997807
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.5210192913100833,
+          "validation_loss": 0.5850304087003072,
+          "seconds": 0.044548399999257526
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.5099842974117824,
+          "validation_loss": 0.5771972179412842,
+          "seconds": 0.04426450000028126
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.5010865983508882,
+          "validation_loss": 0.5687972227732341,
+          "seconds": 0.04440040000008594
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.49844272363753545,
+          "validation_loss": 0.5642774065335592,
+          "seconds": 0.04432770000130404
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.4910879447346642,
+          "validation_loss": 0.5666757464408875,
+          "seconds": 0.04411919999984093
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.48934234040124075,
+          "validation_loss": 0.5622936526934306,
+          "seconds": 0.044723099999828264
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.48830183630897883,
+          "validation_loss": 0.562815268834432,
+          "seconds": 0.04435069999999541
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.4824373040880476,
+          "validation_loss": 0.5619087656339009,
+          "seconds": 0.04447740000068734
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.48787591854731244,
+          "validation_loss": 0.5620199044545492,
+          "seconds": 0.04440769999928307
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.4822363910220918,
+          "validation_loss": 0.559274450937907,
+          "seconds": 0.044139400000858586
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.4782387103353228,
+          "validation_loss": 0.5615978797276815,
+          "seconds": 0.045964200000526034
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.4805169531277248,
+          "validation_loss": 0.5603663166364033,
+          "seconds": 0.0450474999997823
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.47404461247580393,
+          "validation_loss": 0.5602792938550313,
+          "seconds": 0.04438309999932244
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.4784176406406221,
+          "validation_loss": 0.5589413801829021,
+          "seconds": 0.044267799999943236
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.4788676585469927,
+          "validation_loss": 0.5628729422887166,
+          "seconds": 0.044771200000468525
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.47573016371045795,
+          "validation_loss": 0.5661814252535502,
+          "seconds": 0.046517900000253576
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.47492949451719013,
+          "validation_loss": 0.5580864906311035,
+          "seconds": 0.0453719999986788
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.46819041740326656,
+          "validation_loss": 0.559458315372467,
+          "seconds": 0.04509440000038012
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.4734165242740086,
+          "validation_loss": 0.5601299564043681,
+          "seconds": 0.044350599999233964
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.4708156358628046,
+          "validation_loss": 0.5691104729970297,
+          "seconds": 0.04376620000039111
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.4684229918888637,
+          "validation_loss": 0.5619535406430562,
+          "seconds": 0.04468489999999292
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.46416979744320824,
+          "validation_loss": 0.5589451869328816,
+          "seconds": 0.044369400000505266
+        }
+      ],
+      "peak_mib": 64.7,
+      "best_sha256": "5c8a4b60691d2e7c58c59e114b140f87ad8bed93e798a46a593f4e14a3105303"
+    }
+  },
+  "scores": {
+    "unet": {
+      "main": {
+        "pooled_iou": 0.888825731658965,
+        "pooled_counts": {
+          "tn": 1118166,
+          "fp": 168104,
+          "fn": 85376,
+          "tp": 2026544
+        },
+        "district_iou": {
+          "kanchanpur": 0.9331090857376055,
+          "dadeldhura": 0.9486411735430655,
+          "baitadi": 0.8240042078468551,
+          "darchula": 0.7935360203436197,
+          "kailali": 0.9400232825884081,
+          "doti": 0.9278219113113588,
+          "bajhang": 0.7802141305605182,
+          "achham": 0.9154500032444358,
+          "bajura": 0.8563356829660875
+        },
+        "district_counts": {
+          "kanchanpur": {
+            "tn": 214351,
+            "fp": 6314,
+            "fn": 4504,
+            "tp": 150908
+          },
+          "dadeldhura": {
+            "tn": 66427,
+            "fp": 7583,
+            "fn": 17597,
+            "tp": 465096
+          },
+          "baitadi": {
+            "tn": 168346,
+            "fp": 41572,
+            "fn": 12634,
+            "tp": 253790
+          },
+          "darchula": {
+            "tn": 151534,
+            "fp": 55965,
+            "fn": 8338,
+            "tp": 247146
+          },
+          "kailali": {
+            "tn": 142464,
+            "fp": 12011,
+            "fn": 6691,
+            "tp": 293119
+          },
+          "doti": {
+            "tn": 89931,
+            "fp": 10230,
+            "fn": 18990,
+            "tp": 375612
+          },
+          "bajhang": {
+            "tn": 187969,
+            "fp": 26069,
+            "fn": 8131,
+            "tp": 121406
+          },
+          "achham": {
+            "tn": 8698,
+            "fp": 1426,
+            "fn": 2483,
+            "tp": 42324
+          },
+          "bajura": {
+            "tn": 88446,
+            "fp": 6934,
+            "fn": 6008,
+            "tp": 77143
+          }
+        },
+        "equal_district_iou": 0.8799039442379949
+      },
+      "without_wooded": {
+        "pooled_iou": 0.9083148559255221,
+        "pooled_counts": {
+          "tn": 1087771,
+          "fp": 119183,
+          "fn": 85376,
+          "tp": 2026544
+        },
+        "district_iou": {
+          "kanchanpur": 0.935921607541553,
+          "dadeldhura": 0.949801603914417,
+          "baitadi": 0.8465649058668125,
+          "darchula": 0.861279935320193,
+          "kailali": 0.9447162489686468,
+          "doti": 0.9316097285123988,
+          "bajhang": 0.8305012860504569,
+          "achham": 0.92964614404639,
+          "bajura": 0.8738742820893325
+        },
+        "district_counts": {
+          "kanchanpur": {
+            "tn": 213508,
+            "fp": 5828,
+            "fn": 4504,
+            "tp": 150908
+          },
+          "dadeldhura": {
+            "tn": 64559,
+            "fp": 6984,
+            "fn": 17597,
+            "tp": 465096
+          },
+          "baitadi": {
+            "tn": 164528,
+            "fp": 33364,
+            "fn": 12634,
+            "tp": 253790
+          },
+          "darchula": {
+            "tn": 142559,
+            "fp": 31468,
+            "fn": 8338,
+            "tp": 247146
+          },
+          "kailali": {
+            "tn": 141916,
+            "fp": 10462,
+            "fn": 6691,
+            "tp": 293119
+          },
+          "doti": {
+            "tn": 88178,
+            "fp": 8584,
+            "fn": 18990,
+            "tp": 375612
+          },
+          "bajhang": {
+            "tn": 180765,
+            "fp": 16647,
+            "fn": 8131,
+            "tp": 121406
+          },
+          "achham": {
+            "tn": 7944,
+            "fp": 720,
+            "fn": 2483,
+            "tp": 42324
+          },
+          "bajura": {
+            "tn": 83814,
+            "fp": 5126,
+            "fn": 6008,
+            "tp": 77143
+          }
+        },
+        "equal_district_iou": 0.9004350824789111
+      },
+      "wooded_pixels": 79316
+    },
+    "prithvi": {
+      "main": {
+        "pooled_iou": 0.8126881624039212,
+        "pooled_counts": {
+          "tn": 1010957,
+          "fp": 275313,
+          "fn": 171844,
+          "tp": 1940076
+        },
+        "district_iou": {
+          "kanchanpur": 0.8819379344769233,
+          "dadeldhura": 0.904013395569849,
+          "baitadi": 0.6623491298480002,
+          "darchula": 0.7167190522620297,
+          "kailali": 0.8850465760361123,
+          "doti": 0.8456802569895381,
+          "bajhang": 0.6964880917300225,
+          "achham": 0.8726062635253766,
+          "bajura": 0.8190949720670391
+        },
+        "district_counts": {
+          "kanchanpur": {
+            "tn": 211799,
+            "fp": 8866,
+            "fn": 10529,
+            "tp": 144883
+          },
+          "dadeldhura": {
+            "tn": 44892,
+            "fp": 29118,
+            "fn": 20009,
+            "tp": 462684
+          },
+          "baitadi": {
+            "tn": 137723,
+            "fp": 72195,
+            "fn": 42140,
+            "tp": 224284
+          },
+          "darchula": {
+            "tn": 141966,
+            "fp": 65533,
+            "fn": 25405,
+            "tp": 230079
+          },
+          "kailali": {
+            "tn": 130406,
+            "fp": 24069,
+            "fn": 13162,
+            "tp": 286648
+          },
+          "doti": {
+            "tn": 58325,
+            "fp": 41836,
+            "fn": 25515,
+            "tp": 369087
+          },
+          "bajhang": {
+            "tn": 190866,
+            "fp": 23172,
+            "fn": 23177,
+            "tp": 106360
+          },
+          "achham": {
+            "tn": 5949,
+            "fp": 4175,
+            "fn": 2065,
+            "tp": 42742
+          },
+          "bajura": {
+            "tn": 89031,
+            "fp": 6349,
+            "fn": 9842,
+            "tp": 73309
+          }
+        },
+        "equal_district_iou": 0.8093261858338768
+      },
+      "without_wooded": {
+        "pooled_iou": 0.8284996118161623,
+        "pooled_counts": {
+          "tn": 977200,
+          "fp": 229754,
+          "fn": 171844,
+          "tp": 1940076
+        },
+        "district_iou": {
+          "kanchanpur": 0.8848032929048648,
+          "dadeldhura": 0.906645764953706,
+          "baitadi": 0.675468765999482,
+          "darchula": 0.7702085209374571,
+          "kailali": 0.8889164539847241,
+          "doti": 0.851248780510306,
+          "bajhang": 0.7340589262421235,
+          "achham": 0.8904768849351028,
+          "bajura": 0.8340614831501582
+        },
+        "district_counts": {
+          "kanchanpur": {
+            "tn": 211002,
+            "fp": 8334,
+            "fn": 10529,
+            "tp": 144883
+          },
+          "dadeldhura": {
+            "tn": 43911,
+            "fp": 27632,
+            "fn": 20009,
+            "tp": 462684
+          },
+          "baitadi": {
+            "tn": 132274,
+            "fp": 65618,
+            "fn": 42140,
+            "tp": 224284
+          },
+          "darchula": {
+            "tn": 130788,
+            "fp": 43239,
+            "fn": 25405,
+            "tp": 230079
+          },
+          "kailali": {
+            "tn": 129719,
+            "fp": 22659,
+            "fn": 13162,
+            "tp": 286648
+          },
+          "doti": {
+            "tn": 57781,
+            "fp": 38981,
+            "fn": 25515,
+            "tp": 369087
+          },
+          "bajhang": {
+            "tn": 182056,
+            "fp": 15356,
+            "fn": 23177,
+            "tp": 106360
+          },
+          "achham": {
+            "tn": 5472,
+            "fp": 3192,
+            "fn": 2065,
+            "tp": 42742
+          },
+          "bajura": {
+            "tn": 84197,
+            "fp": 4743,
+            "fn": 9842,
+            "tp": 73309
+          }
+        },
+        "equal_district_iou": 0.8262098748464362
+      },
+      "wooded_pixels": 79316
+    }
+  }
+}

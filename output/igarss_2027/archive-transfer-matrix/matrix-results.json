@@ -1,0 +1,502 @@
+{
+  "status": {
+    "updated": "2026-12-26T21:13:53.111031-08:00",
+    "state": "finished",
+    "jobs": [
+      {
+        "setup": "K",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 8
+      },
+      {
+        "setup": "K",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 8
+      },
+      {
+        "setup": "K-A",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 13
+      },
+      {
+        "setup": "K-A",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 9
+      },
+      {
+        "setup": "N",
+        "model": "unet",
+        "status": "reused",
+        "best_epoch": 18
+      },
+      {
+        "setup": "N",
+        "model": "prithvi",
+        "status": "reused",
+        "best_epoch": 23
+      },
+      {
+        "setup": "K-B",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 7
+      },
+      {
+        "setup": "K-B",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 7
+      },
+      {
+        "setup": "K-C",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 12
+      },
+      {
+        "setup": "K-C",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 11
+      },
+      {
+        "setup": "K-D",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 9
+      },
+      {
+        "setup": "K-D",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 8
+      },
+      {
+        "setup": "K-E",
+        "model": "unet",
+        "status": "complete",
+        "best_epoch": 11
+      },
+      {
+        "setup": "K-E",
+        "model": "prithvi",
+        "status": "complete",
+        "best_epoch": 3
+      },
+      {
+        "setup": "K",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 11
+      },
+      {
+        "setup": "K-A",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 11
+      },
+      {
+        "setup": "N",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 18
+      },
+      {
+        "setup": "K-B",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 7
+      },
+      {
+        "setup": "K-C",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 9
+      },
+      {
+        "setup": "K-D",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 16
+      },
+      {
+        "setup": "K-E",
+        "model": "unet-se",
+        "status": "complete",
+        "best_epoch": 9
+      },
+      {
+        "setup": "K",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 8
+      },
+      {
+        "setup": "K-A",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 12
+      },
+      {
+        "setup": "N",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 21
+      },
+      {
+        "setup": "K-B",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 10
+      },
+      {
+        "setup": "K-C",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 13
+      },
+      {
+        "setup": "K-D",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 16
+      },
+      {
+        "setup": "K-E",
+        "model": "unet-mff-se",
+        "status": "complete",
+        "best_epoch": 5
+      },
+      {
+        "setup": "K",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 11
+      },
+      {
+        "setup": "K-A",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 5
+      },
+      {
+        "setup": "N",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 8
+      },
+      {
+        "setup": "K-B",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 7
+      },
+      {
+        "setup": "K-C",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 4
+      },
+      {
+        "setup": "K-D",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 5
+      },
+      {
+        "setup": "K-E",
+        "model": "segformer",
+        "status": "complete",
+        "best_epoch": 6
+      }
+    ]
+  },
+  "regional": {
+    "unet": {
+      "A": {
+        "within": 0.0787105265911206,
+        "held": 0.07762839886729699,
+        "loss": 0.0010821277238236143,
+        "tiles": 15
+      },
+      "B": {
+        "within": 0.2743110120202383,
+        "held": 0.28817752971423494,
+        "loss": -0.01386651769399666,
+        "tiles": 8
+      },
+      "C": {
+        "within": 0.3685950804189401,
+        "held": 0.3600611242183936,
+        "loss": 0.008533956200546533,
+        "tiles": 16
+      },
+      "D": {
+        "within": 0.5650834013916012,
+        "held": 0.5382072150330947,
+        "loss": 0.026876186358506526,
+        "tiles": 21
+      },
+      "E": {
+        "within": 0.35234581227515016,
+        "held": 0.33436899224724637,
+        "loss": 0.017976820027903795,
+        "tiles": 10
+      },
+      "mean": {
+        "within": 0.3278091665394101,
+        "held": 0.3196886520160533,
+        "loss": 0.008120514523356761,
+        "tiles": 70
+      }
+    },
+    "prithvi": {
+      "A": {
+        "within": 0.2227428218329268,
+        "held": 0.13206308540795558,
+        "loss": 0.09067973642497121,
+        "tiles": 15
+      },
+      "B": {
+        "within": 0.32824180139590536,
+        "held": 0.3398180890658793,
+        "loss": -0.011576287669973928,
+        "tiles": 8
+      },
+      "C": {
+        "within": 0.27533471131222553,
+        "held": 0.2978028551717459,
+        "loss": -0.02246814385952034,
+        "tiles": 16
+      },
+      "D": {
+        "within": 0.6118430424919442,
+        "held": 0.6126828942335805,
+        "loss": -0.000839851741636255,
+        "tiles": 21
+      },
+      "E": {
+        "within": 0.4628867540524014,
+        "held": 0.40588468928553456,
+        "loss": 0.05700206476686681,
+        "tiles": 10
+      },
+      "mean": {
+        "within": 0.38020982621708066,
+        "held": 0.35765032263293917,
+        "loss": 0.0225595035841415,
+        "tiles": 70
+      }
+    },
+    "unet-se": {
+      "A": {
+        "within": 0.08934742567412175,
+        "held": 0.06442552098109415,
+        "loss": 0.024921904693027602,
+        "tiles": 15
+      },
+      "B": {
+        "within": 0.29345092162481723,
+        "held": 0.301808478284777,
+        "loss": -0.008357556659959797,
+        "tiles": 8
+      },
+      "C": {
+        "within": 0.36833676651353997,
+        "held": 0.37318351364796293,
+        "loss": -0.004846747134422957,
+        "tiles": 16
+      },
+      "D": {
+        "within": 0.5742785471753997,
+        "held": 0.5456121820046193,
+        "loss": 0.028666365170780472,
+        "tiles": 21
+      },
+      "E": {
+        "within": 0.3620084592335626,
+        "held": 0.3401637273490722,
+        "loss": 0.02184473188449043,
+        "tiles": 10
+      },
+      "mean": {
+        "within": 0.33748442404428824,
+        "held": 0.32503868445350503,
+        "loss": 0.01244573959078315,
+        "tiles": 70
+      }
+    },
+    "unet-mff-se": {
+      "A": {
+        "within": 0.20185442334709758,
+        "held": 0.0290649322955539,
+        "loss": 0.17278949105154368,
+        "tiles": 15
+      },
+      "B": {
+        "within": 0.3404612639119322,
+        "held": 0.337633385130953,
+        "loss": 0.0028278787809792316,
+        "tiles": 8
+      },
+      "C": {
+        "within": 0.3807471691324156,
+        "held": 0.40467804108776867,
+        "loss": -0.023930871955353095,
+        "tiles": 16
+      },
+      "D": {
+        "within": 0.5599868793216477,
+        "held": 0.5501189127553111,
+        "loss": 0.009867966566336595,
+        "tiles": 21
+      },
+      "E": {
+        "within": 0.3503672989832244,
+        "held": 0.31946173197121475,
+        "loss": 0.030905567012009638,
+        "tiles": 10
+      },
+      "mean": {
+        "within": 0.36668340693926343,
+        "held": 0.32819140064816027,
+        "loss": 0.038492006291103206,
+        "tiles": 70
+      }
+    },
+    "segformer": {
+      "A": {
+        "within": 0.1936429479451752,
+        "held": 0.17819589054859677,
+        "loss": 0.015447057396578423,
+        "tiles": 15
+      },
+      "B": {
+        "within": 0.26009339150208644,
+        "held": 0.3161827435431734,
+        "loss": -0.05608935204108695,
+        "tiles": 8
+      },
+      "C": {
+        "within": 0.32374640956496825,
+        "held": 0.34958326073443224,
+        "loss": -0.025836851169463992,
+        "tiles": 16
+      },
+      "D": {
+        "within": 0.5753299540256559,
+        "held": 0.5395214907410729,
+        "loss": 0.03580846328458298,
+        "tiles": 21
+      },
+      "E": {
+        "within": 0.3685030293699602,
+        "held": 0.32754455505884655,
+        "loss": 0.04095847431111366,
+        "tiles": 10
+      },
+      "mean": {
+        "within": 0.3442631464815692,
+        "held": 0.3422055881252244,
+        "loss": 0.002057558356344824,
+        "tiles": 70
+      }
+    }
+  },
+  "external": {
+    "unet": {
+      "KP": {
+        "all": {
+          "local": 0.32260684652241595,
+          "foreign": 0.07279509877031275
+        }
+      },
+      "NP": {
+        "all": {
+          "local": 0.8799039442379949,
+          "foreign": 0.6688928003298629
+        },
+        "no_wooded": {
+          "local": 0.9004350824789111,
+          "foreign": 0.6871930932128736
+        }
+      }
+    },
+    "prithvi": {
+      "KP": {
+        "all": {
+          "local": 0.3712334960399809,
+          "foreign": 0.07661998214348999
+        }
+      },
+      "NP": {
+        "all": {
+          "local": 0.8093261858338767,
+          "foreign": 0.6508405681653286
+        },
+        "no_wooded": {
+          "local": 0.8262098748464362,
+          "foreign": 0.6674300934105761
+        }
+      }
+    },
+    "unet-se": {
+      "KP": {
+        "all": {
+          "local": 0.3329139215370385,
+          "foreign": 0.008299343345663339
+        }
+      },
+      "NP": {
+        "all": {
+          "local": 0.8796313330204102,
+          "foreign": 0.7151344055421669
+        },
+        "no_wooded": {
+          "local": 0.8987837321184112,
+          "foreign": 0.7355003427995824
+        }
+      }
+    },
+    "unet-mff-se": {
+      "KP": {
+        "all": {
+          "local": 0.36602300460117737,
+          "foreign": 0.2564467934308154
+        }
+      },
+      "NP": {
+        "all": {
+          "local": 0.8776886275592991,
+          "foreign": 0.6534197285859068
+        },
+        "no_wooded": {
+          "local": 0.9000385006597109,
+          "foreign": 0.6703442148213168
+        }
+      }
+    },
+    "segformer": {
+      "KP": {
+        "all": {
+          "local": 0.3370358372903776,
+          "foreign": 0.22333747157456021
+        }
+      },
+      "NP": {
+        "all": {
+          "local": 0.853210422127557,
+          "foreign": 0.755137291775828
+        },
+        "no_wooded": {
+          "local": 0.8705609642735612,
+          "foreign": 0.7749897401903476
+        }
+      }
+    }
+  }
+}

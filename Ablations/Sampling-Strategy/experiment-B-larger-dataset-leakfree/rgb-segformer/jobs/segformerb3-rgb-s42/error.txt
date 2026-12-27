@@ -1,0 +1,63 @@
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 46028.43it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 47711.76it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 44349.05it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 53035.80it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 50764.60it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 46965.67it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 49293.04it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.

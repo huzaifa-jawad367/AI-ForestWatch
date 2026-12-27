@@ -1,0 +1,86 @@
+[
+  {
+    "model_id": "vanilla-unet-ms-s42",
+    "parameter_hashes": {
+      "encoder_1.conv1.weight": "b4f74610b744b7ec463f2489312dc1994a1adfff275d3f10d0868a2e503b8756",
+      "encoder_1.conv2.weight": "a04c3bcc45d23335c214930d44e4dace847d5e7e1f27f194d9e172377d792953",
+      "encoder_2.conv1.weight": "a8999446d8c2dcfd0e9fc1e8bdd7d9cc81b48e22878b49cf9fc970db54a8f379",
+      "encoder_2.conv2.weight": "ac00f4def262c892b07ccf2efe34de773528ebc3b52930fbe7dc917f5a30d2b3",
+      "binary_last_conv.weight": "5698013de78208a5a0121af2fc0a3df26296f856ff8b3b362d250dfac578a36c"
+    },
+    "next_torch_shuffle_prefix": [
+      69,
+      1,
+      67,
+      7,
+      120,
+      37,
+      108,
+      42,
+      29,
+      113,
+      93,
+      65,
+      110,
+      61,
+      36,
+      14
+    ]
+  },
+  {
+    "model_id": "unet-se-ms-s42",
+    "parameter_hashes": {
+      "encoder_1.conv1.weight": "b4f74610b744b7ec463f2489312dc1994a1adfff275d3f10d0868a2e503b8756",
+      "encoder_1.conv2.weight": "a04c3bcc45d23335c214930d44e4dace847d5e7e1f27f194d9e172377d792953",
+      "encoder_2.conv1.weight": "a8999446d8c2dcfd0e9fc1e8bdd7d9cc81b48e22878b49cf9fc970db54a8f379",
+      "encoder_2.conv2.weight": "7c313ca0f51af90d39260e74adfdc2e525b81903bd25d9d4483b643830051d67",
+      "binary_last_conv.weight": "eaaedc43d5d0d0c2e5355939499f02a578f2935e7af289cfe05e28a94ffec850"
+    },
+    "next_torch_shuffle_prefix": [
+      78,
+      92,
+      39,
+      61,
+      76,
+      35,
+      72,
+      86,
+      31,
+      125,
+      113,
+      122,
+      85,
+      54,
+      90,
+      56
+    ]
+  },
+  {
+    "model_id": "unet-mff-se-ms-s42",
+    "parameter_hashes": {
+      "encoder_1.conv1.weight": "b4f74610b744b7ec463f2489312dc1994a1adfff275d3f10d0868a2e503b8756",
+      "encoder_1.conv2.weight": "a04c3bcc45d23335c214930d44e4dace847d5e7e1f27f194d9e172377d792953",
+      "encoder_2.conv1.weight": "a8999446d8c2dcfd0e9fc1e8bdd7d9cc81b48e22878b49cf9fc970db54a8f379",
+      "encoder_2.conv2.weight": "7c313ca0f51af90d39260e74adfdc2e525b81903bd25d9d4483b643830051d67",
+      "binary_last_conv.weight": "fa1db4c5cc1b4d77f8c8e2dc9dd3c9073cf1786e908bcbf1b0704ee56092e076"
+    },
+    "next_torch_shuffle_prefix": [
+      71,
+      119,
+      106,
+      15,
+      28,
+      36,
+      35,
+      57,
+      2,
+      82,
+      117,
+      17,
+      86,
+      108,
+      69,
+      115
+    ]
+  }
+]

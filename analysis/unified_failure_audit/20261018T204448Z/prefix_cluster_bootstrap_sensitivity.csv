@@ -1,0 +1,7 @@
+baseline,variant,clusters,ci_low,ci_high,method
+vanilla-unet-ms-s42,unet-se-ms-s42,17,-0.014982081120344179,0.0060517696101591205,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters
+vanilla-unet-ms-s42,unet-mff-se-ms-s42,17,-0.011015730984846775,0.003261956421065561,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters
+vanilla-unet-ms-s123,unet-se-ms-s123,17,-0.011637730756041532,0.008597288912138339,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters
+vanilla-unet-ms-s123,unet-mff-se-ms-s123,17,-0.009882172215053836,0.017197329707830018,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters
+vanilla-unet-ms-s2024,unet-se-ms-s2024,17,-0.009308728697014514,0.011481775954413024,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters
+vanilla-unet-ms-s2024,unet-mff-se-ms-s2024,17,-0.01793340007854708,0.00017010502791970863,2000 paired filename-prefix cluster resamples; seed42; descriptive sensitivity only; not verified independent geographic clusters

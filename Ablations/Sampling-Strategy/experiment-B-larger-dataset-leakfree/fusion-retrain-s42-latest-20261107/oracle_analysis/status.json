@@ -1,0 +1,16 @@
+{
+  "stage": "completed",
+  "heartbeat_unix": 1794132339.092005,
+  "pid": 7600,
+  "models": 8,
+  "policies": [
+    "best_val_loss",
+    "best_val_accuracy"
+  ],
+  "splits": [
+    "val",
+    "test"
+  ],
+  "test_used_for_selection": false,
+  "oracle_is_deployable": false
+}

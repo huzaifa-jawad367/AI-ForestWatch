@@ -1,0 +1,2 @@
+run_id,global_step,budget_epoch,epoch,learning_rate,batch_loss_weighted_focal,batch_common_unweighted_focal,preclip_grad_norm,clip_threshold,clipped,crops_this_step,crops_seen,source_exposures_cumulative,unique_training_sources_seen,data_loader_wait_seconds,step_wall_seconds,elapsed_seconds,scheduler_epoch_position
+karak-unetmff-ms-s42-smoke,1,0.002150537634408602,1,0.0003,0.23432572185993195,0.24779349220946953,2.503549575805664,0.5,True,32,32,32,32,0.1768984999944223,0.7846373999927891,1.0649938999995356,0

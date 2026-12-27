@@ -1,0 +1,23 @@
+{
+  "name": "full-mff-encse",
+  "architecture": {
+    "input_channels": 18,
+    "num_classes": 2,
+    "topology": "ENC_4_DEC_4",
+    "use_mff": true,
+    "use_se": true,
+    "full_width": true,
+    "residual_mff": false,
+    "identity_se": false,
+    "se_reduction": 16,
+    "dropout_p": 0.6,
+    "se_flags": {
+      "input": false,
+      "encoder": true,
+      "decoder": false,
+      "bottleneck": false
+    }
+  },
+  "hypothesis": "Restore original skip widths, changing only fusion output capacity from the matched compact encoder-SE variant.",
+  "augmentation": "A1"
+}

@@ -1,0 +1,135 @@
+{
+  "name": "ExperimentA_Landsat8_UNet_MS_v3",
+  "n_gpu": 1,
+  "arch": {
+    "type": "UNet",
+    "args": {
+      "input_channels": 18,
+      "num_classes": 2,
+      "topology": "ENC_4_DEC_4"
+    }
+  },
+  "train_data_loader": {
+    "type": "Landsat8TrainDataLoader",
+    "args": {
+      "data_dir": "Data/train/training_2015_pickled_data_18bands",
+      "data_split_lists_path": "Data/train/temp_split_18bands",
+      "batch_size": 32,
+      "model_input_size": 128,
+      "bands": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "num_classes": 2,
+      "one_hot": true,
+      "split_manifest": "config/protocol_v3/artifacts/small/split.json",
+      "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+      "normalization_path": "config/protocol_v3/artifacts/small/normalization.json",
+      "normalization_sha256": "5835d8c93a1904ebe06d81ce00058d5f23bf3f5bc930d717e4168dabf676f0be",
+      "input_clip": 10.0,
+      "num_workers": 0
+    }
+  },
+  "optimizer": {
+    "type": "AdamW",
+    "args": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    }
+  },
+  "loss": "focal_loss2d",
+  "metrics": [
+    "accuracy",
+    "f1_score",
+    "precision",
+    "recall",
+    "compute_iou"
+  ],
+  "lr_scheduler": {
+    "type": "CosineAnnealingLR",
+    "args": {
+      "T_max": 60,
+      "eta_min": 1e-06
+    }
+  },
+  "trainer": {
+    "epochs": 60,
+    "save_dir": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight4\\artifacts",
+    "pretrained_model": null,
+    "save_period": 10000,
+    "verbosity": 2,
+    "monitor": "min val_loss",
+    "early_stop": 10,
+    "grad_clip_max_norm": 0.5,
+    "mode": "train",
+    "amp": false,
+    "precision": "fp32",
+    "mask_unknown_labels": true,
+    "unknown_label": 0,
+    "ignore_index": -100
+  },
+  "protocol_id": "ai_forestwatch_3seed_fp32_v3",
+  "seed": 42,
+  "visualizations": {
+    "enabled": false
+  },
+  "protocol_ablation": {
+    "job": "experiment-A-random16",
+    "weighting": "W1",
+    "gamma": 2,
+    "class_weights": [
+      10.0,
+      16.015226643744583
+    ],
+    "class_weights_sha256": "466174b0c046d4c4abbfc9e1d677a52385e7a70efe07499bcf232968fd45b49d"
+  },
+  "sampling_ablation": {
+    "strategy": "random-16",
+    "crops_per_tile_per_sampling_epoch": 16,
+    "updates_per_budget_epoch": 2360,
+    "max_optimizer_steps": 1,
+    "reference_crops_per_budget_epoch": 75520,
+    "output_root": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight4",
+    "seed": 42,
+    "sampling_epochs_per_budget_epoch": 16
+  },
+  "experiment_A": {
+    "experiment_id": "A-early-step-validation-v1",
+    "run_id": "vanilla-unet-ms-s42-preflight4",
+    "validation_steps": [
+      1
+    ],
+    "max_optimizer_steps": 1,
+    "updates_per_budget_epoch": 2360,
+    "strategy": "random-16",
+    "random_crops_per_source_per_sampling_epoch": 16,
+    "expected_initial_state_sha256": "af041fb3f473402edef29682df34d66810d847e865a602acff50fe028b1235d5",
+    "prior_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\protocol-lr-weighting-p10\\jobs\\weighting-W1\\models\\Landsat8_UNet_MS_v3\\UNet\\unet_ms_s42\\model_best.pth",
+    "validation_population_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+    "validation_tile_policy": "four nonoverlapping 128x128 quadrants per complete 256x256 tile",
+    "selection_threshold": 0.5,
+    "primary_selection_criterion": "minimum full-validation corrected W1 focal loss",
+    "git": {
+      "commit": "77e0b5db27331638df8094c1dd319ed25e124d37",
+      "branch": "ablations/sampling-strategy",
+      "dirty": true
+    },
+    "resolved_config_sha256": "2b30d267caaa5a6c230fd9073cf4c07b03f43df15d544dd8d4cc2b2d6eb5d466"
+  }
+}

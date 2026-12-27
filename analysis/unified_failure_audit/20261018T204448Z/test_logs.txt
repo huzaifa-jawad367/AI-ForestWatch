@@ -1,0 +1,14 @@
+test_alignment (analysis.unified_failure_audit.tests.AuditTests.test_alignment) ... ok
+test_bootstrap_tiles (analysis.unified_failure_audit.tests.AuditTests.test_bootstrap_tiles) ... ok
+test_boundaries (analysis.unified_failure_audit.tests.AuditTests.test_boundaries) ... ok
+test_coordinates (analysis.unified_failure_audit.tests.AuditTests.test_coordinates) ... ok
+test_mapping_softmax (analysis.unified_failure_audit.tests.AuditTests.test_mapping_softmax) ... ok
+test_membership (analysis.unified_failure_audit.tests.AuditTests.test_membership) ... ok
+test_overlap_rescue_oracle (analysis.unified_failure_audit.tests.AuditTests.test_overlap_rescue_oracle) ... ok
+test_regions_and_all_model_denominators (analysis.unified_failure_audit.tests.AuditTests.test_regions_and_all_model_denominators) ... ok
+test_unknown_and_confusion (analysis.unified_failure_audit.tests.AuditTests.test_unknown_and_confusion) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.267s
+
+OK

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "numbered_documents": 56,
+  "moved_source_documents": 50,
+  "source_hashes_verified": 50,
+  "preserved_original_figures": 382,
+  "raster_images_verified": 383,
+  "local_links_checked": 957,
+  "image_references_checked": 446,
+  "broken_links": [],
+  "training_launched": false,
+  "inference_launched": false
+}

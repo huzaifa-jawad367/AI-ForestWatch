@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "optimizer_steps": 27900,
+  "epochs": 60.0,
+  "early_stopping": false
+}

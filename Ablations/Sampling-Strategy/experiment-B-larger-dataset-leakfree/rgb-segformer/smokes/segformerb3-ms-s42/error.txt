@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 60023.77it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.weight                     | UNEXPECTED |                                                                                                  
+classifier.bias                       | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.

@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "architecture": "UNetSE",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 62,
+  "runtime_seconds": 6.9432941999984905,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.17019405565638354,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\smokes\\unetse-rgb-s42\\artifacts\\models\\ExperimentB_UNetSE_RGB_smoke\\UNetSE\\unetse-rgb-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "4771561a596f5050079a296003a2c1851b860205e5fc28831f1628afc1c33daf"
+    },
+    "best_val_forest_iou": {
+      "value": 0.10474588520464452,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\smokes\\unetse-rgb-s42\\artifacts\\models\\ExperimentB_UNetSE_RGB_smoke\\UNetSE\\unetse-rgb-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "9106ce729e58ee95d09af8eaecb1f63417e6b272cb562a486041997e47e6331c"
+    },
+    "best_val_miou": {
+      "value": 0.42612809259399786,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\smokes\\unetse-rgb-s42\\artifacts\\models\\ExperimentB_UNetSE_RGB_smoke\\UNetSE\\unetse-rgb-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "f6da4f96420404913eb5ae192d1072bf8bd6aaf35f95742957cc644f8674db57"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\smokes\\unetse-rgb-s42\\artifacts\\models\\ExperimentB_UNetSE_RGB_smoke\\UNetSE\\unetse-rgb-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 0,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116
+}

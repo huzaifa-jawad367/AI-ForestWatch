@@ -1,0 +1,61 @@
+{
+  "status": "decided",
+  "seed": 42,
+  "epochs": 60,
+  "early_stopping": false,
+  "optimizer_steps": 27900,
+  "followup_jobs": [
+    "se-only-s42",
+    "full-mff-only-s42"
+  ],
+  "maximum_additional_training_runs": 2,
+  "reason": "Deep encoder information already affects predictions despite weak mff4 output influence. The remaining useful question is whether MFF and SE have separate or interacting effects; complete the paired factorial.",
+  "selected_checkpoint_iou_delta": -0.0040983565617543904,
+  "selected_checkpoint_miou_delta": 0.004171809214158051,
+  "meaningful_combined_gain": false,
+  "weak_deep_encoder_influence": false,
+  "encoder_evidence": [
+    {
+      "snapshot": "selected_min_loss",
+      "case": "encoder4_zero",
+      "absolute_iou_change": 0.0004619591673220569,
+      "mean_probability_change": 0.02344427446924738
+    },
+    {
+      "snapshot": "selected_min_loss",
+      "case": "encoder4_shuffle",
+      "absolute_iou_change": 0.006517687181158638,
+      "mean_probability_change": 0.032000573811428866
+    },
+    {
+      "snapshot": "epoch60",
+      "case": "encoder4_zero",
+      "absolute_iou_change": 0.013950881938214144,
+      "mean_probability_change": 0.06713740077423658
+    },
+    {
+      "snapshot": "epoch60",
+      "case": "encoder4_shuffle",
+      "absolute_iou_change": 0.0072016805991428345,
+      "mean_probability_change": 0.055305613045290594
+    }
+  ],
+  "threshold_caveat": "Operational follow-up routing thresholds, not statistical significance tests; specified before full pair completion.",
+  "early_stopping_replay": {
+    "vanilla-s42": {
+      "simulated_stop_epoch": 38.0,
+      "selected_epoch": 28.0,
+      "selected_forest_iou": 0.5441446552127576,
+      "full60_selected_epoch": 28.0
+    },
+    "full-mff-encse-s42": {
+      "simulated_stop_epoch": 23.0,
+      "selected_epoch": 13.0,
+      "selected_forest_iou": 0.5400462986510032,
+      "full60_selected_epoch": 13.0
+    }
+  },
+  "pairing_verified_updates": 27900,
+  "test_used": false,
+  "uncertainty": "Single seed and repeatedly reused validation population; no architecture superiority or causal sufficiency is claimed."
+}

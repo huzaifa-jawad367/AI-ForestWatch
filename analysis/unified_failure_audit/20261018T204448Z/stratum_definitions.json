@@ -1,0 +1,21 @@
+{
+  "edges": {
+    "forest_prevalence": [
+      0.013353893970779827,
+      0.17147039669854594,
+      0.3948146995682234
+    ],
+    "valid_fraction": [
+      0.548553466796875,
+      0.9661636352539062,
+      1.0
+    ],
+    "baseline_difficulty": [
+      0.4087007330174829,
+      0.684027841073516,
+      0.9802181602685197
+    ]
+  },
+  "method": "validation-source quartiles, right insertion for ties; baseline difficulty = 1 - Vanilla s42 tile Forest IoU; undefined kept separately",
+  "interpretation": "exploratory descriptive grouping, no geographic independence or causal claim"
+}

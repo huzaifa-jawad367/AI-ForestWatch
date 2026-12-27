@@ -1,0 +1,12 @@
+{
+  "status": "training_stopped_at_user_request",
+  "last_observed_run": "unet-rgb-s123",
+  "last_observed_global_step": 14600,
+  "last_observed_sampling_epoch": 31.397849462365592,
+  "terminated_pids": [
+    33388,
+    34336,
+    21140
+  ],
+  "statement": "Saved checkpoints preserved; later processes in this audit perform inference/analysis only. No training restart authorized. Last observation is not a claim that unsaved updates were checkpointed."
+}

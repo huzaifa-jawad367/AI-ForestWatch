@@ -1,0 +1,6 @@
+{
+  "canonical": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\initial\\segformer-ms.pth",
+  "canonical_sha256": "8ed73cb4b4904e13435b2ff849ab48c0317600ecdc1ec25541a52f11931ebd0a",
+  "copied_tensors": 644,
+  "all_compatible_tensors_equal": true
+}

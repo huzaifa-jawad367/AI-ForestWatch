@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 337, in <module>
+    else:suite(a.hours)
+         ~~~~~^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 328, in suite
+    execute(job,60)
+    ~~~~~~~^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 285, in execute
+    if proc.returncode:raise RuntimeError(f'Trial {job} failed; see suite-error.txt; stopped instead of propagating an invalid ranking')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Trial rgb-reference failed; see suite-error.txt; stopped instead of propagating an invalid ranking

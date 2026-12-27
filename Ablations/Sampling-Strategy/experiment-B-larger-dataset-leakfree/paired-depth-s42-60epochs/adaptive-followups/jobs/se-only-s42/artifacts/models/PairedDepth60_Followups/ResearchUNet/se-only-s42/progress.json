@@ -1,0 +1,12 @@
+{
+  "status": "running",
+  "global_step": 7600,
+  "max_optimizer_steps": 27900,
+  "budget_epoch": 16.344086021505376,
+  "crops_seen": 243200,
+  "source_exposures_cumulative": 243200,
+  "unique_training_sources_seen": 929,
+  "elapsed_seconds": 2114.1221042,
+  "current_lr": 0.00025053502565064933,
+  "bad_validation_epochs": 7
+}

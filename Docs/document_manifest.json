@@ -1,0 +1,2468 @@
+{
+  "consolidated": "2026-10-28",
+  "documents": [
+    {
+      "index": 3,
+      "source": "Ablations/Sampling-Strategy/README.md",
+      "destination": "Docs/3-sampling-ablation-protocol.md",
+      "title": "Sampling ablation protocol",
+      "date": "2026-10-04",
+      "stage": "sampling",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/README.txt",
+      "source_sha256": "f1517b2b82c9d692b05c7984a7144efb132941dc975dd1a65a7ba4d46f62eb05",
+      "document_sha256": "a7feeb02a871b4ce090836462afebc88a4b64ca0bf60119eab1f6b043aa81e88"
+    },
+    {
+      "index": 4,
+      "source": "Ablations/Sampling-Strategy/SUMMARY.md",
+      "destination": "Docs/4-initial-sampling-run.md",
+      "title": "Initial interrupted sampling run",
+      "date": "2026-10-04",
+      "stage": "sampling",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/SUMMARY.txt",
+      "source_sha256": "f050ea254940eb8e8a0b18fe90c2cbf1e04d0cc4ad8939ea9d24350f72952c17",
+      "document_sha256": "8788cb5cbadda2175dcf2d5aab2b04a84f7daabae29a4f9656877f8d874b42ec"
+    },
+    {
+      "index": 5,
+      "source": "Ablations/Sampling-Strategy/max-sampling-p50/SUMMARY.md",
+      "destination": "Docs/5-random-crop-sampling-results.md",
+      "title": "Random-32, Random-16 and Random-8 results",
+      "date": "2026-10-04\u201306",
+      "stage": "sampling",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/max-sampling-p50/SUMMARY.txt",
+      "source_sha256": "f803ad67619f8b4929100aa8adcf0f296db27cae4a9e28576a083f50eceef587",
+      "document_sha256": "60ad991dbbcd648e213aff96ee9e1b37d4d26a1ecba9ce1324ae8cdec87a7c09"
+    },
+    {
+      "index": 6,
+      "source": "Ablations/Sampling-Strategy/baseline-p20/SUMMARY.md",
+      "destination": "Docs/6-dense-baseline-patience-20.md",
+      "title": "Dense baseline with patience 20",
+      "date": "2026-10-06\u201307",
+      "stage": "sampling",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/baseline-p20/SUMMARY.txt",
+      "source_sha256": "85db7b3f3e0dcba34b7a1cdc7fc936c50aeae09c65cabf7b40e493f9295040fc",
+      "document_sha256": "d4849079622daa0fadc107be99a29eaf9f2081fcd3726d6432e733d20d9562e4"
+    },
+    {
+      "index": 7,
+      "source": "Ablations/Sampling-Strategy/max-sampling-p50/test-comparison/RESULTS.md",
+      "destination": "Docs/7-sampling-test-and-model69-comparison.md",
+      "title": "Sampling test protocols and Model69 comparison",
+      "date": "2026-10-06\u201307",
+      "stage": "sampling-test",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/max-sampling-p50/test-comparison/RESULTS.txt",
+      "source_sha256": "1ac6cc62830430ee3e75ef20b0e8341f3ed478c1f811c4119a0a1870f24d172a",
+      "document_sha256": "e965ce107b31779ceef3648e87a882902d277640230cdf13d37ffca6c7532586"
+    },
+    {
+      "index": 8,
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/README.md",
+      "destination": "Docs/8-learning-rate-and-weighting-protocol.md",
+      "title": "Learning-rate and class-weighting protocol",
+      "date": "2026-10-08",
+      "stage": "weighting",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/README.txt",
+      "source_sha256": "20a2e7061c869d0b29b13af22987a56983847e6ce11e2915802d63b0ef4ed3c5",
+      "document_sha256": "26d1a80ac96b37b9426679626b8050f5535eeeeeadbfe4fc92c7d9ab0cf90a65"
+    },
+    {
+      "index": 9,
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/SUMMARY.md",
+      "destination": "Docs/9-learning-rate-and-weighting-results.md",
+      "title": "Learning-rate and class-weighting results",
+      "date": "2026-10-08\u201309",
+      "stage": "weighting",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/SUMMARY.txt",
+      "source_sha256": "87b54ce90bff96275c466969e091d4b34b55adb4f77167d881a2f527ed3a75cd",
+      "document_sha256": "442b3f447bd03ab848d7aa25e5e464f4c29c1bb6c31ec63e2290c22a1c504e24"
+    },
+    {
+      "index": 10,
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/FINAL_PROTOCOL.md",
+      "destination": "Docs/10-first-frozen-unet-recipe.md",
+      "title": "First frozen UNet-family recipe",
+      "date": "2026-10-09",
+      "stage": "weighting",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/FINAL_PROTOCOL.txt",
+      "source_sha256": "a8d35e9436ee3b3f6aaa45e19b27f694cce93db749645f2c13ec0b7a2fce30f6",
+      "document_sha256": "35652bb93e837c2bef92fbabc8731e711b4471c701687a74f2771fa80dbb51fc"
+    },
+    {
+      "index": 11,
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/TEST_RESULTS.md",
+      "destination": "Docs/11-learning-rate-and-weighting-test-results.md",
+      "title": "Protocol ablation descriptive test results",
+      "date": "2026-10-09",
+      "stage": "sampling-test",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/TEST_RESULTS.txt",
+      "source_sha256": "ef962a31120eb8214d9d8cf23887efc9af032c21615e44762164830ccf8eaff3",
+      "document_sha256": "bec97d03f93ca00f178ab60bdf6a4b16c407d3ecc6e810c4df07ab6deb88bed4"
+    },
+    {
+      "index": 12,
+      "source": "Ablations/Sampling-Strategy/architecture-ms-final/README.md",
+      "destination": "Docs/12-small-dataset-architecture-protocol.md",
+      "title": "Small-dataset MS architecture protocol",
+      "date": "2026-10-11",
+      "stage": "small-architecture",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/architecture-ms-final/README.txt",
+      "source_sha256": "3903f8aa13d4194644efdf27610f3d58abff37d839a9bde54f4ed1e3b8e1a6b9",
+      "document_sha256": "82c1a73d11b18459aee6e4f40bfd8775837debd465941d737d29f3329d8a228b"
+    },
+    {
+      "index": 13,
+      "source": "Ablations/Sampling-Strategy/architecture-ms-final/SUMMARY.md",
+      "destination": "Docs/13-small-dataset-architecture-results.md",
+      "title": "Small-dataset MS architecture results",
+      "date": "2026-10-11\u201312",
+      "stage": "small-architecture",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/architecture-ms-final/SUMMARY.txt",
+      "source_sha256": "cd35674f8abd01a3ed5cd105986aadb04a1dc7f53c039d60f44ce897d05661f2",
+      "document_sha256": "b50aae4f93a2c1f764b24a12cb79a775d0b9fb9bcd87a4326f2e508c91e0d413"
+    },
+    {
+      "index": 14,
+      "source": "Ablations/Sampling-Strategy/architecture-ms-final/ARCHITECTURE_COMPARISON.md",
+      "destination": "Docs/14-small-dataset-architecture-comparison-snapshot.md",
+      "title": "Small-dataset architecture comparison snapshot",
+      "date": "2026-10-11",
+      "stage": "small-architecture",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/architecture-ms-final/ARCHITECTURE_COMPARISON.txt",
+      "source_sha256": "fc0c2c35eeed150eda61e6a56069a374bb4bd3d5e36f2ae938236147cbce94cf",
+      "document_sha256": "106de56fc203e3173c5cbe1d4aee6628e86db0920dc63efd403222a6b7b13294"
+    },
+    {
+      "index": 15,
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/README.md",
+      "destination": "Docs/15-first-five-diagnostics-protocol.md",
+      "title": "First-five architecture diagnostics protocol",
+      "date": "2026-10-12",
+      "stage": "small-diagnostics",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/architecture-diagnostics-first5/README.txt",
+      "source_sha256": "14e1fc88b9668966a5459b32833d434d54fac68c59f69f40a055bcedf4f992e5",
+      "document_sha256": "ed3aca18018548d83e431faf12063ad97c6696a78f079266e3156f2f15ce09e3"
+    },
+    {
+      "index": 16,
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/architecture_diagnostics.md",
+      "destination": "Docs/16-first-five-diagnostics-and-pr-curves.md",
+      "title": "First-five diagnostics and precision\u2013recall curves",
+      "date": "2026-10-12",
+      "stage": "small-diagnostics",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/architecture_diagnostics.txt",
+      "source_sha256": "4a505799843125197ddac4b13e00c275801eb0a5887569baa92a893abf9086e0",
+      "document_sha256": "d3f6b4131fab1ff072cf8a570110bafb176685bdb7d3e8458723eacf65859ad3"
+    },
+    {
+      "index": 17,
+      "source": "Ablations/Sampling-Strategy/experiment-A-early-step/experiment_A_summary.md",
+      "destination": "Docs/17-experiment-a-early-step-validation.md",
+      "title": "Experiment A: early-step validation",
+      "date": "2026-10-12",
+      "stage": "early-step",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-A-early-step/experiment_A_summary.txt",
+      "source_sha256": "12365d8c3635d40dbe7b2c13ff5d1113129e6dd15519bd524fab1b3fe54e847c",
+      "document_sha256": "93d195cbb463b48bb020743d36c3e8ff5da0cd77ef2c5789851a17c9d22eef52"
+    },
+    {
+      "index": 18,
+      "source": "Ablations/Sampling-Strategy/experiment-A-early-step/held-out-test/test_report.md",
+      "destination": "Docs/18-experiment-a-test-results.md",
+      "title": "Experiment A: descriptive held-out test results",
+      "date": "2026-10-12",
+      "stage": "early-step",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-A-early-step/held-out-test/test_report.txt",
+      "source_sha256": "063aa6741dc106e74a279943754aafaf5e585744b8069ae081e133ca32b8dc7f",
+      "document_sha256": "a2883360eec6a103329b42201244e7d624af744f4ef9c6b56ae238b0a9068916"
+    },
+    {
+      "index": 19,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset/experiment_B_preflight.md",
+      "destination": "Docs/19-superseded-experiment-b-preflight.md",
+      "title": "Superseded Experiment B preflight",
+      "date": "2026-10-12",
+      "stage": "superseded",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset/experiment_B_preflight.txt",
+      "source_sha256": "8c21f158d977356d2c896b329944f51d02eef72b623e6f8e0e308fe1c8e25da2",
+      "document_sha256": "4c9d15882293e075a3d24a3b3b2134cd167e9515028c9a4b4559382d47f0ddb6"
+    },
+    {
+      "index": 20,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset/SUPERSEDED.md",
+      "destination": "Docs/20-superseded-experiment-b-wrong-split.md",
+      "title": "Experiment B wrong-split run exclusion",
+      "date": "2026-10-12",
+      "stage": "superseded",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset/SUPERSEDED.txt",
+      "source_sha256": "058a9ad75808b5c8634c38baad52ebf34e507d4dc2fba626424301e149b46efc",
+      "document_sha256": "9605464043d0859b1ed3bd4465948e14ee8d3e03f3ce4d699b96a2e9823d3142"
+    },
+    {
+      "index": 21,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/experiment_B_preflight.md",
+      "destination": "Docs/21-leakfree-experiment-b-preflight.md",
+      "title": "Larger leak-free Experiment B preflight",
+      "date": "2026-10-12",
+      "stage": "large",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/experiment_B_preflight.txt",
+      "source_sha256": "ebb0587632af78e4d0b8ee96f2322905ca8f6a6cbd449a49abca2962e6468e8d",
+      "document_sha256": "7b722edb1d14ce50c4653efa7adc9059c6c5058a4e9561ccad7a72258d3ecfa7"
+    },
+    {
+      "index": 22,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/experiment_B_summary.md",
+      "destination": "Docs/22-leakfree-experiment-b-results.md",
+      "title": "Larger leak-free Experiment B results",
+      "date": "2026-10-12\u201317",
+      "stage": "large",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/experiment_B_summary.txt",
+      "source_sha256": "d90822da7a625fc09c8f55b178c9bbd962ad25222b0684424e2f451367a9a7e9",
+      "document_sha256": "1521599fb00f8f6d5d66fc0057599db514026a9118c5ac2fd3d9b60b094cf320"
+    },
+    {
+      "index": 23,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/REPORT.md",
+      "destination": "Docs/23-large-dataset-architecture-diagnostics.md",
+      "title": "Larger-dataset architecture diagnostics",
+      "date": "2026-10-17",
+      "stage": "large-diagnostics",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/REPORT.txt",
+      "source_sha256": "63fecf2c364dd2bc7a165e7dacc059f8aabe081460c9410dafce9570c8fc8b23",
+      "document_sha256": "c92961fcf8195017cf224f8a9b6e9532dabc553c8f277459da2a542ae7b1c49f"
+    },
+    {
+      "index": 24,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/inspection_notes.md",
+      "destination": "Docs/24-shared-error-inspection-notes.md",
+      "title": "Shared-error inspection and checkpoint reproduction",
+      "date": "2026-10-17",
+      "stage": "large-diagnostics",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/inspection_notes.txt",
+      "source_sha256": "984d964c71580ee645db83caba5b37b4b378b74128665adbba361d0a0d80b381",
+      "document_sha256": "6904a693f8e0a8435bb57e03a440f87b63fbee5231b085b3d7fab4469b1d2bbf"
+    },
+    {
+      "index": 25,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/followup_report.md",
+      "destination": "Docs/25-dropout-followup-results.md",
+      "title": "Targeted dropout 0.6 versus 0.2 follow-up",
+      "date": "2026-10-17",
+      "stage": "large-diagnostics",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/followup_report.txt",
+      "source_sha256": "5ca56b22f341ed9d312f5af9261baa454447644609e0ff6f1f578e6ac9a50907",
+      "document_sha256": "b0fb1fa56297e6de6b98dcd9a455eec22eae5244ebc048621955c4f955529d81"
+    },
+    {
+      "index": 26,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/report_intro.md",
+      "destination": "Docs/26-mff-se-investigation-plan.md",
+      "title": "MFF+SE improvement investigation plan",
+      "date": "2026-10-17",
+      "stage": "improvement",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/report_intro.txt",
+      "source_sha256": "3b90e0e104a03c64f84fa85f0eb7b49c5e7e4f347eee90d9a2412f3b17ce276f",
+      "document_sha256": "266c2bcc710628970f2ff6565cbbb19b131557f438ab24195af2af79a9d1013e"
+    },
+    {
+      "index": 27,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit.md",
+      "destination": "Docs/27-regional-imagery-and-mask-audit.md",
+      "title": "Karak, Hangu and Kohistan imagery/mask audit",
+      "date": "2026-10-17",
+      "stage": "provenance",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit.txt",
+      "source_sha256": "0f3199d75b83707f6cbecfde3e06acf3aebec6d270e45da0d4cbdafa6f1c690e",
+      "document_sha256": "1552db400934ba0e0a8a0c1af015e57a9370c5b82a1ba6a6d2f783835a4b2d85"
+    },
+    {
+      "index": 28,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit_provenance.md",
+      "destination": "Docs/28-regional-source-provenance-followup.md",
+      "title": "Regional source-provenance follow-up",
+      "date": "2026-10-17",
+      "stage": "provenance",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit_provenance.txt",
+      "source_sha256": "46551a805ee92e347d7df5446db4ac449203769ea2c03d2f3e7660c0330ce919",
+      "document_sha256": "9d7d3169506fd6f594d66ed051fbd6d4b60fc1d34a994b52af5d6b6fcbb31a79"
+    },
+    {
+      "index": 29,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/tiny_fit.md",
+      "destination": "Docs/29-tiny-data-fitting-diagnostic.md",
+      "title": "Tiny-data fitting diagnostic",
+      "date": "2026-10-17",
+      "stage": "tiny-fit",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/tiny_fit.txt",
+      "source_sha256": "e7648272ae4c637f5fa8912eac0d51dac022f09489d134405edcbf5a41e35bb8",
+      "document_sha256": "6b6a941de96164e97e9a958ad6528017d883917c79f360a7fa6b3a6b234e3f5d"
+    },
+    {
+      "index": 30,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/pr_analysis.md",
+      "destination": "Docs/30-large-dataset-validation-pr-analysis.md",
+      "title": "Larger-dataset validation precision\u2013recall analysis",
+      "date": "2026-10-17",
+      "stage": "improvement",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/pr_analysis.txt",
+      "source_sha256": "c16c023e4f58b314fb31006a2edba8a2401772a4b65fad97d05f2e7c32358f90",
+      "document_sha256": "f321a2faf0d7959542e964e4d96ebf78be49dbe4a98f7d723f40116b7baa2f1a"
+    },
+    {
+      "index": 31,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/iterations.md",
+      "destination": "Docs/31-mff-se-iteration-decision-log.md",
+      "title": "MFF+SE iteration decision log",
+      "date": "2026-10-17\u201318",
+      "stage": "improvement",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/iterations.txt",
+      "source_sha256": "17df013e02366bbc2124369c2bfcc72d02b3ef6d5b78054e641fbca1ce05269d",
+      "document_sha256": "a2883a56d3233e79263f58996f69194051f2cfb20a938ace9069e6057c363819"
+    },
+    {
+      "index": 32,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/test-report/RESULTS.md",
+      "destination": "Docs/32-mff-se-descriptive-test-comparison.md",
+      "title": "MFF+SE investigation descriptive test comparison",
+      "date": "2026-10-18",
+      "stage": "improvement-test",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/test-report/RESULTS.txt",
+      "source_sha256": "1fde1262983ea7407cca723c10324d506547c87be72836ae72ca5e5ce915a362",
+      "document_sha256": "a138523ebf0c07cb4902f75d83b856d8a70f2e388ee444698ce43b878aca7f90"
+    },
+    {
+      "index": 33,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/conclusion.md",
+      "destination": "Docs/33-mff-se-investigation-conclusion.md",
+      "title": "MFF+SE investigation conclusion",
+      "date": "2026-10-18",
+      "stage": "improvement",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/conclusion.txt",
+      "source_sha256": "a50bdfa0c6e84c4bb2539251629994550e24273d87e5d730b37f5d0a1d9c0651",
+      "document_sha256": "09341332044750f2fd9c2a6d2e445da16b46524948d045956e3bafadda6be533"
+    },
+    {
+      "index": 34,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/REPORT.md",
+      "destination": "Docs/34-mff-se-complete-investigation.md",
+      "title": "Complete MFF+SE improvement investigation",
+      "date": "2026-10-17\u201318",
+      "stage": "improvement",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/REPORT.txt",
+      "source_sha256": "7cbb91aab9c4791eb162cc0df5f1939f526a5d7cbba57eb69ee2e88ce3c0db98",
+      "document_sha256": "d986b38f353a55f052cd8a88b2ba08feca43ffcf88a554c2cd4861ad55c940ac"
+    },
+    {
+      "index": 35,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/REPORT.md",
+      "destination": "Docs/35-rgb-ms-and-segformer-b3-results.md",
+      "title": "RGB/MS UNet-family and SegFormer B3 results",
+      "date": "2026-10-18",
+      "stage": "rgb",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/REPORT.txt",
+      "source_sha256": "a6c12d1a2527e6fd20bbdd8f07aedab8fb4c9b64228201f3e0d3b25e8e77fa6d",
+      "document_sha256": "a14523a981adeb03093a44ce86b87dc3756f4571442803f0ee71298124427dab"
+    },
+    {
+      "index": 36,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/DIAGNOSTICS.md",
+      "destination": "Docs/36-rgb-ms-shared-error-diagnostics.md",
+      "title": "RGB/MS shared errors and PR diagnostics",
+      "date": "2026-10-18",
+      "stage": "rgb",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/DIAGNOSTICS.txt",
+      "source_sha256": "d368a64bc8ef6648115b585de213d01cc8c72cccadf287633fa75285d9ef032c",
+      "document_sha256": "9f82dc184a8396494b0fe934159ff448ab27ab537085b16464e47d986d52c5fb"
+    },
+    {
+      "index": 37,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/INVENTORY.md",
+      "destination": "Docs/37-unified-audit-checkpoint-inventory.md",
+      "title": "Unified failure audit checkpoint inventory",
+      "date": "2026-10-18",
+      "stage": "unified",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/INVENTORY.txt",
+      "source_sha256": "e9947cf58e27114068f4a6ded267e2ab3521e6a0709f2ba21ac42b09c58bbc0d",
+      "document_sha256": "8edc436717b961cf77571282ff956b709fe608f31e854e87503c7914081d3c04"
+    },
+    {
+      "index": 38,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/model69_provenance.md",
+      "destination": "Docs/38-model69-training-provenance.md",
+      "title": "Model69 training-provenance limitations",
+      "date": "2026-10-18\u201319",
+      "stage": "provenance",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/model69_provenance.txt",
+      "source_sha256": "c3b99979b102b575cecb61e356920015818b35f55b0d6b57759cadd73e9f082a",
+      "document_sha256": "e26cd7012fe0d786a2f16c8ecf828b7890e7d77a35cb12eed31277720a696a87"
+    },
+    {
+      "index": 39,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/image_quality_notes.md",
+      "destination": "Docs/39-image-quality-proxy-definitions.md",
+      "title": "Image-quality proxy definitions",
+      "date": "2026-10-18\u201319",
+      "stage": "provenance",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/image_quality_notes.txt",
+      "source_sha256": "9894f399d5d16baf22fb6328107887c8ba4e7e486d83a38bc678d69826a7546a",
+      "document_sha256": "985b4559191fe2d7a0deda8318e5d0d96b56fc7765a683282027e06ba92e501e"
+    },
+    {
+      "index": 40,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/raw_input_notes.md",
+      "destination": "Docs/40-raw-input-validity-definitions.md",
+      "title": "Raw-input validity definitions",
+      "date": "2026-10-18\u201319",
+      "stage": "provenance",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/raw_input_notes.txt",
+      "source_sha256": "5a0f5ebcdc215c8ba704a1c581758ac30ee14540b80a23c47eada3a732f5da8c",
+      "document_sha256": "0bb9f4b955c7de32d54bbfff3e110a66979630adf8dcd017d4546a5e6c5294f2"
+    },
+    {
+      "index": 41,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/provenance_findings.md",
+      "destination": "Docs/41-small-large-membership-and-provenance.md",
+      "title": "Corrected small/large membership and provenance",
+      "date": "2026-10-18\u201319",
+      "stage": "leakage",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/provenance_findings.txt",
+      "source_sha256": "440c9aea889ba1144164fdf4c9c9c640d41df640990395c2a04baf300b88f78d",
+      "document_sha256": "045501b6ba377031cef0fa9fbc4f3bf91d229bedea2664ef1535d0f662b348a3"
+    },
+    {
+      "index": 42,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/REPORT.md",
+      "destination": "Docs/42-unified-cross-model-failure-audit.md",
+      "title": "Unified cross-model failure audit",
+      "date": "2026-10-18\u201320",
+      "stage": "unified",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/REPORT.txt",
+      "source_sha256": "b9fc8997145be18ce522b05f456cfafb7a1a41684e82f04e95c34fbbdf310e13",
+      "document_sha256": "916ff639f2c4cd3d1482a08fadea0d89de483b60b3812b6d2e9edc539dc61f33"
+    },
+    {
+      "index": 43,
+      "source": "analysis/unified_failure_audit/20261018T204448Z/TRAINING_PIPELINE_AUDIT.md",
+      "destination": "Docs/43-training-pipeline-audit.md",
+      "title": "Training-pipeline audit and paired-comparison design",
+      "date": "2026-10-20",
+      "stage": "pipeline",
+      "source_archive": "Docs/assets/report-sources/analysis/unified_failure_audit/20261018T204448Z/TRAINING_PIPELINE_AUDIT.txt",
+      "source_sha256": "c55d24ab5d812d837d7ac5c5758c7b0d954ddb660a7d5424d6c8262c86fa90e9",
+      "document_sha256": "84d230d6c7c90d857d54482c902affa1eed6905fb877d991eddcdb6f93a2b62a"
+    },
+    {
+      "index": 44,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/README.md",
+      "destination": "Docs/44-paired-depth-60-epoch-protocol.md",
+      "title": "Paired depth experiment: 60-epoch protocol",
+      "date": "2026-10-20",
+      "stage": "paired",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/README.txt",
+      "source_sha256": "da79380d5f581d2ea78bef8b2a79d0235fb10b5d58c714b77de9eafc36fe688d",
+      "document_sha256": "595beee620d951296bb5a318f50869b5d150d6a57d4358c1641984c8d1c72dae"
+    },
+    {
+      "index": 45,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/REPORT.md",
+      "destination": "Docs/45-paired-depth-60-epoch-results.md",
+      "title": "Paired Vanilla versus full-width MFF+SE results",
+      "date": "2026-10-20\u201321",
+      "stage": "paired",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/REPORT.txt",
+      "source_sha256": "7836f641c3be5688584b192cef397d9f89ef877effd2bd2239680fee85728acf",
+      "document_sha256": "961a4df34525bea16835d767555ef5e27a79039828fefab1a80ad7a2fce0abb6"
+    },
+    {
+      "index": 46,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/MONITOR_PLAN.md",
+      "destination": "Docs/46-paired-depth-monitoring-and-followup-plan.md",
+      "title": "Paired-depth monitoring and follow-up routing",
+      "date": "2026-10-20\u201321",
+      "stage": "paired",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/MONITOR_PLAN.txt",
+      "source_sha256": "88f7b2587035ee24f12fe7467342f88abbb435ef1994f5289c5d23e358c4a92e",
+      "document_sha256": "cf7ab82d710b0b063bb421df570318c4bec428016e5c6e1e015cdf5a4e1bae4c"
+    },
+    {
+      "index": 47,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/FOLLOWUP_ANALYSIS.md",
+      "destination": "Docs/47-paired-depth-followup-analysis.md",
+      "title": "Paired-depth interpretation and factorial follow-ups",
+      "date": "2026-10-21",
+      "stage": "paired",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/FOLLOWUP_ANALYSIS.txt",
+      "source_sha256": "5e0645f6e7c9f94f00135f89f661a2b4494eb463f75c9dabca312c1e269b3b99",
+      "document_sha256": "461f065d27497130e8e4e0d6723182df07d5f8d8503b4e10240026d9b3d796d1"
+    },
+    {
+      "index": 48,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/PLAN.md",
+      "destination": "Docs/48-segformer-optimization-plan.md",
+      "title": "SegFormer B3 optimization plan",
+      "date": "2026-10-21",
+      "stage": "segformer",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/PLAN.txt",
+      "source_sha256": "15e6fb0e0c31551483dc63134a37e27fb056b441dfbc67d902766859abf7e29b",
+      "document_sha256": "59ed65fa06afa37857f3b3b549e1b4c1ad6bad5fe54917692532718f65fe7000"
+    },
+    {
+      "index": 49,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/README.md",
+      "destination": "Docs/49-segformer-optimization-runbook.md",
+      "title": "SegFormer optimization runbook and queue repair",
+      "date": "2026-10-21\u201322",
+      "stage": "segformer",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/README.txt",
+      "source_sha256": "a59652ed0e3c55af56bf57b61eaf988f7592454a11215a1602b8b820d03feedc",
+      "document_sha256": "3c962e66609567ec668dfa48d25fd9127df111176910d4ca497f72ddedf3d7d7"
+    },
+    {
+      "index": 50,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/REPORT.md",
+      "destination": "Docs/50-segformer-optimization-results.md",
+      "title": "SegFormer optimization results and actual run status",
+      "date": "2026-10-21\u201322",
+      "stage": "segformer",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/REPORT.txt",
+      "source_sha256": "97f574ec2b6afd7ead49a219c67e02dbc100ffc539ed32136bda76649f81c624",
+      "document_sha256": "b22d4ec1e9ba02a8cdf04a9faa76185c39967f3a22778f57c2a45f672d07706d"
+    },
+    {
+      "index": 51,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/test-comparison/RESULTS.md",
+      "destination": "Docs/51-segformer-frozen-test-comparison.md",
+      "title": "SegFormer optimization frozen test comparison",
+      "date": "2026-10-25",
+      "stage": "segformer-test",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/test-comparison/RESULTS.txt",
+      "source_sha256": "8e8ecfe830eacbb15a3407f1682a96730e65df551af48fb2b93f3152f8f0af8a",
+      "document_sha256": "d8681501f15de5baabb16c87286b7dd1d705412961748c37baa3af25ad026b52"
+    },
+    {
+      "index": 52,
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/test-comparison/VAL_ACCURACY_SELECTION.md",
+      "destination": "Docs/52-validation-accuracy-checkpoint-audit.md",
+      "title": "Maximum-validation-accuracy checkpoint availability",
+      "date": "2026-10-25",
+      "stage": "accuracy",
+      "source_archive": "Docs/assets/report-sources/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/test-comparison/VAL_ACCURACY_SELECTION.txt",
+      "source_sha256": "bff0210e48f3982663282f08bdeff989524da13aa5dfc4c5e6a920c04a6e7289",
+      "document_sha256": "ab4a80cfa00d23b0395c63be31129d3f324b2d0f1182d5aff318d3c1257bba6e"
+    }
+  ],
+  "figures": [
+    {
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/precision_recall_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/precision_recall_curves.png",
+      "sha256": "d52a798ffa0111a36ecd6e3d8da020481aefb37e508ebc318d0306132193ecd8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/train_validation_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/train_validation_curves.png",
+      "sha256": "be5f52684803fb31f863b2eca297c12530f1e251651fd13cb32c3b4ecaf76018"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/validation_metrics_by_epoch.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/validation_metrics_by_epoch.png",
+      "sha256": "feb3f9f178039c4a5da91983d5f5f6ba595eb3ad0443f16d011691556039c427"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/validation_metrics_by_step.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/architecture-diagnostics-first5/results/validation_metrics_by_step.png",
+      "sha256": "c6c7a22c8052277a87e2e20bf0a34887480e4a64c364193bca86114dcce3cfa6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/architecture-ms-final/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/architecture-ms-final/convergence.png",
+      "sha256": "a08fe3c8791fbfc6823c059ef725da7e00f5437a36f0179ef6005527463042a1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/baseline-p20/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/baseline-p20/curves.png",
+      "sha256": "aaed20e4da4c6b6218fbc861dbfa1fef40a86820c37c6c39a8f167eef0bf64be"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/curves.png",
+      "sha256": "9e5727958f4d12d659e807e2f931493a6d98563c8a29b81a8878bc4aada99e19"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-A-early-step/curves_first_2360.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-A-early-step/curves_first_2360.png",
+      "sha256": "fdbc6b1bdfaab98f4cf68f959561c0965bcdebb31916e5121570665186f65e2a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-A-early-step/curves_full_5000.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-A-early-step/curves_full_5000.png",
+      "sha256": "b6f27dc6e89f5483f4065149d4e70368b45e8cf7171f298f25e1b93a9019e043"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_1.png",
+      "sha256": "0385484c8f473740890ad17198d3f48db4a845ef30feb1002e5a9fc1332f3c19"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_2.png",
+      "sha256": "d6ba0063397402d76119c9cbf30a8385dc1f3d9604dddb76375a9c82069f2080"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_3.png",
+      "sha256": "1b81b92dbf6bd8fa9fd5028be9186bae1171bf4330003bf291dc7f2a53b8d5ac"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_4.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_4.png",
+      "sha256": "9ac5b9d99206d97abbf118217c903c3bee7f77b9d1b35e4eccfda81adc048f60"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_5.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_5.png",
+      "sha256": "ee45bed55fdd8d1716db827ff859fe5c8b3b639b5a6b79ef9ec10a861bc5235c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_6.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_6.png",
+      "sha256": "e81b8bbe8d187628a4a899d8d8cd7bb7c039dd95b9983af382f5685710f87e19"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_7.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_7.png",
+      "sha256": "031db4bc58baf4c866490b0b8e7473e1dcf460243d7140e3501d571d9fae2fd9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_8.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/audit/panels_8.png",
+      "sha256": "bc9f9e375bebff3a83904ae5bd0a4b3b8e59d328e3827dc09dde2ee72f720a59"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/pr/validation_pr.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/pr/validation_pr.png",
+      "sha256": "0343e5faee809c643fe15be0b36366b41c274221bb8f39631618ba797118a0f9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/compact-mff-encse-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/compact-mff-encse-s42/curves.png",
+      "sha256": "e58d7a07313e7d16dc60745d66842d388e9ba826083141d7bf22df6b0c262c96"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/full-mff-encse-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/full-mff-encse-s42/curves.png",
+      "sha256": "c1d06e622a92495d795eee087f55728a454c91492d7547260f475cd3558c5e70"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/full-mff-only-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/full-mff-only-s42/curves.png",
+      "sha256": "005d2d82d148a49f7832163f4504c8dbfb12a0a255a3f2e3ee5fb1127caf03d6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-encse-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-encse-s42/curves.png",
+      "sha256": "9d8a11d8e6edb6bfdb129b0d9ffd854da22f96126a9ca5c455d874d539c99c19"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-d4-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-d4-s42/curves.png",
+      "sha256": "a7bf6ba06e3250c31374a28ae98db27d97f20ea93121006a3e2072f77028a44c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-s42/curves.png",
+      "sha256": "eddcba11ea7062f9f444c5f6b990bef7bcc287fbc035904e8fb7e080704b0196"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-spectral-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/residual-mff-identityse-spectral-s42/curves.png",
+      "sha256": "ea07847282cab3804a7ee4452eab7e79bfad7e3b7d242d14b7da2fd2c213ce28"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/vanilla-d4-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/vanilla-d4-s42/curves.png",
+      "sha256": "f3af75d636ef880965aa36e5736a2341d72fdfe999ed66326773f58d07a2f469"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/vanilla-spectral-s42/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/runs/vanilla-spectral-s42/curves.png",
+      "sha256": "f6655fe05fd856b145a1363937ce3803a3bc7a59313680fdb0b53ba2fa8b4252"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/tiny-fit/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/tiny-fit/curves.png",
+      "sha256": "bd506592dc7171e0ea48e3b1c9057abeaad052fba52b2167485851c61086ae1b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/forest_iou_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/forest_iou_curves.png",
+      "sha256": "8b1ce2ff656f71a6affc2cc91af2520221f8f8d2a0aa3b8b72a49943e2198a86"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/loss_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/loss_curves.png",
+      "sha256": "aba4c303db968e50c901725c82fe54fcb28d34640ae49486b147831789aa2937"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/miou_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/curves/miou_curves.png",
+      "sha256": "06efdf60f4602c3b47f230e2b3241d91d8aa53d8ae3007f1bc630fe5a5ee1f40"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/followup-dropout02/validation_curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/followup-dropout02/validation_curves.png",
+      "sha256": "ff89eabd42d015c8c06fcad44482e178c7d0e58f328b65f25977541c19d9b7aa"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/visuals/shared_errors_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/visuals/shared_errors_1.png",
+      "sha256": "f9f6ab4edfd60c28ac915cbdf78e9c9ba0b7a6189ab54cff1fb986510a1f9447"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/visuals/shared_errors_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/visuals/shared_errors_2.png",
+      "sha256": "03d0c53e00b5af3e44da5711887bd38ee85e3e9e89435764e38f6b2ad919499c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/final-test/test_pr_curves_descriptive.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/final-test/test_pr_curves_descriptive.png",
+      "sha256": "7cf5e0fe41f962d13d87c497bb3a1d2bd1a44d602bc29b8966a25ad3e90bdd98"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/branch_trajectory.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/branch_trajectory.png",
+      "sha256": "1e16337bb89dfa86b8ddaa5c7b3ffc569033b92fd70bdbc7d57ef20cc262810a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/paired-depth-s42-60epochs/convergence.png",
+      "sha256": "125cdbf6ab3bc1195079fb141f0f556f3d7a2c84512bb4f5a106aa77432ebcc9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/abbottabad_2015_21.png",
+      "sha256": "fbaf7484e1a826662cc781a678630cf1ef8db22d6fdcb66a7cd9e0eaba66a42f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "sha256": "29a0ea01c983f021f48732ad0fe0b23485c930c78d6c2f54b4aed4455d0c4624"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/battagram_2015_13.png",
+      "sha256": "7c85a320d95353b5ac0be3a54ca810ec692aec3a06fa5900691b7524dc87ec93"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/battagram_2015_13_error_overlay.png",
+      "sha256": "a63f59d05f05c5bd23e6ed3fc29ef2f390c899ddfe9ddb37a8adbe1fff0f1b6d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/buner_2015_2.png",
+      "sha256": "ef476da5976ff7ecd3ecaf5c4034ab5fe27785536a38baf45ba5b2fe83a06b92"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/buner_2015_2_error_overlay.png",
+      "sha256": "c8f2ef6a340bde9057d8ef856ad120f58577e37be2d098d84d29f4416eb795a6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/hangu_2015_3.png",
+      "sha256": "6bb662a0de011b27c6d6adf0862140a26e6cdf173be95801ce719469210d3741"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/hangu_2015_3_error_overlay.png",
+      "sha256": "e8e00ff44f9ca33494be102ea7f0fe278eb1110d04bcd6f6fcdf497654d75208"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/haripur_2015_25.png",
+      "sha256": "504ec4b7c653446df5d10008e7724114991745f61b6ce6c82e69c651a710fdab"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/haripur_2015_25_error_overlay.png",
+      "sha256": "c9131d1b27720f3722fee6283a95c235c38e9aab5be3b877366f443a98827e63"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/karak_2015_15.png",
+      "sha256": "1c38b9e30033a445b25650e49f42b39e7b308852533db0612e42fa84acdb65bf"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/karak_2015_15_error_overlay.png",
+      "sha256": "b059ffdb8d1d56fd844f0bbc469a3532f87afa5f83205438a92377d808d1394f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohat_2015_10.png",
+      "sha256": "79cbda6c630955b55a4a172c0faef37c3ce22bdc5e570a73064b4fbb116120c0"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohat_2015_10_error_overlay.png",
+      "sha256": "a821a3cfec44d6927250f49ec35648695b18997021cbbc93c554de8b2f0724b2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohistan_2015_106.png",
+      "sha256": "fb53ee6bb9fe9707ffe1fc5d594e1ea5473ce5712a463d4406901b11c53ef187"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/kohistan_2015_106_error_overlay.png",
+      "sha256": "03e3f48cee172a6c00683c06a9f20d6837063e8bfb2847b7f18f54d0b87754bb"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/lower_dir_2015_1.png",
+      "sha256": "6991f17f9d13b78e8d588118b51170a016e48ea28624399e2834cf4e4c5554d4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "sha256": "115f58d809787c7a1fe31eb5c355e35456ff37f65877bc731cc490f7094ccf2e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/malakand_2015_15.png",
+      "sha256": "928a37f6953e9405ffa15bd0fda5c68b086872e140ab418800203f59552888c8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/malakand_2015_15_error_overlay.png",
+      "sha256": "24ccdffc2f6c1f05773cc6f04f950a41b5cd85e5ef289e422dc837d2f369ff31"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/mansehra_2015_112.png",
+      "sha256": "e5643e348e5d4b1bb0763ecefd00f87a19e5029eb77c23490b06917886633b0b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/mansehra_2015_112_error_overlay.png",
+      "sha256": "9ed4dc40dd8211f8a4ccd13c53e333035a0ad892ac3ab08ece5a49fa0a04cb03"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/nowshehra_2015_37.png",
+      "sha256": "1971cfb26e277a8683153b8a716b69ba3e411c35b58a7eecec91b02fd230b260"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "sha256": "745c179e87bdfe08a751023b7a949f24ef5bbc79a6e088b26e3266f1248f225c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/shangla_2015_17.png",
+      "sha256": "43ab33a4c9e4940433914ea105abf566ff50bf3ff4f61fec1ccf700f1879a34c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/shangla_2015_17_error_overlay.png",
+      "sha256": "2a11e95b9b56803376e64a932bd13fa9c4a95b9254ed97de1ea3b58d2add5e68"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/swat_2015_105.png",
+      "sha256": "f2acefc8c2bed13f43e59c07e8fd41e6debcdc800a7e0c30dd836f4fe3a1ec09"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/swat_2015_105_error_overlay.png",
+      "sha256": "4945da36a2d54f911886e986b85e95d724331a0488a38e07e5c941abda798476"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/abbottabad_2015_21.png",
+      "sha256": "97b162b2bee38be4f5835209bf84dc984e3718571b020da1cdd6584152310c25"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "sha256": "1190d96ce39ff75e1bf8562533ac2930a61822bd9d02357e417553b93b285b60"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/battagram_2015_13.png",
+      "sha256": "24a64a8da767c8f5f70255f66e18983c081afe8e28f7dba08600cd2c190dcdcb"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/battagram_2015_13_error_overlay.png",
+      "sha256": "9a57ea904b13273c9c0684d0fc3b2ca5e87487cac2f083097a4d26671f6810f6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/buner_2015_2.png",
+      "sha256": "f2de56189229dd79541d8df797c685acbf1d71cf9909e2c5bb6146971900e17d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/buner_2015_2_error_overlay.png",
+      "sha256": "f72d8d27d53dd557e3108bbeb1b396135f7e8d61c08760909a85fa78709edba0"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/hangu_2015_3.png",
+      "sha256": "0d19f705d90123030918a9bf87587c166da624fbe404afce71b75a99a2aa184b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/hangu_2015_3_error_overlay.png",
+      "sha256": "aa5c09bf2f19069254ebd9a1bdadb05843a533ca74e3ab80d37512afa5e23595"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/haripur_2015_25.png",
+      "sha256": "df8add7a89c437b79a30348e988e7c97ee767d1a1f256df2835b9e1fb67eea6f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/haripur_2015_25_error_overlay.png",
+      "sha256": "51fa1033c58a3a9d3b9bd1c5364056cd78479c9d6f46185cb5a3ddb89703b1d2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/karak_2015_15.png",
+      "sha256": "f80c4df5b614d2cf696fffac3a490b2227bf290d12c65c339c2bae880d1d90c9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/karak_2015_15_error_overlay.png",
+      "sha256": "9424c808c219041418dd65f3679799dbabbeae7fb1cd2fa936a67bb89c4de4ea"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohat_2015_10.png",
+      "sha256": "1f5a28cdbbf0810075518a90ce72805f3f49f88efc3e3635f4631288391e1411"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohat_2015_10_error_overlay.png",
+      "sha256": "7f4ee2e81f393d6d2859ffbd28fd5c92cd417f330447dbcf8a18f36b20d040ed"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohistan_2015_106.png",
+      "sha256": "8b5b7f501af6f1e5012e66ad8aad0038bae7533b92abb2e1a46d4459e23819d2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "sha256": "d4814dfeab92a14b1cc5a87f6743b73b9f6fbd417f73ee43866449031aee836a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/lower_dir_2015_1.png",
+      "sha256": "5a12f1e07bed0163bd3526b360e6b1bd3dc374bd05faefed2603b0c63ffd5bb1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "sha256": "e593c42a76a3ee4b545d1572e7442fea31f3b4dda5b13cce5bb8984e6191d8ed"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/malakand_2015_15.png",
+      "sha256": "3ec8234de30a3349e3e74226646d7bc68330d2ed3aa2febd6c225bf4408f0b0e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/malakand_2015_15_error_overlay.png",
+      "sha256": "c82b9344e68a75f6ed9e4335507ce8f158b68b1e42d09caaa289e96982988acc"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/mansehra_2015_112.png",
+      "sha256": "9d3c982b12741e71974d941f2fa39dc8127f5cdf7b0b0d16fdd552b62b41e5c1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "sha256": "1bca8811589396e3ceac4a30ab7aede4b4c7486e8d5cd3073e0d2c1d0cbfbe55"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/nowshehra_2015_37.png",
+      "sha256": "d754e1c2f024afbfc46b58bf03e10a327a79fd6c86b705e3d15ad302fe556f4b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "sha256": "074b958e8263d4fef89fdc3c048c8a7398725ba63873aa7eec876c100622c873"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/shangla_2015_17.png",
+      "sha256": "8570218e56022bc29afef43c82d4cc5f691b82d3ecebb62c43230bc05d6c7007"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/shangla_2015_17_error_overlay.png",
+      "sha256": "23eba491d71bc24fdb628c619a004926280a8307eee7fc76270c5a7555e42fdb"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/swat_2015_105.png",
+      "sha256": "b8d8d7fd2bd07971215118974c518e8f50ebb55852247e3ba0a70560634c42ab"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/swat_2015_105_error_overlay.png",
+      "sha256": "cb959b24d4c0ef704b2b4c75c9df2fddff7c284334d74bb59688f778db4ade35"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/abbottabad_2015_21.png",
+      "sha256": "3008666c31102f59ef6660167e9eae6c3b8c50a52b407a3521753897620ee155"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "sha256": "0e7b2690f948441de69db1ea3cb9742ebaee3b44bf4f705f9563d36030e4644b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/battagram_2015_13.png",
+      "sha256": "482e4515c108e1aac93fc51d80442bb5eef7b3b53c25599760547377d428d862"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/battagram_2015_13_error_overlay.png",
+      "sha256": "7d36e81585b9ac496a6403081cae3130574245b7e32319c5ba2b7037c25f5037"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/buner_2015_2.png",
+      "sha256": "5f21f3ff9ed3a124ae9805343f0f222765f6db1abf630bcbd679a219872cd333"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/buner_2015_2_error_overlay.png",
+      "sha256": "b83ef296a2321ae1f2cdd83bf4e1edfd692daba77800be4d9f631ffd71c27277"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/hangu_2015_3.png",
+      "sha256": "d96d6ce2addc5c881e72cfd76d077efaca92857cc1181818f2b1f330178f7645"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/hangu_2015_3_error_overlay.png",
+      "sha256": "d219e32d437c1006827bf7dbdaa8e1f8b5c619c4549540284381935aaaa9184b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/haripur_2015_25.png",
+      "sha256": "c6c972da10ca4c6712243c827227bebacf4d7141dd69bcc48e64b3380475d0f3"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/haripur_2015_25_error_overlay.png",
+      "sha256": "f653e581616d155ab1d83523d7e93f215960dda1af09b1393d58a6cf58f57b2c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/karak_2015_15.png",
+      "sha256": "78fc550200a68d8b1573c860f56e4c0d8bdaa13711dd12711a1d74284d0d8bea"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/karak_2015_15_error_overlay.png",
+      "sha256": "4310c4ee43f635220d27edd36f2456aa05a6787f72028dc190895235683fe431"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohat_2015_10.png",
+      "sha256": "408ecbb90492491cd17217966b063badda1dddcdf9843eaba18c49bb02146493"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohat_2015_10_error_overlay.png",
+      "sha256": "5573909078587794af8da1c4ba6a1444b8481680f8e87a26c7de1b7798643209"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohistan_2015_106.png",
+      "sha256": "ae39473a0578dd24653f4f37b36360731d74ded3c737e8abec18cb86acc87b42"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/kohistan_2015_106_error_overlay.png",
+      "sha256": "9101b7470eebf9051f2651e03d53b330c991db6748b439767c2e84fd76618c39"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/lower_dir_2015_1.png",
+      "sha256": "619b59786b3798f3e45c50185591365a0ce74ee5d291cec0fa0507b45a5c9c94"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "sha256": "1b92a538ba8bd663d79c19a74f51b5c6bd08e709d5f991b46d24cde05cc11168"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/malakand_2015_15.png",
+      "sha256": "fc1935d27217af591d12dba21e628ae281eea7239f139755f2d782ba244c0ad9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/malakand_2015_15_error_overlay.png",
+      "sha256": "c95d47ac2111542a2add1807b2ac813a0a7e7fbfc624357cc68a73851b79c605"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/mansehra_2015_112.png",
+      "sha256": "751e3e2106db854f67b0f38832acc0afdf76e5f22bcbae2d5cef7cb1dd76e7a6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/mansehra_2015_112_error_overlay.png",
+      "sha256": "e5acc2c0857f7a3275b5d68ae490efd53ca2d76825f7ee459068a01a6fb8811e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/nowshehra_2015_37.png",
+      "sha256": "910d6922f21065d11002ac41fa9ba4c9d305bc90190ad3c18cf673e9466813b8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "sha256": "36dbe3d38e2b39114c3de634ea7d3b821dbae0cc16e8583416a160f1444b7646"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/shangla_2015_17.png",
+      "sha256": "dade8e6172c229a55747e06c729c2cac754aaa98c3d5d87576e07eec3c357a74"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/shangla_2015_17_error_overlay.png",
+      "sha256": "e84258698e8204f5794359ef5d6e4b27d3f9aeb14e955da108871525bbd64a8c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/swat_2015_105.png",
+      "sha256": "ecf3461c89f28bd548dee8785d00523d55451d9a2a37149416a06cd3dc4daef2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/swat_2015_105_error_overlay.png",
+      "sha256": "446961c3f3431a351fd7afc95877bd3f2e28d0d74349b03848b72d99df37a51d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-mff-se-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/abbottabad_2015_21.png",
+      "sha256": "a726da4e3177b9a1c17369bd4ebe19791c98a08f22fa59f9bd3bcb5c2b03ac70"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "sha256": "a8e8d3e2caca23987208d6dc90214911f07fc0cb6ce48ddde28366e314df6a83"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/battagram_2015_13.png",
+      "sha256": "6425482a5abca1c982458816dbd0abaf78607d5d96bc414982338d08dd46f601"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/battagram_2015_13_error_overlay.png",
+      "sha256": "53a5cba454f2cd4c854ee4f848cf13d0cc0d61a923b7424f4ae8c491c1248de0"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/buner_2015_2.png",
+      "sha256": "0d0440ec0f7330faa92b16d0ac5fb476312ee1993466e4eb56fc7a54e24c21e9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/buner_2015_2_error_overlay.png",
+      "sha256": "74b3c91bf68c5868a4af7720f6f1368290c8bbdc7ef6cd2012a7f14c4dab1e58"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/hangu_2015_3.png",
+      "sha256": "b0f27de2b5d56b8aec5a981361a7e6251a5f2f7ff8cb510b7690c0688704cfee"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/hangu_2015_3_error_overlay.png",
+      "sha256": "88906a8943394634de186a87f1dbf762461a5a2a999dbef37160004b11b73d72"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/haripur_2015_25.png",
+      "sha256": "9dca724f3afd7bb7c09f75383415cb254504f4fd4b4ec798965c8b5798749cca"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/haripur_2015_25_error_overlay.png",
+      "sha256": "c8340351d0632bfddbf2a1f4a547b21defc77fe6f5286ad5a2d99bd15afc5596"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/karak_2015_15.png",
+      "sha256": "d2a652c0d3523dd8e1153ba0926adb6eb4fdaf14e6990672cf03101ed9140d0c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/karak_2015_15_error_overlay.png",
+      "sha256": "5f2a69e31f14491c271137043aeb20b16bfb53feb9ce06b6dd2b7087640b319f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohat_2015_10.png",
+      "sha256": "248077b894e72276dec829ea4d764d1d8ef52abf6dbec87c9c4c2ba7dc171fec"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohat_2015_10_error_overlay.png",
+      "sha256": "842cdb9161e265ac7d609a7202a056f3bf3786a356917351b3989b754ce3170f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohistan_2015_106.png",
+      "sha256": "b5c3a1c4b895f92ef8d838befa4515e6c41dd3d7855c1238b3f2e5578c6d88ca"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/kohistan_2015_106_error_overlay.png",
+      "sha256": "48ac43ba5207323a6af3c1d68f21de101b7e56e07376f5785a32371b9a38a8c8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/lower_dir_2015_1.png",
+      "sha256": "a3029abe614fe8e5593cf04dadd1c703289f732b6c4c18d7d1d1b3f467b10ab9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "sha256": "9374c987c682fa990da80006b3a8c3596e4644c6f0061f26d7c0f35b87f42905"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/malakand_2015_15.png",
+      "sha256": "558e083e409b73a0c29a930f8fa2cc1c42c7f7a6c313d5f64db2f0e1b808ca86"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/malakand_2015_15_error_overlay.png",
+      "sha256": "2e3da29b74294237847f0f29e099d8c40ce4f7f6c0b3c2a2ef59a5eb920de2d7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/mansehra_2015_112.png",
+      "sha256": "9d1e9f35117d4434f8a4b5c18b2a8f48a67f70784ab4eea0edb4631c4d2f2f2d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/mansehra_2015_112_error_overlay.png",
+      "sha256": "c6c791c8a2c8867f9b889475a12f0a68725ebc5d0fcc714587ae3e749f513fc9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/nowshehra_2015_37.png",
+      "sha256": "9a41264e7129502b7812e86ee3443688b716022f76cf1cd620cd5f26586dc0f1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "sha256": "785ab289b2824e6b0f049eabd3a82037df121dac748a7c0cf51aadee921742a6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/shangla_2015_17.png",
+      "sha256": "cc936d6e4532e87a49636471a67f7c25e378bd555b71080187562e69254c84b9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/shangla_2015_17_error_overlay.png",
+      "sha256": "2a2f8ee0c69d4bdb6b7c279280d6ec158abf3eb4ea7627f6b0a230847cb76ffe"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/swat_2015_105.png",
+      "sha256": "936c26ddb934f010fb2ba3700e5b8ce01cadda431afbd414061a8d12737f2667"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/swat_2015_105_error_overlay.png",
+      "sha256": "6441f7219f474ccc9327fcbca91b83134c92112d90390ce70fe38f56f1411f7c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/abbottabad_2015_21.png",
+      "sha256": "dd216b88ef3a023fc9e748a9c61aa42df087df593f29108e0d826b64b1a4ff71"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "sha256": "342fe6a9a347ca6a56e0cc3bfe41c56abab1617a1c9f5eaf584bf32cf2f4009f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/battagram_2015_13.png",
+      "sha256": "3dabc2188271298d3bc681ab295709d894c5100715ba6edb23ca0317f93f85b7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/battagram_2015_13_error_overlay.png",
+      "sha256": "957ff71d6359ad5cbe740f920ecc3633974616b6626800f9f3915aa09bc9ae1c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/buner_2015_2.png",
+      "sha256": "045643c8480ca31344480e858d92aee90178fb879d9209fc1a46b399ee8d0cef"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/buner_2015_2_error_overlay.png",
+      "sha256": "f5cc76f84bd552b4e445bcd701bdaa041a175003f6723fb50c72e753af393cf1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/hangu_2015_3.png",
+      "sha256": "adc75f393cef7dbd2de71c8d1df2e7e7c318adb4e9ef8e62211f839009c3d787"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/hangu_2015_3_error_overlay.png",
+      "sha256": "0f28e37122efacefb139cbc40dbbb5c61292ac5c1917e9e3a0e61ef2ff8f0769"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/haripur_2015_25.png",
+      "sha256": "f1a989c7791b9c0145e5429bb1848ab26d694933823333fd45d0ade5ad8108f6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/haripur_2015_25_error_overlay.png",
+      "sha256": "d03edefdd8c8cd65b2cc15c3509995ceb039bc87fe633a1bab40df24a96ec611"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/karak_2015_15.png",
+      "sha256": "5eafa34d9867bc7037093ef75d90ef6988d35c7310705f52ab2d437273c88297"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/karak_2015_15_error_overlay.png",
+      "sha256": "da5694619bc29811218bcdd6230a591a94ad7484e546daa00be3b83f6aefc08c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohat_2015_10.png",
+      "sha256": "28508e6d30fbeddc2da530e0d28d3468f8e6002fd577b15affdf177f5c66ea8d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohat_2015_10_error_overlay.png",
+      "sha256": "a351290a15ed20446342b2e562df750079c3902fa48c2a2b514feb00b83e4806"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohistan_2015_106.png",
+      "sha256": "0661e9ab3870122ed013c9cb064624add4114c28183ea6fbe06a3471fbd1e8c3"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "sha256": "f8f2b86b4bc2cbc8f920e30708193dcfc782b7725603fcae068df278f13b7073"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/lower_dir_2015_1.png",
+      "sha256": "48ddc04cbf130eb55cc9c5df33d7888432a45d4131fef6aa8a698b60a2ccbe8e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "sha256": "70265a919d512e36e92cdb04d9a282abb465b72c46a44a52cb9491dbacbe6d52"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/malakand_2015_15.png",
+      "sha256": "2ff1bbe37046ad0fba31f40bb918fc2e4ab41ac2699c309cc849c80fbe7e0360"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/malakand_2015_15_error_overlay.png",
+      "sha256": "5b283fa0bf83cd5ad761c3df6b150d19ec91772c5f4cdf49c1e7f6d229a6023b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/mansehra_2015_112.png",
+      "sha256": "fd0308e773417226f2857eb7c0c62c26bc14ce7aa14a199615fa920b77b88df2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "sha256": "890d7da206b9128776a3b2b5638cb985ad19ceecd236efe036bb81937b3b0d91"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/nowshehra_2015_37.png",
+      "sha256": "e882abe9fb68dd36ee5b2c38acd8e65bb7831b09d64313c8a7b5bb3e049ab246"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "sha256": "040da818e5e32d6b2311614d4cc35062e4becc7f5538cac79391766f07790410"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/shangla_2015_17.png",
+      "sha256": "94cec62a16dca36c1ed19726bc51903b72c8374ea7df7664fd35430c7f6ea86b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/shangla_2015_17_error_overlay.png",
+      "sha256": "e4cdfe687fbde69c03c8006bfe1496ee0db8b5f3ccd29d79bf4e72e29e720e1a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/swat_2015_105.png",
+      "sha256": "f0a1eda2c6dd25b3009d046475edc4bd69501e29786ff39caead72a0df7f0f41"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/swat_2015_105_error_overlay.png",
+      "sha256": "1fb157434867bb8e04a2671a927ecd752e51b7806d7dccde76da85725c59096c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/abbottabad_2015_21.png",
+      "sha256": "c3a1264e5a2444a8859b7be3fe3d50ccde47a36fc9c51643df4986c6e79e8757"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "sha256": "298ec41c1a6264d49f508ca3ac8e5d62dbe76ed2d396df20b9e0fa6a53e5312b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/battagram_2015_13.png",
+      "sha256": "0416e768ab361b41a025d7dae4a2a9fc82033c788b4275e760933f063e3808bc"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/battagram_2015_13_error_overlay.png",
+      "sha256": "503c562c0f196aff52409e8fbe9ebaf7eb05f74411a5c5d5347dddcaeaa15f9d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/buner_2015_2.png",
+      "sha256": "39174d59a05ce0ed90640fb781ff07a82d9293654cb3047e0e04f87f9bee4eff"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/buner_2015_2_error_overlay.png",
+      "sha256": "0ee1570dc5ab47e27fd75938f40901b3797e586673d33a0b8adafef04c97c155"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/hangu_2015_3.png",
+      "sha256": "5134560ca52dd4ef0a0ce71dd9504aa40a9bd839934dd486aa0abf80bdc03e16"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/hangu_2015_3_error_overlay.png",
+      "sha256": "ef1bcede692c55845e1ab142cf2b136aff60d0314679bf53c8e124425aeaade8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/haripur_2015_25.png",
+      "sha256": "ebc1f02d3b4264ab3fa001ceee9ede4d2d6630fa63d97080a89e582ac3a4f72e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/haripur_2015_25_error_overlay.png",
+      "sha256": "ffcc7747eabdfe3054ef296a4012d65e9ac1fb15940608ebc5b4eb33e54d84fe"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/karak_2015_15.png",
+      "sha256": "65646198c025cdd013702267596ff752878f8416324f5f68f0abdad609c2e16a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/karak_2015_15_error_overlay.png",
+      "sha256": "2513fc4329fcc978f020c91ea9b11376b92320b32be2aa8adfaa8292ee7dbee2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohat_2015_10.png",
+      "sha256": "676f83580dbe78d2f0629012cde04dc04fb7c178f71e8795b7490c693c2f007f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohat_2015_10_error_overlay.png",
+      "sha256": "1b6ced33e5a7a82bce0e8bf767cb493a30ad1eacce8975c6cd40f0b8be3ef92b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohistan_2015_106.png",
+      "sha256": "fcd454a5a3e20ba219fb80229f24d34a57b3029111518289ffa7edee5dc2333f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/kohistan_2015_106_error_overlay.png",
+      "sha256": "be39251d16c770e62a2b8bae6cf4f589cb679411ee44e7b7b8ecffe3a893202c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/lower_dir_2015_1.png",
+      "sha256": "cd2f6d88b955bbe978ee096d3eb48677ec192640f5174e6df073e429ca6781ce"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "sha256": "475b3402d71ec095acf9acab2a2c951e11fc43a1db5e983a1ccab90ba889aa46"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/malakand_2015_15.png",
+      "sha256": "0f06a83d75466a8b65541335d6179df723cadeb52bd0a2836f306babfbcd0879"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/malakand_2015_15_error_overlay.png",
+      "sha256": "f3a99fe2c857fc1355fa04758d02c2582c627a4395f5386b27d93d29ea2ab0b3"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/mansehra_2015_112.png",
+      "sha256": "57e79effdc62897396eb30fc416e4593644dabaf543ea59f720e095d4a46e195"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/mansehra_2015_112_error_overlay.png",
+      "sha256": "1ae2ec61572c72ebfe0bd0bb0b1bd0397f84f8180366b945ca7a5a2063f6fee6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/nowshehra_2015_37.png",
+      "sha256": "979320cac5831ee12f393570bfe14e53d608325129c1aecf38fb50815a7dc4f8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "sha256": "4c998a075e99dbcb0ae6b3485474390a9c45674f3995bc8d695d55e5aec1d579"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/shangla_2015_17.png",
+      "sha256": "093333205f3a677620ec81e8204e53824e46ac0266e448bfd2217f636274f788"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/shangla_2015_17_error_overlay.png",
+      "sha256": "2d942a0fb2199bf02eb4f288fa9edeb24b706732e08d3896621833c10cedf1c8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/swat_2015_105.png",
+      "sha256": "5b0daaaf64641d5c66b0bab18229b192a156d4115b151768f17e5073a767e799"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/swat_2015_105_error_overlay.png",
+      "sha256": "420e0c6fad75a441365fdeedd2df3ff56d70214c02a2af5a88d0c1faa8025fe7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/unet-se-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/abbottabad_2015_21.png",
+      "sha256": "f34103748058931e5da9f50833560f74a67664a88c881f61b4601f444a395571"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/abbottabad_2015_21_error_overlay.png",
+      "sha256": "943152ed03b54c011d36c55aac552f783b436cefd56c3d707f9f3ba442542847"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/battagram_2015_13.png",
+      "sha256": "783a9c5b8d659b5006a5e0cda4a418521fd47bac9a2f4479b745e2e106e10cb4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/battagram_2015_13_error_overlay.png",
+      "sha256": "89258b45785c6da644d474c9f55432f3c545edfe31531905e506dbca5d746798"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/buner_2015_2.png",
+      "sha256": "630c2e24f4b4448ddfc36c5ab7b670b98db5332af11122ec15812346b38dcc7f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/buner_2015_2_error_overlay.png",
+      "sha256": "05d630f530cc58a3b80c7bfeee32e68569e12ff8fdab91d60e5ffeeb516b04b3"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/hangu_2015_3.png",
+      "sha256": "c3919a1e59ffbb14dbe3d804c0a2138177720da69a7385c4cc829bd69829ceac"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/hangu_2015_3_error_overlay.png",
+      "sha256": "ac58747ee3d3bd1de1f5e41b07988f90566256eee7282b521f7529a6d93e8225"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/haripur_2015_25.png",
+      "sha256": "82cef058d1277b3f6654c35fcb264ce190c76b61a153b2932c3b17dc344f8357"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/haripur_2015_25_error_overlay.png",
+      "sha256": "1c756850d8b18802aaebefdb2a48fd1bbf62e21e9dd77f666d921d311d12ad18"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/karak_2015_15.png",
+      "sha256": "b0779b56c65f2a968fb5f155e452e089422d81b397ab02eef9047aed7088ede3"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/karak_2015_15_error_overlay.png",
+      "sha256": "fd917d5da04be5d2dde46120584532464f7206ff50280d9f320a5d94a6df6088"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohat_2015_10.png",
+      "sha256": "688c9802ed932a05d4ab69ed5d89fd0cfe9299b3ad619cd60335eb670e79607d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohat_2015_10_error_overlay.png",
+      "sha256": "999e0e0222e7024fe19d2a613ff9dc2d3f978d8709b62fa1de66fa9bdf2107ba"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohistan_2015_106.png",
+      "sha256": "77df18fbdeecb688c23f90dd2033208c4e0af3bca7eb3b50d4d1cc3e32902b7e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/kohistan_2015_106_error_overlay.png",
+      "sha256": "a95e8803212f53717c94db985d8c46e44113a59314f641649e919f218c8f33be"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/lower_dir_2015_1.png",
+      "sha256": "b5316fe7023472b301d9eda30c4bcba895c84e712c787c0a9351940117f1e953"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/lower_dir_2015_1_error_overlay.png",
+      "sha256": "1a908f902de10044f47de552a500d0b6d0d555a46db2aa3a1c976f3ce75a9669"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/malakand_2015_15.png",
+      "sha256": "9ade25a0cad105c28a1194e0044bb6a983b5058c511542b502304ad3986bf2b2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/malakand_2015_15_error_overlay.png",
+      "sha256": "b4349c69641fdff1c8d851f8c51290acddbc401119090e2446963c8cff235054"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/mansehra_2015_112.png",
+      "sha256": "647a2c30007bada3af572b1c347eb5290e6d575d210cf3e6e5797634efc5422e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/mansehra_2015_112_error_overlay.png",
+      "sha256": "1444c1d45402de96b2c1970fbf5837be8780933d8090a0851544cb48b40c741e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/nowshehra_2015_37.png",
+      "sha256": "9d2ebdf642a79219a2c0c7627b608d999b56e689061432a8e7e40587bda49142"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/nowshehra_2015_37_error_overlay.png",
+      "sha256": "179e1815ff26e532ef9f1b39684e2c0b06f53dccdee46580d8ccbab2abfac039"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/shangla_2015_17.png",
+      "sha256": "876a75518da40a9c0a4fabadce48b451c2bfb052f0578b8b82bf3e3d78832bd4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/shangla_2015_17_error_overlay.png",
+      "sha256": "f12b393e6e30176d0ff3bc2dcab91e53d010c02e6929ee420a0265f786f82a8c"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/swat_2015_105.png",
+      "sha256": "c9bb007cec7c33254de826e5cd741b7ac0c5984a64d8967e60ee5c88939daf47"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/swat_2015_105_error_overlay.png",
+      "sha256": "5d2b32413ee3359298b1fbf24d94ec24bccf60e9bcaf50c69d288afa881cf1d7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s123/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/abbottabad_2015_21.png",
+      "sha256": "2ea6d105d83b8cc5e6529b3ea1ffcfbc81ec6f9695ebe5d8730837b23c709141"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/abbottabad_2015_21_error_overlay.png",
+      "sha256": "7e97146b4469d6f609714a09a7899da90c806c683140a380db1c20cbb997263f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/battagram_2015_13.png",
+      "sha256": "37cdb26b16791deae94c6a76d4fd2f817be561a4815aa2552d0a5b000115a7c4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/battagram_2015_13_error_overlay.png",
+      "sha256": "ab5a0e291bbeb6655f8b1baa576b87cf63baab8e10332c53ecba9f829251de29"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/buner_2015_2.png",
+      "sha256": "4cc82b37ad9fc090cd2ae43c4157bdbb64174a784e1a7520adf6a0c0eb83220b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/buner_2015_2_error_overlay.png",
+      "sha256": "e4cf428efc46b05c4b86da221da2845f5f975dd044e48ee6c2281d46f3a47e4a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/hangu_2015_3.png",
+      "sha256": "47d429da12ee398361da1ebb27142b81bd5a1c867fe3b1031de16702294b29fd"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/hangu_2015_3_error_overlay.png",
+      "sha256": "49654329adfddaea8b153d4e483b7a1df5ce19a8059f3f833ac01f1deb9d36b8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/haripur_2015_25.png",
+      "sha256": "58cfeddec021bd3a3742be6743e8940fe0471ced49e89ebb19ed8589abf93962"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/haripur_2015_25_error_overlay.png",
+      "sha256": "cbe08d70d5d9f9691671adbca557133483d02a9c8bfdc03478a5eb6bedcfdec8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/karak_2015_15.png",
+      "sha256": "3eee26112ee8abf40fd3006e8f364d298d8894f0899db7c30591ae9e57559c96"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/karak_2015_15_error_overlay.png",
+      "sha256": "5a73d6b25c559d73205c94a5a84c8f0c7e18e3c9f8ab6dc1b58bde654e2db405"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohat_2015_10.png",
+      "sha256": "e275c3414fc14c40e029684a92c99b8cfd328cc369711732fe053cbd655f6c46"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohat_2015_10_error_overlay.png",
+      "sha256": "023830f93ce7faa37e20ade22f4e9e445a9992ecd119c798b191fb695fbd4e2a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohistan_2015_106.png",
+      "sha256": "22c660f9add7468fadf4ec1f37fc5f7f2699d87fce727eb5766105c3a3043dfc"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/kohistan_2015_106_error_overlay.png",
+      "sha256": "94f427494a82b5c60f70717998d5716187b536ce51d1e40c82305ae67f28ec12"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/lower_dir_2015_1.png",
+      "sha256": "5c8815e54eb9338cea30c5ace532d5a6eea2e7ab915219b0b4d3cc45551d4866"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/lower_dir_2015_1_error_overlay.png",
+      "sha256": "1eea3a941f31af9bf47239053d822f7a8e44c3e96da97992d4e75dd38565f376"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/malakand_2015_15.png",
+      "sha256": "a14ac19d74edc0cc3b939b382d43a60498722be4b38ce71886d3ac644bf3b0fe"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/malakand_2015_15_error_overlay.png",
+      "sha256": "7245fa1b198f512751bb5879e0775aff368ac6237f170fc64e32f35ea6dd69d2"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/mansehra_2015_112.png",
+      "sha256": "4f080424c0fea7050208ba04f1758f834d0e713f2a8aae9c84857125f567ce71"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/mansehra_2015_112_error_overlay.png",
+      "sha256": "0a4deb655fdd2c60703297969096d9e1aab95c04490f4d6ec000cffe7dc37d2d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/nowshehra_2015_37.png",
+      "sha256": "4daf8c423d43ddcf776a8e30fe9b28d359fe72d590b998d81fac97dc720c4a53"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/nowshehra_2015_37_error_overlay.png",
+      "sha256": "e5a2444d609a080be4dc62e37a86ef32bc5764d4ef4cea9a02e5ffdd4e739d49"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/shangla_2015_17.png",
+      "sha256": "89b7f5988d8bd16792cd73eca4811e11c3a5332f74b0f5679eab44fbc724c920"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/shangla_2015_17_error_overlay.png",
+      "sha256": "f2912552ba18dab582e715a2940497aa44124f47e63b899a98df73e108fd82fa"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/swat_2015_105.png",
+      "sha256": "78e113ccdef8c59ba5c3f9a8d44885fd2ebeec4c1435b00531a9e688d53dab3d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/swat_2015_105_error_overlay.png",
+      "sha256": "00a0b50e815591d90191874f3823a41c7ae8fc5244989d4a98743c860f2cde74"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s2024/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/abbottabad_2015_21.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/abbottabad_2015_21.png",
+      "sha256": "190bed0e924470a67a0cf7186a8957683b892744fb4d2a5cbaccfbb8e75966e9"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/abbottabad_2015_21_error_overlay.png",
+      "sha256": "1510a3cbd45785d00bd1a2f265fed9066d8f5428037bd9825a07c6f8f105a59a"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/battagram_2015_13.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/battagram_2015_13.png",
+      "sha256": "8ebfc939648083d28d5418ae0f10accd4186d275b289d2bdb757f7b75afddf35"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/battagram_2015_13_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/battagram_2015_13_error_overlay.png",
+      "sha256": "0f762947068e81c1c697c1d55b1159732ce5421619ed84dbe39091aaee305eba"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/buner_2015_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/buner_2015_2.png",
+      "sha256": "8209b5c368d38711d04835881cb19e2ca9d8dd4b4d5ec303384d0950bfab4ff8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/buner_2015_2_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/buner_2015_2_error_overlay.png",
+      "sha256": "17ba121794d315cfa2e13353e125f8a61a0bee0c86424af7603085e4f44e8b02"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/chitral_2015_16.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/chitral_2015_16.png",
+      "sha256": "99728abb8af9926efcdce1a3ce3839e7bd46d02fb7af2d71c3c49088ba817c43"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/chitral_2015_16_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/chitral_2015_16_error_overlay.png",
+      "sha256": "6989a4010a13d79b572a99f41f138323e2e307cf0746b6edce46ab98a3744900"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/hangu_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/hangu_2015_3.png",
+      "sha256": "5f088ae34eed07562e25411da0043605da8d52eb006d1c7ab56459c5b44611ae"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/hangu_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/hangu_2015_3_error_overlay.png",
+      "sha256": "9568f021a65913b62190efcb29bff552609d27c622880048fac92d39e8bf40d7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/haripur_2015_25.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/haripur_2015_25.png",
+      "sha256": "1570aa0c349d24fc21104e087535e9a39b9f4884c9f22825ed2d46cdce0fbd58"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/haripur_2015_25_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/haripur_2015_25_error_overlay.png",
+      "sha256": "91afb698a01db66a1604a6bc905c82c966a6f750b62ab8e7c1fc9b2af08c187b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/karak_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/karak_2015_15.png",
+      "sha256": "569740a5006a95b43bac34537eae952e720fe904bac6b39b677bd9d44b86a38e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/karak_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/karak_2015_15_error_overlay.png",
+      "sha256": "c5cbe49b2927a1464b3d39ddcd6198c2cc87ae2d180fe8cbe0c93bd92afb1997"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohat_2015_10.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohat_2015_10.png",
+      "sha256": "29fb077440f67292a33abe5d7ff676f9a2f6ef1de490901cb37c1f4fd34cc5ad"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohat_2015_10_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohat_2015_10_error_overlay.png",
+      "sha256": "d447a82ff978d235f15923918aa8a6edce82c329957d09e26da6cf0f63ee03a6"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohistan_2015_106.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohistan_2015_106.png",
+      "sha256": "76443987006f3249f1db06262c19803097ab6db314de465359fc515fda507863"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohistan_2015_106_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/kohistan_2015_106_error_overlay.png",
+      "sha256": "c17d26e9a3657711a2fafcd12b3eb9b5676caf094cf557fe73353f8245b7d430"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/lower_dir_2015_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/lower_dir_2015_1.png",
+      "sha256": "2525001637f8e64edeb925f0c11a1696011dad51e82ae5b487103f63edc89ed4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/lower_dir_2015_1_error_overlay.png",
+      "sha256": "bac34abbbd640a2d639f6dc49adb9ab4c225ad2536474b7ea002d4641eb3a049"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/malakand_2015_15.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/malakand_2015_15.png",
+      "sha256": "32b6dfe7b68b936943e3233c9af3ff973da189554830acde4315f082ca9a1cf8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/malakand_2015_15_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/malakand_2015_15_error_overlay.png",
+      "sha256": "5a35e606fc216023a633b12a15246de9e46dd4d1138237ada7f40302e6a6d0b1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/mansehra_2015_112.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/mansehra_2015_112.png",
+      "sha256": "5da329af7b3ad203ade8abadd744313c26fe538e448b5c54a67035b7b520b892"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/mansehra_2015_112_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/mansehra_2015_112_error_overlay.png",
+      "sha256": "7773dea95bf3043c0cb75204a4591ea9f56427c894f0099bd38f1c659c8d3245"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/nowshehra_2015_37.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/nowshehra_2015_37.png",
+      "sha256": "6cb40db45993843802a291513300e403c56c1edbb6e2cb0a5c614aba385f48ae"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/nowshehra_2015_37_error_overlay.png",
+      "sha256": "bbf05b389765fa7ac0db3fc212feea0203b3bf2a2d60443410cc4c2e7b3247e5"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/shangla_2015_17.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/shangla_2015_17.png",
+      "sha256": "4f30f9ef1f28a2bac5f6855a52909e339c60784e4ea736bab55aa7228ebb1e4b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/shangla_2015_17_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/shangla_2015_17_error_overlay.png",
+      "sha256": "8ef70c1e219e5f355f4703ef38a44f1048890cc5927fb8460f0a3f23097d7e23"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/swat_2015_105.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/swat_2015_105.png",
+      "sha256": "2c70a73d3f3f4cb00138e0211d61ec9666c549205db5f7f6b3ca9bcfa98720e7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/swat_2015_105_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/swat_2015_105_error_overlay.png",
+      "sha256": "2ab174c3aa45bfa20d755a2f18c9cb0247fd83ab81604f4042771d6179bc7f02"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/upper_dir_2015_3.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/upper_dir_2015_3.png",
+      "sha256": "068c5a72f66d1a773f765c430ef7460063b3ef5be0c095e279d7abcaf2459363"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/qualitative/vanilla-unet-ms-s42/upper_dir_2015_3_error_overlay.png",
+      "sha256": "694f94535f8242e8253ce8a66d5ea7d76ab6d3877ebb0a6ba5f9327a375c19d1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_shared_errors_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_shared_errors_1.png",
+      "sha256": "77ad59e01837bb028d4a6f4ed02c16d3120b4deb6da371e311d7b55d6df5c22f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_shared_errors_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_shared_errors_2.png",
+      "sha256": "5ce838549f3b5821f7896dc44ca942c5bf6f7db254be8f4572a81721fd10c578"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_validation_pr.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/MS_validation_pr.png",
+      "sha256": "ee8bbb57d630b7d9d4c21348a552ca6bb5412226ea37e3c015a29d9fc81a65e1"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_shared_errors_1.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_shared_errors_1.png",
+      "sha256": "70184f3b6f414700ce3c268043f499683dea62597ff9c8a28096b708df0fd5b4"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_shared_errors_2.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_shared_errors_2.png",
+      "sha256": "caf27da2daeab3a720d5fdd40f970572e6f1aae9bc08f52ecde75770f29e51d8"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_validation_pr.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/diagnostics/RGB_validation_pr.png",
+      "sha256": "c30fe4b8b6a8490cde833fd65942f9077acd1137940978e49869d3cccbb7c8c7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-ms-s42/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-ms-s42/convergence.png",
+      "sha256": "365011f85bc3cd5e64a40f70de58cb1db02f57e51ab5493be27fac24a2e53b56"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-rgb-s123/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-rgb-s123/convergence.png",
+      "sha256": "386609361e817b33aeeba51316d52669e5c9d3ea48c3b599279dc9b279c85b5b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-rgb-s42/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/segformerb3-rgb-s42/convergence.png",
+      "sha256": "55f8be90e48bfef8ad9df5f95ad377916ffb7258dd9ef9b45ba72ffa3374239d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unet-rgb-s42/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unet-rgb-s42/convergence.png",
+      "sha256": "0b3ac54e77a8f82dc9f17718b1ae32bee597fd14b68a224eee747f8138c907f7"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unetmffse-rgb-s42/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unetmffse-rgb-s42/convergence.png",
+      "sha256": "dfbb5efd0c348105eb5ebf31ea35d477eb76200e48bd61773a6c97fbd085ca5d"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unetse-rgb-s42/convergence.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/rgb-segformer/jobs/unetse-rgb-s42/convergence.png",
+      "sha256": "698bfd7c8052c4fd52c8e2786b7036ee775f2df67ebedf041f1422447604a16f"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/segformer-optimization-10h/curves.png",
+      "sha256": "859b2aaf4e267226972b36da268d1ed51aecca94358ca6bc53fb707a561dbded"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/max-sampling-p50/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/max-sampling-p50/curves.png",
+      "sha256": "1793557897fbeba4dcc6dd4486d58eb18baa9db96847b07d3a2a9a989c0c975e"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/curves.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/curves.png",
+      "sha256": "389092cede760eaac4fcaf368be87a9060f6dfe3ad0a4cd0f1ac6655c170b2aa"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/loss-contributions.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/loss-contributions.png",
+      "sha256": "15011643d2720b51fc067126dc09e7f6a789d33794f3610bbec9cf0efa05285b"
+    },
+    {
+      "source": "Ablations/Sampling-Strategy/protocol-lr-weighting-p10/precision-recall.png",
+      "destination": "Docs/assets/Ablations/Sampling-Strategy/protocol-lr-weighting-p10/precision-recall.png",
+      "sha256": "2e8817d8ccdcd3dd5183e3c4bf9b0dd1c0cd4fdfedaf9d6054ab4f1632304b9f"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/jaccard.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/jaccard.png",
+      "sha256": "8920f904949338d503a5c64978473874d2da638dc1a08b415716e9a26f166955"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/paired_tile_deltas.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/paired_tile_deltas.png",
+      "sha256": "f55bb1371b4121b42f5e39866f2d071ef3298f01d82fca944acf9ac397d7efdb"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/prediction_disagreement.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/prediction_disagreement.png",
+      "sha256": "854017c032b0c00bc11bfe0fd622527bd3bf6d9f9168d6e30477ac744f44c327"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/qa_panel_bottom.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/qa_panel_bottom.png",
+      "sha256": "358fbd53ccaf2557f1a25bf1c49dacad9f0ca8cc5827b43c5d9ee78244650d35"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/qa_panel_top.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/qa_panel_top.png",
+      "sha256": "2c36b3efd7287627093df16ed344217b34e90b352805c0aac93e5941aae92fbe"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/regional_pr.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/regional_pr.png",
+      "sha256": "5ffc1ca0e55d9dcd2931903dd2972ccf3c4e8cb0ebb05234fe75762718d4155b"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/reliability.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/reliability.png",
+      "sha256": "fa909aef03142c50a44056114be41dbf0596687aa34ad056dc6226d2a32b2fa7"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/figures/validation_pr.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/figures/validation_pr.png",
+      "sha256": "b3ade01f017ce1543762f6c117c8673f08a56a538bb8c71cd947c55af34c9088"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/01_kohat_2015_19.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/01_kohat_2015_19.pkl.png",
+      "sha256": "649a698381473b098eb6e082f2750ccbd7e0307d11b789cf3b474472e3dbe07f"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/02_kohat_2015_20.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/02_kohat_2015_20.pkl.png",
+      "sha256": "9ecea8acab8efc1835f340efc9d16b284072b1d591a9c0cebe702bde92b88df0"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/03_kohistan_2015_173.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/03_kohistan_2015_173.pkl.png",
+      "sha256": "1aef67d02b7c2ee77175cd09ac695e3502fbf685164ccfffc54b5325b86e98e2"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/04_swat_2015_107.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/04_swat_2015_107.pkl.png",
+      "sha256": "fcd12458f10dd9a01862398ed434da7d1913602ad205dca7db7542da731ca429"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/05_mansehra_2015_21.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/05_mansehra_2015_21.pkl.png",
+      "sha256": "e86cd17beb992f6c59b59dc227f4938386ec1ddcc8e0d9795ce2cfe0ef619d77"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/06_mansehra_2015_59.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/06_mansehra_2015_59.pkl.png",
+      "sha256": "700901f735d7c8efe18711de007aac3367c06e8d520a8517bd179550a06dc982"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/07_kohistan_2015_128.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/07_kohistan_2015_128.pkl.png",
+      "sha256": "4e1d4fc5c615a295e309be02b2ef4f4cb6fdda0f424b47052326092abc707cd3"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/08_karak_2015_10.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/08_karak_2015_10.pkl.png",
+      "sha256": "aa75dc97a3c29d616e3505f816f0b41804faca82615669459c4dec806733e6d0"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/09_upper_dir_2015_45.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/09_upper_dir_2015_45.pkl.png",
+      "sha256": "974e269abfa94611c96524390a78b8985e34d5eea0c254c5ae9a4b8baed3ec03"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/10_kohat_2015_46.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/10_kohat_2015_46.pkl.png",
+      "sha256": "29412abdd2adbcee990d6e2786bcdbed3a1bdff6be08844cd0f24ed7fadb813a"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/11_kohistan_2015_61.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/11_kohistan_2015_61.pkl.png",
+      "sha256": "3116809b1ab5bc45807e2cd25b8f3191fe72560eae62a896a95ffdb9d0a71c26"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/12_karak_2015_38.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/12_karak_2015_38.pkl.png",
+      "sha256": "a96ce132a4139e5d7ae1df98b06255e1654f5de7f7d14673ca534b454b881cd9"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/13_karak_2015_7.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/13_karak_2015_7.pkl.png",
+      "sha256": "401e523a76ca5ae331c7290890f3a3fb49092ed821b0cf278f83622c79be4fea"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/14_hangu_2015_4.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/14_hangu_2015_4.pkl.png",
+      "sha256": "02bfaef83b058e2f1dd8a8d7db1780d50d89a9a3a42746b407790e5dc1392c88"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/15_hangu_2015_25.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/15_hangu_2015_25.pkl.png",
+      "sha256": "5b06897634d7be935119a0a8471d9becdcd418706fd8a064975c525be89a051f"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/16_hangu_2015_18.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/16_hangu_2015_18.pkl.png",
+      "sha256": "8099acbf701266872bc12cb35ad4f78439b3ad00ff6e9719789ad33c04f76a14"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/17_kohistan_2015_102.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/17_kohistan_2015_102.pkl.png",
+      "sha256": "8efbc50e1a3b43dbd042ec59287779d373d1000228fc0504e5bba958b07e37c8"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/18_kohistan_2015_122.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/18_kohistan_2015_122.pkl.png",
+      "sha256": "99c79bd5b6a7208c4c14693773f9c0240447f7569656c027d6446d97fec65abf"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/19_kohistan_2015_153.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/19_kohistan_2015_153.pkl.png",
+      "sha256": "102097884e2069f9632496b188857276b250ef3a64dc6ec096688f80f3d14c49"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/20_abbottabad_2015_35.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/20_abbottabad_2015_35.pkl.png",
+      "sha256": "a415a2d7a49ce10708af3df5aaff93f6707c8ac63a24b57a29bec05ccd998a7e"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/21_kohat_2015_50.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/21_kohat_2015_50.pkl.png",
+      "sha256": "0f6b5dc1f1835259ec31440d75d2e17cc409f2010ee950a659c07b8d7e115a0e"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/22_abbottabad_2015_12.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/22_abbottabad_2015_12.pkl.png",
+      "sha256": "3477b7a4a12377e65d91a2a0551b7e8b812af2d3fabdb863d0936ba1d0623c3e"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/23_swat_2015_23.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/23_swat_2015_23.pkl.png",
+      "sha256": "d4986ac267740074921f5b7c16c21ee663e4d0638573b945cc94bf94297e1441"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/24_kohistan_2015_85.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/24_kohistan_2015_85.pkl.png",
+      "sha256": "6e8b9d14aeccde3a4daa32de0cc946040d9764939bc6ba3c7cb3b27918cd3e0d"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/25_upper_dir_2015_5.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/25_upper_dir_2015_5.pkl.png",
+      "sha256": "596c6ff4c0399e5a5ef3a31628a3245ccc96358eb7aba1a31edf585d9cc9b6dc"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/26_swat_2015_27.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/26_swat_2015_27.pkl.png",
+      "sha256": "9b45be69c4e5b8bcc17778b12a60215a2bfb46ba04f81b4f335f1ca3d18a8f84"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/27_swat_2015_21.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/27_swat_2015_21.pkl.png",
+      "sha256": "ecbc3e2d4a642290be5fa22d0621ed705641f349e7f0ad3704cbae5334392577"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/28_kohistan_2015_25.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/28_kohistan_2015_25.pkl.png",
+      "sha256": "65801d965bc22d6632a0d09fe50a8a6767566d04de8fec8d458e75f82afa2964"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/29_karak_2015_64.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/29_karak_2015_64.pkl.png",
+      "sha256": "94273e58233e579e59b6f2d535449d443a6818fefce1d764291a43a2ae7e7fb5"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/29_kohistan_2015_144.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/29_kohistan_2015_144.pkl.png",
+      "sha256": "dc812738b4b32126d29fbc66e26e3c1f20019e64b9ead20290ed519f938601a3"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/30_kohistan_2015_86.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/30_kohistan_2015_86.pkl.png",
+      "sha256": "299f0a5eb01d45764820ac7b6dbf244d3b7cfedbdcd79f49076393b85e566d9a"
+    },
+    {
+      "source": "analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/30_malakand_2015_11.pkl.png",
+      "destination": "Docs/assets/analysis/unified_failure_audit/20261018T204448Z/manual_review_gallery/30_malakand_2015_11.pkl.png",
+      "sha256": "a986ffce3e107b79d47f6759d5c867ea5cbcd52f67a467728521034b00fd91e0"
+    }
+  ],
+  "unavailable_original_links": []
+}

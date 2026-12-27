@@ -1,0 +1,218 @@
+﻿[
+    {
+        "run_id":  "vanilla-unet-ms-s42",
+        "policy":  "best_val_loss",
+        "step":  11160,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s42",
+        "policy":  "best_val_forest_iou",
+        "step":  14880,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s42",
+        "policy":  "best_val_miou",
+        "step":  14880,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s123",
+        "policy":  "best_val_loss",
+        "step":  14880,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s123",
+        "policy":  "best_val_forest_iou",
+        "step":  16740,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s123",
+        "policy":  "best_val_miou",
+        "step":  14880,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s2024",
+        "policy":  "best_val_loss",
+        "step":  13485,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s2024",
+        "policy":  "best_val_forest_iou",
+        "step":  15810,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "vanilla-unet-ms-s2024",
+        "policy":  "best_val_miou",
+        "step":  15810,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s42",
+        "policy":  "best_val_loss",
+        "step":  6045,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s42",
+        "policy":  "best_val_forest_iou",
+        "step":  6045,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s42",
+        "policy":  "best_val_miou",
+        "step":  6975,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s123",
+        "policy":  "best_val_loss",
+        "step":  7440,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s123",
+        "policy":  "best_val_forest_iou",
+        "step":  5580,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s123",
+        "policy":  "best_val_miou",
+        "step":  11160,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s2024",
+        "policy":  "best_val_loss",
+        "step":  6510,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s2024",
+        "policy":  "best_val_forest_iou",
+        "step":  8835,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-se-ms-s2024",
+        "policy":  "best_val_miou",
+        "step":  5580,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s42",
+        "policy":  "best_val_loss",
+        "step":  3720,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s42",
+        "policy":  "best_val_forest_iou",
+        "step":  7905,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s42",
+        "policy":  "best_val_miou",
+        "step":  3720,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s123",
+        "policy":  "best_val_loss",
+        "step":  6510,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s123",
+        "policy":  "best_val_forest_iou",
+        "step":  10230,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s123",
+        "policy":  "best_val_miou",
+        "step":  10695,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s2024",
+        "policy":  "best_val_loss",
+        "step":  4650,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s2024",
+        "policy":  "best_val_forest_iou",
+        "step":  6045,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    },
+    {
+        "run_id":  "unet-mff-se-ms-s2024",
+        "policy":  "best_val_miou",
+        "step":  6045,
+        "loss_abs_difference":  0,
+        "forest_iou_abs_difference":  0,
+        "f1_abs_difference":  0
+    }
+]

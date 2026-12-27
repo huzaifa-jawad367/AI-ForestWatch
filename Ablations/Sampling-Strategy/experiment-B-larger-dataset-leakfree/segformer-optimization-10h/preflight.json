@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "batch32_fp32": true,
+  "decoder_lr_multiplier": 10,
+  "normalization_bias_decay_excluded": true,
+  "scheduler_horizon": 27900,
+  "scheduler_advanced_once_per_update": true,
+  "test_used": false
+}

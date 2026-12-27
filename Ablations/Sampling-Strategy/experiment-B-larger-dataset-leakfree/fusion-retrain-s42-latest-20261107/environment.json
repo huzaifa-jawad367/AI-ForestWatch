@@ -1,0 +1,16 @@
+{
+  "recorded_date": "2026-11-07",
+  "python": "3.14.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.14.0.dev20260627+cu132",
+    "torchvision": "0.29.0.dev20260627+cu132",
+    "transformers": "5.12.1",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0"
+  },
+  "git_commit": "77e0b5db27331638df8094c1dd319ed25e124d37",
+  "git_branch": "ablations/sampling-strategy",
+  "git_dirty": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti, 16303 MiB, 596.49"
+}

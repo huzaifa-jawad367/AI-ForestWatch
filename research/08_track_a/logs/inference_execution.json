@@ -1,0 +1,7 @@
+{
+  "runtime_seconds": 115.93372380000005,
+  "checkpoint_roster": "tables/extra_roster.csv",
+  "split": "historical validation only",
+  "torch": "2.14.0.dev20260627+cu132",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

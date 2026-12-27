@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "jobs": [
+    "unet-ms-s42",
+    "unet-se-ms-s42",
+    "unet-mff-se-ms-s42",
+    "segformer-b3-ms-s42",
+    "unet-rgb-s42",
+    "unet-se-rgb-s42",
+    "unet-mff-se-rgb-s42",
+    "segformer-b3-rgb-s42"
+  ],
+  "batch32": true,
+  "fp32": true,
+  "optimizer_sampler_rng_scheduler_resume": true,
+  "best_accuracy_checkpoint": true,
+  "test_used": false
+}

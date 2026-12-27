@@ -1,0 +1,118 @@
+﻿{
+    "experiment_id":  "B-larger-dataset-architecture-comparison-v1",
+    "queue_order":  "architecture-major, seed-major; all three seed-42 pilots first",
+    "jobs":  [
+                 {
+                     "run_id":  "vanilla-unet-ms-s42",
+                     "architecture":  "UNet",
+                     "seed":  42,
+                     "role":  "pilot",
+                     "status":  "invalidated_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\vanilla-unet-ms-s42.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 42",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 42 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10,
+                     "started_utc":  "2026-10-12T13:22:51.889008+00:00",
+                     "ended_utc":  "2026-10-12T14:27:53.626371+00:00",
+                     "summary_path":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\vanilla-unet-ms-s42\\artifacts\\models\\ExperimentB_ForestDataset1162_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42\\training_summary.json"
+                 },
+                 {
+                     "run_id":  "vanilla-unet-ms-s123",
+                     "architecture":  "UNet",
+                     "seed":  123,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\vanilla-unet-ms-s123.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 123",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 123 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "vanilla-unet-ms-s2024",
+                     "architecture":  "UNet",
+                     "seed":  2024,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\vanilla-unet-ms-s2024.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 2024",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNet --seed 2024 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "unet-se-ms-s42",
+                     "architecture":  "UNetSE",
+                     "seed":  42,
+                     "role":  "pilot",
+                     "status":  "invalidated_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-se-ms-s42.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 42",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 42 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10,
+                     "started_utc":  "2026-10-12T14:27:54.039202+00:00"
+                 },
+                 {
+                     "run_id":  "unet-se-ms-s123",
+                     "architecture":  "UNetSE",
+                     "seed":  123,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-se-ms-s123.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 123",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 123 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "unet-se-ms-s2024",
+                     "architecture":  "UNetSE",
+                     "seed":  2024,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-se-ms-s2024.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 2024",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetSE --seed 2024 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "unet-mff-se-ms-s42",
+                     "architecture":  "UNetMFFSE",
+                     "seed":  42,
+                     "role":  "pilot",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-mff-se-ms-s42.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 42",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 42 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "unet-mff-se-ms-s123",
+                     "architecture":  "UNetMFFSE",
+                     "seed":  123,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-mff-se-ms-s123.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 123",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 123 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 },
+                 {
+                     "run_id":  "unet-mff-se-ms-s2024",
+                     "architecture":  "UNetMFFSE",
+                     "seed":  2024,
+                     "role":  "prespecified_replication",
+                     "status":  "not_run_superseded_wrong_split",
+                     "config":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\configs\\unet-mff-se-ms-s2024.json",
+                     "launch_command":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 2024",
+                     "resume_template":  ".venv/Scripts/python.exe Ablations/Sampling-Strategy/experiment-B-larger-dataset/run_experiment_B.py --architecture UNetMFFSE --seed 2024 --resume \u003cpath-to-model_last.pth\u003e",
+                     "max_epochs":  60,
+                     "early_stopping_patience":  10
+                 }
+             ]
+}

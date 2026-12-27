@@ -1,0 +1,38 @@
+{
+  "selection_rule": "first lexicographic test tile for each filename-prefix region; fixed before predictions",
+  "selected_test_tile_ids": [
+    "abbottabad_2015_21.pkl",
+    "battagram_2015_13.pkl",
+    "buner_2015_2.pkl",
+    "chitral_2015_16.pkl",
+    "hangu_2015_3.pkl",
+    "haripur_2015_25.pkl",
+    "karak_2015_15.pkl",
+    "kohat_2015_10.pkl",
+    "kohistan_2015_106.pkl",
+    "lower_dir_2015_1.pkl",
+    "malakand_2015_15.pkl",
+    "mansehra_2015_112.pkl",
+    "nowshehra_2015_37.pkl",
+    "shangla_2015_17.pkl",
+    "swat_2015_105.pkl",
+    "upper_dir_2015_3.pkl"
+  ],
+  "generated_models": [
+    "vanilla-unet-ms-s42",
+    "vanilla-unet-ms-s123",
+    "vanilla-unet-ms-s2024",
+    "unet-se-ms-s42",
+    "unet-se-ms-s123",
+    "unet-se-ms-s2024",
+    "unet-mff-se-ms-s42",
+    "unet-mff-se-ms-s123",
+    "unet-mff-se-ms-s2024"
+  ],
+  "display_bands": [
+    3,
+    2,
+    1
+  ],
+  "display_stretch": "per-tile 2nd to 98th percentile"
+}

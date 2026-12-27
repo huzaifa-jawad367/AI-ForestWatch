@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "scheduler_step": 2,
+  "total_steps": 27900,
+  "checkpoint_sha256": "b892d2f090dce5380ff9135462308ff8cd68db537f241b593901c1f654324cf7",
+  "resume_completion_marker_after_launch": true
+}

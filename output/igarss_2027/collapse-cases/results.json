@@ -1,0 +1,2147 @@
+{
+  "group-a": {
+    "districts": {
+      "hangu": [
+        {
+          "valid": 27370,
+          "reference_forest": 1610,
+          "predicted_forest": 3945,
+          "tp": 257,
+          "fp": 3688,
+          "fn": 1353,
+          "tn": 22072,
+          "iou": 0.04850887127217818,
+          "recall": 0.15962732919254657,
+          "precision": 0.06514575411913814,
+          "fpr": 0.14316770186335404,
+          "accuracy": 0.8158202411399342
+        },
+        {
+          "valid": 27370,
+          "reference_forest": 1610,
+          "predicted_forest": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1610,
+          "tn": 25760,
+          "iou": 0.0,
+          "recall": 0.0,
+          "precision": null,
+          "fpr": 0.0,
+          "accuracy": 0.9411764705882353
+        }
+      ],
+      "karak": [
+        {
+          "valid": 336547,
+          "reference_forest": 46742,
+          "predicted_forest": 26562,
+          "tp": 22418,
+          "fp": 4144,
+          "fn": 24324,
+          "tn": 285661,
+          "iou": 0.44055339386078685,
+          "recall": 0.4796114843181721,
+          "precision": 0.8439876515322642,
+          "fpr": 0.014299270198926864,
+          "accuracy": 0.9154115175592117
+        },
+        {
+          "valid": 336547,
+          "reference_forest": 46742,
+          "predicted_forest": 4242,
+          "tp": 4089,
+          "fp": 153,
+          "fn": 42653,
+          "tn": 289652,
+          "iou": 0.0871947968866617,
+          "recall": 0.08748021051730777,
+          "precision": 0.963932107496464,
+          "fpr": 0.0005279412018426183,
+          "accuracy": 0.8728082556076863
+        }
+      ],
+      "kohat": [
+        {
+          "valid": 299312,
+          "reference_forest": 66886,
+          "predicted_forest": 14776,
+          "tp": 8521,
+          "fp": 6255,
+          "fn": 58365,
+          "tn": 226171,
+          "iou": 0.11650100490832775,
+          "recall": 0.12739586759561045,
+          "precision": 0.5766783974011911,
+          "fpr": 0.026911791279805187,
+          "accuracy": 0.7841048805260064
+        },
+        {
+          "valid": 299312,
+          "reference_forest": 66886,
+          "predicted_forest": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 66886,
+          "tn": 232426,
+          "iou": 0.0,
+          "recall": 0.0,
+          "precision": null,
+          "fpr": 0.0,
+          "accuracy": 0.7765341850644144
+        }
+      ]
+    },
+    "pooled": [
+      {
+        "valid": 663229,
+        "reference_forest": 115238,
+        "predicted_forest": 45283,
+        "tp": 31196,
+        "fp": 14087,
+        "fn": 84042,
+        "tn": 533904,
+        "iou": 0.24122172820413687,
+        "recall": 0.2707093146357972,
+        "precision": 0.688911953713314,
+        "fpr": 0.025706626568684523,
+        "accuracy": 0.8520435626307052
+      },
+      {
+        "valid": 663229,
+        "reference_forest": 115238,
+        "predicted_forest": 4242,
+        "tp": 4089,
+        "fp": 153,
+        "fn": 111149,
+        "tn": 547838,
+        "iou": 0.03543603920583061,
+        "recall": 0.035483087176105106,
+        "precision": 0.963932107496464,
+        "fpr": 0.0002792016657207874,
+        "accuracy": 0.832181644650641
+      }
+    ],
+    "macro": [
+      {
+        "iou": 0.20185442334709758,
+        "recall": 0.2555448937021097,
+        "precision": 0.4952706010175311,
+        "fpr": 0.06145958778069536,
+        "accuracy": 0.8384455464083841
+      },
+      {
+        "iou": 0.0290649322955539,
+        "recall": 0.029160070172435923,
+        "precision": 0.963932107496464,
+        "fpr": 0.00017598040061420612,
+        "accuracy": 0.8635063037534453
+      }
+    ],
+    "tiles": [
+      {
+        "id": "KP-hangu_2015_33",
+        "district": "hangu",
+        "reference_share": 0.058823529411764705,
+        "local": {
+          "tn": 22072,
+          "fp": 3688,
+          "fn": 1353,
+          "tp": 257
+        },
+        "shifted": {
+          "tn": 25760,
+          "fp": 0,
+          "fn": 1610,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_15",
+        "district": "karak",
+        "reference_share": 0.032397363581892186,
+        "local": {
+          "tn": 45643,
+          "fp": 1188,
+          "fn": 1088,
+          "tp": 480
+        },
+        "shifted": {
+          "tn": 46831,
+          "fp": 0,
+          "fn": 1568,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_24",
+        "district": "karak",
+        "reference_share": 0.007069782916077518,
+        "local": {
+          "tn": 47752,
+          "fp": 0,
+          "fn": 340,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 47752,
+          "fp": 0,
+          "fn": 340,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_27",
+        "district": "karak",
+        "reference_share": 0.1650356409327051,
+        "local": {
+          "tn": 40003,
+          "fp": 1463,
+          "fn": 2975,
+          "tp": 5221
+        },
+        "shifted": {
+          "tn": 41466,
+          "fp": 0,
+          "fn": 7274,
+          "tp": 922
+        }
+      },
+      {
+        "id": "KP-karak_2015_28",
+        "district": "karak",
+        "reference_share": 0.18754503345342255,
+        "local": {
+          "tn": 39236,
+          "fp": 229,
+          "fn": 5187,
+          "tp": 3923
+        },
+        "shifted": {
+          "tn": 39420,
+          "fp": 45,
+          "fn": 6372,
+          "tp": 2738
+        }
+      },
+      {
+        "id": "KP-karak_2015_33",
+        "district": "karak",
+        "reference_share": 0.009253798124834754,
+        "local": {
+          "tn": 48714,
+          "fp": 0,
+          "fn": 455,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 48714,
+          "fp": 0,
+          "fn": 455,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_34",
+        "district": "karak",
+        "reference_share": 0.014278213102835446,
+        "local": {
+          "tn": 48809,
+          "fp": 0,
+          "fn": 707,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 48809,
+          "fp": 0,
+          "fn": 707,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_49",
+        "district": "karak",
+        "reference_share": 0.6112579403718644,
+        "local": {
+          "tn": 15504,
+          "fp": 1264,
+          "fn": 13572,
+          "tp": 12794
+        },
+        "shifted": {
+          "tn": 16660,
+          "fp": 108,
+          "fn": 25937,
+          "tp": 429
+        }
+      },
+      {
+        "id": "KP-kohat_2015_10",
+        "district": "kohat",
+        "reference_share": 0.32108324245728825,
+        "local": {
+          "tn": 18364,
+          "fp": 313,
+          "fn": 7429,
+          "tp": 1404
+        },
+        "shifted": {
+          "tn": 18677,
+          "fp": 0,
+          "fn": 8833,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_14",
+        "district": "kohat",
+        "reference_share": 0.04510278687746285,
+        "local": {
+          "tn": 19112,
+          "fp": 1001,
+          "fn": 947,
+          "tp": 3
+        },
+        "shifted": {
+          "tn": 20113,
+          "fp": 0,
+          "fn": 950,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_22",
+        "district": "kohat",
+        "reference_share": 0.33492107780612246,
+        "local": {
+          "tn": 33205,
+          "fp": 166,
+          "fn": 16217,
+          "tp": 588
+        },
+        "shifted": {
+          "tn": 33371,
+          "fp": 0,
+          "fn": 16805,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_35",
+        "district": "kohat",
+        "reference_share": 0.26667198309376183,
+        "local": {
+          "tn": 34518,
+          "fp": 2265,
+          "fn": 10295,
+          "tp": 3081
+        },
+        "shifted": {
+          "tn": 36783,
+          "fp": 0,
+          "fn": 13376,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_36",
+        "district": "kohat",
+        "reference_share": 0.13156581285312144,
+        "local": {
+          "tn": 43499,
+          "fp": 0,
+          "fn": 6590,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 43499,
+          "fp": 0,
+          "fn": 6590,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_40",
+        "district": "kohat",
+        "reference_share": 0.001355715937637067,
+        "local": {
+          "tn": 50090,
+          "fp": 0,
+          "fn": 68,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 50090,
+          "fp": 0,
+          "fn": 68,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_66",
+        "district": "kohat",
+        "reference_share": 0.40401140419084075,
+        "local": {
+          "tn": 27383,
+          "fp": 2510,
+          "fn": 16819,
+          "tp": 3445
+        },
+        "shifted": {
+          "tn": 29893,
+          "fp": 0,
+          "fn": 20264,
+          "tp": 0
+        }
+      }
+    ],
+    "random_iou": 0.11989942751955603,
+    "all_nonforest_iou": 0.0,
+    "forest_tiles": 15,
+    "zero_calls_on_forest_tiles": 12,
+    "zero_tp_on_forest_tiles": 12,
+    "quantiles": [
+      [
+        0.04023020714521408,
+        0.06077904999256134,
+        0.12962888330221153,
+        0.44957556992769276
+      ],
+      [
+        0.05325613543391228,
+        0.2906482458114624,
+        0.7477880221605303,
+        0.8307578781843203
+      ]
+    ],
+    "oracle": [
+      0.05,
+      0.22825383642158248
+    ],
+    "examples": [
+      "KP-karak_2015_49",
+      "KP-kohat_2015_35",
+      "KP-hangu_2015_33"
+    ]
+  },
+  "nepal-to-kp": {
+    "districts": {
+      "abbottabad": [
+        {
+          "valid": 29907,
+          "reference_forest": 8126,
+          "predicted_forest": 7480,
+          "tp": 3134,
+          "fp": 4346,
+          "fn": 4992,
+          "tn": 17435,
+          "iou": 0.25128287363694674,
+          "recall": 0.3856756091557962,
+          "precision": 0.41898395721925136,
+          "fpr": 0.1995317019420596,
+          "accuracy": 0.6877654060922193
+        },
+        {
+          "valid": 29907,
+          "reference_forest": 8126,
+          "predicted_forest": 59,
+          "tp": 7,
+          "fp": 52,
+          "fn": 8119,
+          "tn": 21729,
+          "iou": 0.0008559550012227928,
+          "recall": 0.0008614324390844204,
+          "precision": 0.11864406779661017,
+          "fpr": 0.002387401864009917,
+          "accuracy": 0.7267863710836928
+        }
+      ],
+      "battagram": [
+        {
+          "valid": 176161,
+          "reference_forest": 54366,
+          "predicted_forest": 76311,
+          "tp": 44717,
+          "fp": 31594,
+          "fn": 9649,
+          "tn": 90201,
+          "iou": 0.5202070730572359,
+          "recall": 0.8225177500643784,
+          "precision": 0.5859836720787305,
+          "fpr": 0.25940309536516276,
+          "accuracy": 0.7658789402875779
+        },
+        {
+          "valid": 176161,
+          "reference_forest": 54366,
+          "predicted_forest": 627,
+          "tp": 561,
+          "fp": 66,
+          "fn": 53805,
+          "tn": 121729,
+          "iou": 0.010306437389770723,
+          "recall": 0.010318949343339587,
+          "precision": 0.8947368421052632,
+          "fpr": 0.0005418941664271932,
+          "accuracy": 0.6941945152445774
+        }
+      ],
+      "buner": [
+        {
+          "valid": 125679,
+          "reference_forest": 49519,
+          "predicted_forest": 22618,
+          "tp": 17748,
+          "fp": 4870,
+          "fn": 31771,
+          "tn": 71290,
+          "iou": 0.3263159830112707,
+          "recall": 0.3584078838425655,
+          "precision": 0.7846847643469803,
+          "fpr": 0.06394432773109243,
+          "accuracy": 0.7084556688070401
+        },
+        {
+          "valid": 125679,
+          "reference_forest": 49519,
+          "predicted_forest": 66,
+          "tp": 45,
+          "fp": 21,
+          "fn": 49474,
+          "tn": 76139,
+          "iou": 0.0009083568833266048,
+          "recall": 0.000908742098992306,
+          "precision": 0.6818181818181818,
+          "fpr": 0.00027573529411764705,
+          "accuracy": 0.606179234398746
+        }
+      ],
+      "hangu": [
+        {
+          "valid": 27370,
+          "reference_forest": 1610,
+          "predicted_forest": 806,
+          "tp": 61,
+          "fp": 745,
+          "fn": 1549,
+          "tn": 25015,
+          "iou": 0.025902335456475585,
+          "recall": 0.037888198757763975,
+          "precision": 0.07568238213399504,
+          "fpr": 0.028920807453416148,
+          "accuracy": 0.9161856046766532
+        },
+        {
+          "valid": 27370,
+          "reference_forest": 1610,
+          "predicted_forest": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1610,
+          "tn": 25760,
+          "iou": 0.0,
+          "recall": 0.0,
+          "precision": null,
+          "fpr": 0.0,
+          "accuracy": 0.9411764705882353
+        }
+      ],
+      "haripur": [
+        {
+          "valid": 186852,
+          "reference_forest": 28142,
+          "predicted_forest": 15164,
+          "tp": 11219,
+          "fp": 3945,
+          "fn": 16923,
+          "tn": 154765,
+          "iou": 0.349643157665098,
+          "recall": 0.3986568118825954,
+          "precision": 0.7398443682405698,
+          "fpr": 0.024856656795413018,
+          "accuracy": 0.8883180271016633
+        },
+        {
+          "valid": 186852,
+          "reference_forest": 28142,
+          "predicted_forest": 5888,
+          "tp": 601,
+          "fp": 5287,
+          "fn": 27541,
+          "tn": 153423,
+          "iou": 0.01797840198629932,
+          "recall": 0.021355980385189398,
+          "precision": 0.10207201086956522,
+          "fpr": 0.03331233066599458,
+          "accuracy": 0.8243101492089996
+        }
+      ],
+      "karak": [
+        {
+          "valid": 336547,
+          "reference_forest": 46742,
+          "predicted_forest": 10662,
+          "tp": 9999,
+          "fp": 663,
+          "fn": 36743,
+          "tn": 289142,
+          "iou": 0.2109271173926801,
+          "recall": 0.21391895939412092,
+          "precision": 0.937816544738323,
+          "fpr": 0.0022877452079846793,
+          "accuracy": 0.8888535628010352
+        },
+        {
+          "valid": 336547,
+          "reference_forest": 46742,
+          "predicted_forest": 15,
+          "tp": 15,
+          "fp": 0,
+          "fn": 46727,
+          "tn": 289805,
+          "iou": 0.0003209105301441958,
+          "recall": 0.0003209105301441958,
+          "precision": 1.0,
+          "fpr": 0.0,
+          "accuracy": 0.8611575797734046
+        }
+      ],
+      "kohat": [
+        {
+          "valid": 299312,
+          "reference_forest": 66886,
+          "predicted_forest": 2461,
+          "tp": 2099,
+          "fp": 362,
+          "fn": 64787,
+          "tn": 232064,
+          "iou": 0.031212824173209613,
+          "recall": 0.031381754029243786,
+          "precision": 0.8529053230394149,
+          "fpr": 0.0015574849629559516,
+          "accuracy": 0.7823374939862083
+        },
+        {
+          "valid": 299312,
+          "reference_forest": 66886,
+          "predicted_forest": 9,
+          "tp": 0,
+          "fp": 9,
+          "fn": 66886,
+          "tn": 232417,
+          "iou": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "fpr": 3.8722001841446307e-05,
+          "accuracy": 0.7765041161062703
+        }
+      ],
+      "kohistan": [
+        {
+          "valid": 671422,
+          "reference_forest": 202349,
+          "predicted_forest": 190392,
+          "tp": 136677,
+          "fp": 53715,
+          "fn": 65672,
+          "tn": 415358,
+          "iou": 0.5337610909772557,
+          "recall": 0.6754518183929745,
+          "precision": 0.7178715492247574,
+          "fpr": 0.11451309284482372,
+          "accuracy": 0.8221878341788026
+        },
+        {
+          "valid": 671422,
+          "reference_forest": 202349,
+          "predicted_forest": 1090,
+          "tp": 979,
+          "fp": 111,
+          "fn": 201370,
+          "tn": 468962,
+          "iou": 0.004835523066284699,
+          "recall": 0.004838175627257857,
+          "precision": 0.8981651376146789,
+          "fpr": 0.00023663694137159887,
+          "accuracy": 0.6999189779304223
+        }
+      ],
+      "lower_dir": [
+        {
+          "valid": 50176,
+          "reference_forest": 6247,
+          "predicted_forest": 3110,
+          "tp": 1347,
+          "fp": 1763,
+          "fn": 4900,
+          "tn": 42166,
+          "iou": 0.16816479400749063,
+          "recall": 0.21562349927965424,
+          "precision": 0.43311897106109326,
+          "fpr": 0.040132941792437794,
+          "accuracy": 0.8672074298469388
+        },
+        {
+          "valid": 50176,
+          "reference_forest": 6247,
+          "predicted_forest": 127,
+          "tp": 28,
+          "fp": 99,
+          "fn": 6219,
+          "tn": 43830,
+          "iou": 0.00441222817522849,
+          "recall": 0.00448215143268769,
+          "precision": 0.2204724409448819,
+          "fpr": 0.0022536365498873182,
+          "accuracy": 0.8740832270408163
+        }
+      ],
+      "malakand": [
+        {
+          "valid": 89618,
+          "reference_forest": 14207,
+          "predicted_forest": 15728,
+          "tp": 10147,
+          "fp": 5581,
+          "fn": 4060,
+          "tn": 69830,
+          "iou": 0.5127855265817667,
+          "recall": 0.7142253818540156,
+          "precision": 0.6451551373346898,
+          "fpr": 0.07400777074962539,
+          "accuracy": 0.8924211653908813
+        },
+        {
+          "valid": 89618,
+          "reference_forest": 14207,
+          "predicted_forest": 145,
+          "tp": 9,
+          "fp": 136,
+          "fn": 14198,
+          "tn": 75275,
+          "iou": 0.0006274837900020916,
+          "recall": 0.000633490532835926,
+          "precision": 0.06206896551724138,
+          "fpr": 0.0018034504250043098,
+          "accuracy": 0.8400544533464259
+        }
+      ],
+      "mansehra": [
+        {
+          "valid": 512053,
+          "reference_forest": 177499,
+          "predicted_forest": 202180,
+          "tp": 127247,
+          "fp": 74933,
+          "fn": 50252,
+          "tn": 259621,
+          "iou": 0.5040842682385751,
+          "recall": 0.7168885458509625,
+          "precision": 0.6293748145217133,
+          "fpr": 0.22397878967222032,
+          "accuracy": 0.7555233540278057
+        },
+        {
+          "valid": 512053,
+          "reference_forest": 177499,
+          "predicted_forest": 2017,
+          "tp": 1355,
+          "fp": 662,
+          "fn": 176144,
+          "tn": 333892,
+          "iou": 0.007605480436234642,
+          "recall": 0.007633845824483518,
+          "precision": 0.6717897868120972,
+          "fpr": 0.0019787538035713217,
+          "accuracy": 0.6547115240023982
+        }
+      ],
+      "nowshera": [
+        {
+          "valid": 88797,
+          "reference_forest": 29400,
+          "predicted_forest": 9700,
+          "tp": 5582,
+          "fp": 4118,
+          "fn": 23818,
+          "tn": 55279,
+          "iou": 0.16653738289874098,
+          "recall": 0.1898639455782313,
+          "precision": 0.5754639175257732,
+          "fpr": 0.06933010084684411,
+          "accuracy": 0.6853947768505693
+        },
+        {
+          "valid": 88797,
+          "reference_forest": 29400,
+          "predicted_forest": 159,
+          "tp": 7,
+          "fp": 152,
+          "fn": 29393,
+          "tn": 59245,
+          "iou": 0.00023687060097455333,
+          "recall": 0.0002380952380952381,
+          "precision": 0.0440251572327044,
+          "fpr": 0.002559051803963163,
+          "accuracy": 0.6672747953196617
+        }
+      ],
+      "shangla": [
+        {
+          "valid": 88821,
+          "reference_forest": 10159,
+          "predicted_forest": 30864,
+          "tp": 5656,
+          "fp": 25208,
+          "fn": 4503,
+          "tn": 53454,
+          "iou": 0.15992309214804762,
+          "recall": 0.5567477113889162,
+          "precision": 0.18325557283566615,
+          "fpr": 0.32045968828659327,
+          "accuracy": 0.6654957723961675
+        },
+        {
+          "valid": 88821,
+          "reference_forest": 10159,
+          "predicted_forest": 1457,
+          "tp": 508,
+          "fp": 949,
+          "fn": 9651,
+          "tn": 77713,
+          "iou": 0.045732805185451926,
+          "recall": 0.05000492174426617,
+          "precision": 0.34866163349347973,
+          "fpr": 0.012064274999364369,
+          "accuracy": 0.8806588531991308
+        }
+      ],
+      "swat": [
+        {
+          "valid": 345580,
+          "reference_forest": 112374,
+          "predicted_forest": 135477,
+          "tp": 89388,
+          "fp": 46089,
+          "fn": 22986,
+          "tn": 187117,
+          "iou": 0.5640938263190777,
+          "recall": 0.7954509050136153,
+          "precision": 0.6598020328173786,
+          "fpr": 0.1976321363944324,
+          "accuracy": 0.8001186411250651
+        },
+        {
+          "valid": 345580,
+          "reference_forest": 112374,
+          "predicted_forest": 4026,
+          "tp": 1789,
+          "fp": 2237,
+          "fn": 110585,
+          "tn": 230969,
+          "iou": 0.01560932196735043,
+          "recall": 0.015920052681225195,
+          "precision": 0.4443616492796821,
+          "fpr": 0.009592377554608372,
+          "accuracy": 0.673528560680595
+        }
+      ],
+      "tor_ghar": [
+        {
+          "valid": 45042,
+          "reference_forest": 22404,
+          "predicted_forest": 30424,
+          "tp": 21173,
+          "fp": 9251,
+          "fn": 1231,
+          "tn": 13387,
+          "iou": 0.6688674774917075,
+          "recall": 0.9450544545616855,
+          "precision": 0.6959308440704707,
+          "fpr": 0.40864917395529643,
+          "accuracy": 0.7672838683895031
+        },
+        {
+          "valid": 45042,
+          "reference_forest": 22404,
+          "predicted_forest": 377,
+          "tp": 338,
+          "fp": 39,
+          "fn": 22066,
+          "tn": 22599,
+          "iou": 0.015060375172659627,
+          "recall": 0.015086591680057132,
+          "precision": 0.896551724137931,
+          "fpr": 0.0017227670288894779,
+          "accuracy": 0.5092358243417255
+        }
+      ]
+    },
+    "pooled": [
+      {
+        "valid": 3073337,
+        "reference_forest": 830030,
+        "predicted_forest": 753377,
+        "tp": 486194,
+        "fp": 267183,
+        "fn": 343836,
+        "tn": 1976124,
+        "iou": 0.4431172434158181,
+        "recall": 0.5857547317566835,
+        "precision": 0.6453528578653184,
+        "fpr": 0.11910228961082901,
+        "accuracy": 0.801187113551166
+      },
+      {
+        "valid": 3073337,
+        "reference_forest": 830030,
+        "predicted_forest": 16062,
+        "tp": 6242,
+        "fp": 9820,
+        "fn": 823788,
+        "tn": 2233487,
+        "iou": 0.0074322795737334045,
+        "recall": 0.007520210112887486,
+        "precision": 0.3886191009836882,
+        "fpr": 0.004377465946479906,
+        "accuracy": 0.7287612780505359
+      }
+    ],
+    "macro": [
+      {
+        "iou": 0.3329139215370385,
+        "recall": 0.4705168819364347,
+        "precision": 0.5957249234125872,
+        "fpr": 0.13528036760002388,
+        "accuracy": 0.7928951697305423
+      },
+      {
+        "iou": 0.008299343345663339,
+        "recall": 0.008840222637177242,
+        "precision": 0.4559548284015941,
+        "fpr": 0.004584468873270047,
+        "accuracy": 0.7486516434843401
+      }
+    ],
+    "tiles": [
+      {
+        "id": "KP-abbottabad_2015_21",
+        "district": "abbottabad",
+        "reference_share": 0.27170896445648174,
+        "local": {
+          "tn": 17435,
+          "fp": 4346,
+          "fn": 4992,
+          "tp": 3134
+        },
+        "shifted": {
+          "tn": 21729,
+          "fp": 52,
+          "fn": 8119,
+          "tp": 7
+        }
+      },
+      {
+        "id": "KP-battagram_2015_13",
+        "district": "battagram",
+        "reference_share": 0.380680006377551,
+        "local": {
+          "tn": 15395,
+          "fp": 15680,
+          "fn": 2117,
+          "tp": 16984
+        },
+        "shifted": {
+          "tn": 31061,
+          "fp": 14,
+          "fn": 18551,
+          "tp": 550
+        }
+      },
+      {
+        "id": "KP-battagram_2015_16",
+        "district": "battagram",
+        "reference_share": 0.12338024799649137,
+        "local": {
+          "tn": 38471,
+          "fp": 5502,
+          "fn": 2309,
+          "tp": 3880
+        },
+        "shifted": {
+          "tn": 43971,
+          "fp": 2,
+          "fn": 6189,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-battagram_2015_25",
+        "district": "battagram",
+        "reference_share": 0.11017369727047147,
+        "local": {
+          "tn": 22517,
+          "fp": 792,
+          "fn": 2233,
+          "tp": 653
+        },
+        "shifted": {
+          "tn": 23309,
+          "fp": 0,
+          "fn": 2886,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-battagram_2015_32",
+        "district": "battagram",
+        "reference_share": 0.527726283549609,
+        "local": {
+          "tn": 13818,
+          "fp": 9620,
+          "fn": 2990,
+          "tp": 23200
+        },
+        "shifted": {
+          "tn": 23388,
+          "fp": 50,
+          "fn": 26179,
+          "tp": 11
+        }
+      },
+      {
+        "id": "KP-buner_2015_2",
+        "district": "buner",
+        "reference_share": 0.5065957446808511,
+        "local": {
+          "tn": 11551,
+          "fp": 2363,
+          "fn": 7873,
+          "tp": 6413
+        },
+        "shifted": {
+          "tn": 13905,
+          "fp": 9,
+          "fn": 14275,
+          "tp": 11
+        }
+      },
+      {
+        "id": "KP-buner_2015_44",
+        "district": "buner",
+        "reference_share": 0.08115433673469388,
+        "local": {
+          "tn": 44418,
+          "fp": 1686,
+          "fn": 3778,
+          "tp": 294
+        },
+        "shifted": {
+          "tn": 46095,
+          "fp": 9,
+          "fn": 4072,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-buner_2015_9",
+        "district": "buner",
+        "reference_share": 0.6587531446208486,
+        "local": {
+          "tn": 15321,
+          "fp": 821,
+          "fn": 20120,
+          "tp": 11041
+        },
+        "shifted": {
+          "tn": 16139,
+          "fp": 3,
+          "fn": 31127,
+          "tp": 34
+        }
+      },
+      {
+        "id": "KP-hangu_2015_33",
+        "district": "hangu",
+        "reference_share": 0.058823529411764705,
+        "local": {
+          "tn": 25015,
+          "fp": 745,
+          "fn": 1549,
+          "tp": 61
+        },
+        "shifted": {
+          "tn": 25760,
+          "fp": 0,
+          "fn": 1610,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-haripur_2015_25",
+        "district": "haripur",
+        "reference_share": 0.08531977328456003,
+        "local": {
+          "tn": 45492,
+          "fp": 17,
+          "fn": 4245,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 45508,
+          "fp": 1,
+          "fn": 4235,
+          "tp": 10
+        }
+      },
+      {
+        "id": "KP-haripur_2015_38",
+        "district": "haripur",
+        "reference_share": 0.14796673197648846,
+        "local": {
+          "tn": 42559,
+          "fp": 58,
+          "fn": 6731,
+          "tp": 670
+        },
+        "shifted": {
+          "tn": 41153,
+          "fp": 1464,
+          "fn": 7347,
+          "tp": 54
+        }
+      },
+      {
+        "id": "KP-haripur_2015_39",
+        "district": "haripur",
+        "reference_share": 0.3063072085244457,
+        "local": {
+          "tn": 30963,
+          "fp": 3671,
+          "fn": 4785,
+          "tp": 10508
+        },
+        "shifted": {
+          "tn": 30834,
+          "fp": 3800,
+          "fn": 14760,
+          "tp": 533
+        }
+      },
+      {
+        "id": "KP-haripur_2015_46",
+        "district": "haripur",
+        "reference_share": 0.032379619411622214,
+        "local": {
+          "tn": 35751,
+          "fp": 199,
+          "fn": 1162,
+          "tp": 41
+        },
+        "shifted": {
+          "tn": 35928,
+          "fp": 22,
+          "fn": 1199,
+          "tp": 4
+        }
+      },
+      {
+        "id": "KP-karak_2015_15",
+        "district": "karak",
+        "reference_share": 0.032397363581892186,
+        "local": {
+          "tn": 46750,
+          "fp": 81,
+          "fn": 1435,
+          "tp": 133
+        },
+        "shifted": {
+          "tn": 46831,
+          "fp": 0,
+          "fn": 1568,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_24",
+        "district": "karak",
+        "reference_share": 0.007069782916077518,
+        "local": {
+          "tn": 47752,
+          "fp": 0,
+          "fn": 340,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 47752,
+          "fp": 0,
+          "fn": 340,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_27",
+        "district": "karak",
+        "reference_share": 0.1650356409327051,
+        "local": {
+          "tn": 41392,
+          "fp": 74,
+          "fn": 5511,
+          "tp": 2685
+        },
+        "shifted": {
+          "tn": 41466,
+          "fp": 0,
+          "fn": 8181,
+          "tp": 15
+        }
+      },
+      {
+        "id": "KP-karak_2015_28",
+        "district": "karak",
+        "reference_share": 0.18754503345342255,
+        "local": {
+          "tn": 39433,
+          "fp": 32,
+          "fn": 5759,
+          "tp": 3351
+        },
+        "shifted": {
+          "tn": 39465,
+          "fp": 0,
+          "fn": 9110,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_33",
+        "district": "karak",
+        "reference_share": 0.009253798124834754,
+        "local": {
+          "tn": 48714,
+          "fp": 0,
+          "fn": 455,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 48714,
+          "fp": 0,
+          "fn": 455,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_34",
+        "district": "karak",
+        "reference_share": 0.014278213102835446,
+        "local": {
+          "tn": 48809,
+          "fp": 0,
+          "fn": 707,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 48809,
+          "fp": 0,
+          "fn": 707,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-karak_2015_49",
+        "district": "karak",
+        "reference_share": 0.6112579403718644,
+        "local": {
+          "tn": 16292,
+          "fp": 476,
+          "fn": 22536,
+          "tp": 3830
+        },
+        "shifted": {
+          "tn": 16768,
+          "fp": 0,
+          "fn": 26366,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_10",
+        "district": "kohat",
+        "reference_share": 0.32108324245728825,
+        "local": {
+          "tn": 18672,
+          "fp": 5,
+          "fn": 8223,
+          "tp": 610
+        },
+        "shifted": {
+          "tn": 18677,
+          "fp": 0,
+          "fn": 8833,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_14",
+        "district": "kohat",
+        "reference_share": 0.04510278687746285,
+        "local": {
+          "tn": 20082,
+          "fp": 31,
+          "fn": 950,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 20113,
+          "fp": 0,
+          "fn": 950,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_22",
+        "district": "kohat",
+        "reference_share": 0.33492107780612246,
+        "local": {
+          "tn": 33224,
+          "fp": 147,
+          "fn": 16521,
+          "tp": 284
+        },
+        "shifted": {
+          "tn": 33362,
+          "fp": 9,
+          "fn": 16805,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_35",
+        "district": "kohat",
+        "reference_share": 0.26667198309376183,
+        "local": {
+          "tn": 36658,
+          "fp": 125,
+          "fn": 12732,
+          "tp": 644
+        },
+        "shifted": {
+          "tn": 36783,
+          "fp": 0,
+          "fn": 13376,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_36",
+        "district": "kohat",
+        "reference_share": 0.13156581285312144,
+        "local": {
+          "tn": 43499,
+          "fp": 0,
+          "fn": 6590,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 43499,
+          "fp": 0,
+          "fn": 6590,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_40",
+        "district": "kohat",
+        "reference_share": 0.001355715937637067,
+        "local": {
+          "tn": 50090,
+          "fp": 0,
+          "fn": 68,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 50090,
+          "fp": 0,
+          "fn": 68,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohat_2015_66",
+        "district": "kohat",
+        "reference_share": 0.40401140419084075,
+        "local": {
+          "tn": 29839,
+          "fp": 54,
+          "fn": 19703,
+          "tp": 561
+        },
+        "shifted": {
+          "tn": 29893,
+          "fp": 0,
+          "fn": 20264,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_106",
+        "district": "kohistan",
+        "reference_share": 0.5188337053571429,
+        "local": {
+          "tn": 21586,
+          "fp": 2557,
+          "fn": 6446,
+          "tp": 19587
+        },
+        "shifted": {
+          "tn": 24143,
+          "fp": 0,
+          "fn": 25990,
+          "tp": 43
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_109",
+        "district": "kohistan",
+        "reference_share": 0.6510483099489796,
+        "local": {
+          "tn": 12542,
+          "fp": 4967,
+          "fn": 8884,
+          "tp": 23783
+        },
+        "shifted": {
+          "tn": 17508,
+          "fp": 1,
+          "fn": 32647,
+          "tp": 20
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_115",
+        "district": "kohistan",
+        "reference_share": 0.479671556122449,
+        "local": {
+          "tn": 22415,
+          "fp": 3693,
+          "fn": 9239,
+          "tp": 14829
+        },
+        "shifted": {
+          "tn": 26108,
+          "fp": 0,
+          "fn": 24067,
+          "tp": 1
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_120",
+        "district": "kohistan",
+        "reference_share": 0.0,
+        "local": {
+          "tn": 24431,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 24431,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_138",
+        "district": "kohistan",
+        "reference_share": 0.036212531887755105,
+        "local": {
+          "tn": 48357,
+          "fp": 2,
+          "fn": 1817,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 48359,
+          "fp": 0,
+          "fn": 1817,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_141",
+        "district": "kohistan",
+        "reference_share": 0.6850884885204082,
+        "local": {
+          "tn": 7500,
+          "fp": 8301,
+          "fn": 972,
+          "tp": 33403
+        },
+        "shifted": {
+          "tn": 15796,
+          "fp": 5,
+          "fn": 33640,
+          "tp": 735
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_15",
+        "district": "kohistan",
+        "reference_share": 0.042058660763696736,
+        "local": {
+          "tn": 22503,
+          "fp": 0,
+          "fn": 988,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 22503,
+          "fp": 0,
+          "fn": 988,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_171",
+        "district": "kohistan",
+        "reference_share": 0.0,
+        "local": {
+          "tn": 30793,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 30793,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_175",
+        "district": "kohistan",
+        "reference_share": 0.43293681371604703,
+        "local": {
+          "tn": 5595,
+          "fp": 17954,
+          "fn": 801,
+          "tp": 17178
+        },
+        "shifted": {
+          "tn": 23444,
+          "fp": 105,
+          "fn": 17818,
+          "tp": 161
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_179",
+        "district": "kohistan",
+        "reference_share": 0.06643206591708867,
+        "local": {
+          "tn": 43078,
+          "fp": 430,
+          "fn": 1989,
+          "tp": 1107
+        },
+        "shifted": {
+          "tn": 43508,
+          "fp": 0,
+          "fn": 3096,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_180",
+        "district": "kohistan",
+        "reference_share": 0.3161670918367347,
+        "local": {
+          "tn": 32006,
+          "fp": 2306,
+          "fn": 6386,
+          "tp": 9478
+        },
+        "shifted": {
+          "tn": 34312,
+          "fp": 0,
+          "fn": 15845,
+          "tp": 19
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_184",
+        "district": "kohistan",
+        "reference_share": 0.0,
+        "local": {
+          "tn": 32464,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 32464,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_6",
+        "district": "kohistan",
+        "reference_share": 0.0,
+        "local": {
+          "tn": 20665,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 20665,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_60",
+        "district": "kohistan",
+        "reference_share": 0.18246132938966386,
+        "local": {
+          "tn": 35535,
+          "fp": 5373,
+          "fn": 5116,
+          "tp": 4014
+        },
+        "shifted": {
+          "tn": 40908,
+          "fp": 0,
+          "fn": 9130,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_77",
+        "district": "kohistan",
+        "reference_share": 0.32360092474489793,
+        "local": {
+          "tn": 29772,
+          "fp": 4167,
+          "fn": 10734,
+          "tp": 5503
+        },
+        "shifted": {
+          "tn": 33939,
+          "fp": 0,
+          "fn": 16237,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-kohistan_2015_98",
+        "district": "kohistan",
+        "reference_share": 0.40049027423469385,
+        "local": {
+          "tn": 26116,
+          "fp": 3965,
+          "fn": 12300,
+          "tp": 7795
+        },
+        "shifted": {
+          "tn": 30081,
+          "fp": 0,
+          "fn": 20095,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-lower_dir_2015_11",
+        "district": "lower_dir",
+        "reference_share": 0.12450175382653061,
+        "local": {
+          "tn": 42166,
+          "fp": 1763,
+          "fn": 4900,
+          "tp": 1347
+        },
+        "shifted": {
+          "tn": 43830,
+          "fp": 99,
+          "fn": 6219,
+          "tp": 28
+        }
+      },
+      {
+        "id": "KP-malakand_2015_15",
+        "district": "malakand",
+        "reference_share": 0.1730907206632653,
+        "local": {
+          "tn": 38220,
+          "fp": 3271,
+          "fn": 1146,
+          "tp": 7539
+        },
+        "shifted": {
+          "tn": 41466,
+          "fp": 25,
+          "fn": 8676,
+          "tp": 9
+        }
+      },
+      {
+        "id": "KP-malakand_2015_21",
+        "district": "malakand",
+        "reference_share": 0.14000304244206682,
+        "local": {
+          "tn": 31610,
+          "fp": 2310,
+          "fn": 2914,
+          "tp": 2608
+        },
+        "shifted": {
+          "tn": 33809,
+          "fp": 111,
+          "fn": 5522,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_112",
+        "district": "mansehra",
+        "reference_share": 0.013058114156771354,
+        "local": {
+          "tn": 26564,
+          "fp": 116,
+          "fn": 353,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 26647,
+          "fp": 33,
+          "fn": 353,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_14",
+        "district": "mansehra",
+        "reference_share": 0.020913078149920255,
+        "local": {
+          "tn": 49092,
+          "fp": 19,
+          "fn": 1049,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 49111,
+          "fp": 0,
+          "fn": 1049,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_19",
+        "district": "mansehra",
+        "reference_share": 0.3062654740036738,
+        "local": {
+          "tn": 30929,
+          "fp": 3816,
+          "fn": 10410,
+          "tp": 4929
+        },
+        "shifted": {
+          "tn": 34745,
+          "fp": 0,
+          "fn": 15339,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_2",
+        "district": "mansehra",
+        "reference_share": 0.0028215377380672465,
+        "local": {
+          "tn": 33928,
+          "fp": 0,
+          "fn": 96,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 33928,
+          "fp": 0,
+          "fn": 96,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_50",
+        "district": "mansehra",
+        "reference_share": 0.509208213486737,
+        "local": {
+          "tn": 17208,
+          "fp": 7363,
+          "fn": 3568,
+          "tp": 21925
+        },
+        "shifted": {
+          "tn": 24564,
+          "fp": 7,
+          "fn": 25462,
+          "tp": 31
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_52",
+        "district": "mansehra",
+        "reference_share": 0.5926997685000399,
+        "local": {
+          "tn": 10585,
+          "fp": 9824,
+          "fn": 5175,
+          "tp": 24524
+        },
+        "shifted": {
+          "tn": 20407,
+          "fp": 2,
+          "fn": 29447,
+          "tp": 252
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_53",
+        "district": "mansehra",
+        "reference_share": 0.36917677089980855,
+        "local": {
+          "tn": 15077,
+          "fp": 16555,
+          "fn": 4471,
+          "tp": 14041
+        },
+        "shifted": {
+          "tn": 31613,
+          "fp": 19,
+          "fn": 18479,
+          "tp": 33
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_62",
+        "district": "mansehra",
+        "reference_share": 0.555322966507177,
+        "local": {
+          "tn": 9132,
+          "fp": 13173,
+          "fn": 2916,
+          "tp": 24939
+        },
+        "shifted": {
+          "tn": 21978,
+          "fp": 327,
+          "fn": 27097,
+          "tp": 758
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_82",
+        "district": "mansehra",
+        "reference_share": 0.46658820713316845,
+        "local": {
+          "tn": 16011,
+          "fp": 10730,
+          "fn": 6141,
+          "tp": 17250
+        },
+        "shifted": {
+          "tn": 26627,
+          "fp": 114,
+          "fn": 23323,
+          "tp": 68
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_89",
+        "district": "mansehra",
+        "reference_share": 0.4874241456403705,
+        "local": {
+          "tn": 15324,
+          "fp": 10354,
+          "fn": 9357,
+          "tp": 15061
+        },
+        "shifted": {
+          "tn": 25580,
+          "fp": 98,
+          "fn": 24226,
+          "tp": 192
+        }
+      },
+      {
+        "id": "KP-mansehra_2015_92",
+        "district": "mansehra",
+        "reference_share": 0.2256633631713555,
+        "local": {
+          "tn": 35771,
+          "fp": 2983,
+          "fn": 6716,
+          "tp": 4578
+        },
+        "shifted": {
+          "tn": 38692,
+          "fp": 62,
+          "fn": 11273,
+          "tp": 21
+        }
+      },
+      {
+        "id": "KP-nowshehra_2015_37",
+        "district": "nowshera",
+        "reference_share": 0.5508461047254151,
+        "local": {
+          "tn": 18401,
+          "fp": 4107,
+          "fn": 22040,
+          "tp": 5564
+        },
+        "shifted": {
+          "tn": 22364,
+          "fp": 144,
+          "fn": 27597,
+          "tp": 7
+        }
+      },
+      {
+        "id": "KP-nowshehra_2015_5",
+        "district": "nowshera",
+        "reference_share": 0.04642626340959028,
+        "local": {
+          "tn": 36878,
+          "fp": 11,
+          "fn": 1778,
+          "tp": 18
+        },
+        "shifted": {
+          "tn": 36881,
+          "fp": 8,
+          "fn": 1796,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-shangla_2015_17",
+        "district": "shangla",
+        "reference_share": 0.09165751920965971,
+        "local": {
+          "tn": 24772,
+          "fp": 19913,
+          "fn": 801,
+          "tp": 3708
+        },
+        "shifted": {
+          "tn": 43789,
+          "fp": 896,
+          "fn": 4100,
+          "tp": 409
+        }
+      },
+      {
+        "id": "KP-shangla_2015_29",
+        "district": "shangla",
+        "reference_share": 0.14257955434426023,
+        "local": {
+          "tn": 28682,
+          "fp": 5295,
+          "fn": 3702,
+          "tp": 1948
+        },
+        "shifted": {
+          "tn": 33924,
+          "fp": 53,
+          "fn": 5551,
+          "tp": 99
+        }
+      },
+      {
+        "id": "KP-swat_2015_105",
+        "district": "swat",
+        "reference_share": 0.17980707908163265,
+        "local": {
+          "tn": 32139,
+          "fp": 9015,
+          "fn": 2268,
+          "tp": 6754
+        },
+        "shifted": {
+          "tn": 40017,
+          "fp": 1137,
+          "fn": 8285,
+          "tp": 737
+        }
+      },
+      {
+        "id": "KP-swat_2015_113",
+        "district": "swat",
+        "reference_share": 0.21033960459183673,
+        "local": {
+          "tn": 36610,
+          "fp": 3012,
+          "fn": 7258,
+          "tp": 3296
+        },
+        "shifted": {
+          "tn": 39015,
+          "fp": 607,
+          "fn": 10491,
+          "tp": 63
+        }
+      },
+      {
+        "id": "KP-swat_2015_124",
+        "district": "swat",
+        "reference_share": 0.06119855531279261,
+        "local": {
+          "tn": 37321,
+          "fp": 4788,
+          "fn": 2491,
+          "tp": 254
+        },
+        "shifted": {
+          "tn": 42005,
+          "fp": 104,
+          "fn": 2745,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-swat_2015_140",
+        "district": "swat",
+        "reference_share": 0.5508158259571292,
+        "local": {
+          "tn": 4335,
+          "fp": 8301,
+          "fn": 4071,
+          "tp": 11424
+        },
+        "shifted": {
+          "tn": 12573,
+          "fp": 63,
+          "fn": 15479,
+          "tp": 16
+        }
+      },
+      {
+        "id": "KP-swat_2015_60",
+        "district": "swat",
+        "reference_share": 0.0,
+        "local": {
+          "tn": 31318,
+          "fp": 84,
+          "fn": 0,
+          "tp": 0
+        },
+        "shifted": {
+          "tn": 31402,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-swat_2015_71",
+        "district": "swat",
+        "reference_share": 0.5650510204081632,
+        "local": {
+          "tn": 13810,
+          "fp": 8014,
+          "fn": 2889,
+          "tp": 25463
+        },
+        "shifted": {
+          "tn": 21817,
+          "fp": 7,
+          "fn": 28307,
+          "tp": 45
+        }
+      },
+      {
+        "id": "KP-swat_2015_82",
+        "district": "swat",
+        "reference_share": 0.33065770950134604,
+        "local": {
+          "tn": 23021,
+          "fp": 4080,
+          "fn": 1610,
+          "tp": 11778
+        },
+        "shifted": {
+          "tn": 27101,
+          "fp": 0,
+          "fn": 13388,
+          "tp": 0
+        }
+      },
+      {
+        "id": "KP-swat_2015_90",
+        "district": "swat",
+        "reference_share": 0.6540577168367347,
+        "local": {
+          "tn": 8563,
+          "fp": 8795,
+          "fn": 2399,
+          "tp": 30419
+        },
+        "shifted": {
+          "tn": 17039,
+          "fp": 319,
+          "fn": 31890,
+          "tp": 928
+        }
+      },
+      {
+        "id": "KP-tor_ghar_2015_10",
+        "district": "tor_ghar",
+        "reference_share": 0.4974024244038897,
+        "local": {
+          "tn": 13387,
+          "fp": 9251,
+          "fn": 1231,
+          "tp": 21173
+        },
+        "shifted": {
+          "tn": 22599,
+          "fp": 39,
+          "fn": 22066,
+          "tp": 338
+        }
+      }
+    ],
+    "random_iou": 0.19248121160603926,
+    "all_nonforest_iou": 0.0,
+    "forest_tiles": 65,
+    "zero_calls_on_forest_tiles": 24,
+    "zero_tp_on_forest_tiles": 31,
+    "quantiles": [
+      [
+        0.0019083204679191113,
+        0.08344466537237198,
+        0.41144156396388987,
+        0.6549136788845067
+      ],
+      [
+        0.014459548983722925,
+        0.18091851919889446,
+        0.4741451096534729,
+        0.6492061003446886
+      ]
+    ],
+    "oracle": [
+      0.01,
+      0.2737908318202332
+    ],
+    "examples": [
+      "KP-kohistan_2015_141",
+      "KP-swat_2015_90",
+      "KP-mansehra_2015_50"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "scheduled_date": "2026-11-07",
+  "jobs": [
+    "unet-ms-s42",
+    "unet-se-ms-s42",
+    "unet-mff-se-ms-s42",
+    "segformer-b3-ms-s42",
+    "unet-rgb-s42",
+    "unet-se-rgb-s42",
+    "unet-mff-se-rgb-s42",
+    "segformer-b3-rgb-s42"
+  ],
+  "checkpoint_policies": [
+    "best_val_loss",
+    "best_val_accuracy"
+  ],
+  "ordered_splits": [
+    "val",
+    "test"
+  ],
+  "trigger": "base suite_status.json stage completed, then verify all eight full trainings and all fixed-policy probability maps",
+  "aggregation": "global and filename-region pooled confusion matrices; per-source counts also exported",
+  "source_counts": {
+    "val": 116,
+    "test": 117
+  },
+  "crop_counts": {
+    "val": 464,
+    "test": 468
+  },
+  "threshold": 0.5,
+  "split_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8",
+  "oracle": "correct if any model is correct at that pixel, otherwise wrong; supplied ground truth is required",
+  "additional_fixed_comparators": [
+    "each individual model",
+    "majority vote; four-of-eight ties predict nonforest",
+    "uniform mean probability >= 0.5"
+  ],
+  "test_used_for_selection": false,
+  "oracle_is_deployable": false,
+  "model_training": false,
+  "script_sha256": "d6c473d519acdc218618765e3fc7c48194200744f7955c96014d622ab27a41df",
+  "base_plan_sha256": "0db6590fd40027e8db519d942d53767756ad19a0fab9c1b47b72990e168254ff"
+}

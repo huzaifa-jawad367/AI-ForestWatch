@@ -1,0 +1,36 @@
+﻿{
+    "status":  "invalidated_wrong_split",
+    "runs":  [
+                 {
+                     "architecture":  "UNet",
+                     "run_id":  "vanilla-unet-ms-s42-smoke",
+                     "status":  "invalidated_wrong_split",
+                     "train_steps":  2,
+                     "full_validation_passes":  2,
+                     "validation_sources":  116,
+                     "last_checkpoint":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\vanilla-unet-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42-smoke\\model_last.pth",
+                     "optimizer_state_present":  true
+                 },
+                 {
+                     "architecture":  "UNetSE",
+                     "run_id":  "unet-se-ms-s42-smoke",
+                     "status":  "invalidated_wrong_split",
+                     "train_steps":  2,
+                     "full_validation_passes":  2,
+                     "validation_sources":  116,
+                     "last_checkpoint":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetSE_MS_v3\\UNetSE\\unet-se-ms-s42-smoke\\model_last.pth",
+                     "optimizer_state_present":  true
+                 },
+                 {
+                     "architecture":  "UNetMFFSE",
+                     "run_id":  "unet-mff-se-ms-s42-smoke",
+                     "status":  "invalidated_wrong_split",
+                     "train_steps":  2,
+                     "full_validation_passes":  2,
+                     "validation_sources":  116,
+                     "last_checkpoint":  "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-mff-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetMFFSE_MS_v3\\UNetMFFSE\\unet-mff-se-ms-s42-smoke\\model_last.pth",
+                     "optimizer_state_present":  true
+                 }
+             ],
+    "invalidation_reason":  "Invalid for Experiment B: training used temp_split_seed42. The user-specified split is temp_split_seed42_leakfree. Do not reuse these checkpoints or metrics."
+}

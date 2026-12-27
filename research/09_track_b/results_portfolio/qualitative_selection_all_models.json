@@ -1,0 +1,44 @@
+[
+  {
+    "district": "karak",
+    "source": "karak_2015_65.pkl",
+    "selection": "Median-prevalence tile",
+    "prevalence": 0.04825339981167899,
+    "iou_spread": 0.14738067520372528
+  },
+  {
+    "district": "karak",
+    "source": "karak_2015_19.pkl",
+    "selection": "High-disagreement tile",
+    "prevalence": 0.4823013281516056,
+    "iou_spread": 0.5492742137684263
+  },
+  {
+    "district": "hangu",
+    "source": "hangu_2015_23.pkl",
+    "selection": "Median-prevalence tile",
+    "prevalence": 0.01929505869422522,
+    "iou_spread": 0.07748649143646334
+  },
+  {
+    "district": "hangu",
+    "source": "hangu_2015_17.pkl",
+    "selection": "High-disagreement tile",
+    "prevalence": 0.2917956656346749,
+    "iou_spread": 0.4909124692223096
+  },
+  {
+    "district": "kohistan",
+    "source": "kohistan_2015_181.pkl",
+    "selection": "Median-prevalence tile",
+    "prevalence": 0.3850510583620748,
+    "iou_spread": 0.07565271440004118
+  },
+  {
+    "district": "kohistan",
+    "source": "kohistan_2015_92.pkl",
+    "selection": "High-disagreement tile",
+    "prevalence": 0.06012039357086109,
+    "iou_spread": 0.4394800974817222
+  }
+]

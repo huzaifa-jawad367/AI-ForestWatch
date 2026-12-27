@@ -1,0 +1,66 @@
+
+############################################################
+# Training Log - 2026-10-18 03:19:44
+############################################################
+Train data shape: torch.Size([3, 128, 128])
+Val data shape: torch.Size([3, 128, 128])
+Test data shape: torch.Size([3, 128, 128])
+Model architecture: CustomSegformer
+Optimizer: AdamW
+Learning rate: 6e-05
+Gradient clipping max norm: 0.5
+LR scheduler interval: step
+LR total optimizer steps: 27900
+LR warmup steps: 1395
+LR polynomial power: 1.0
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-10-18 03:20:43
+############################################################
+
+############################################################
+# Training Resumed - 2026-10-18 03:21:43
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\rgb-segformer\cpu-smokes\segformerb3-rgb-s42\artifacts\models\ExperimentB_SegFormerB3_RGB_smoke\CustomSegformer\segformerb3-rgb-s42\model_last.pth
+# Resume epoch: 2
+############################################################
+Train data shape: torch.Size([3, 128, 128])
+Val data shape: torch.Size([3, 128, 128])
+Test data shape: torch.Size([3, 128, 128])
+Model architecture: CustomSegformer
+Optimizer: AdamW
+Learning rate: 6e-05
+Gradient clipping max norm: 0.5
+LR scheduler interval: step
+LR total optimizer steps: 27900
+LR warmup steps: 1395
+LR polynomial power: 1.0
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-10-18 03:21:43
+############################################################

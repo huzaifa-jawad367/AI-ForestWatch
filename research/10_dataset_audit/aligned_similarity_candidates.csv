@@ -1,0 +1,3 @@
+tile_a,tile_b,signature_similarity,min_six_band_correlation,mean_six_band_correlation,common_valid_pixels,cross_roles
+karak_2015_59.pkl,shangla_2015_41.pkl,0.9806828908188363,0.010573826268250307,0.08773453547558872,11085,karak:test/train
+hangu_2015_8.pkl,mansehra_2015_65.pkl,0.9701172384755196,-0.11266480284708925,-0.03290738856361647,690,hangu:test/train

@@ -1,0 +1,6 @@
+{
+    "stage":  "paused_for_segformer_priority",
+    "reason":  "User prioritized sequential SegFormer optimization",
+    "last_saved_SE_epoch":  16,
+    "next_UNet_job":  "full-mff-only-s42"
+}

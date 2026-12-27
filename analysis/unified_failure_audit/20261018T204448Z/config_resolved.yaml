@@ -1,0 +1,17 @@
+{
+  "run_id": "20261018T204448Z",
+  "output_dir": "analysis/unified_failure_audit/20261018T204448Z",
+  "dataset_split": "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/split_manifest.json",
+  "primary_population": "validation",
+  "primary_comparisons": "MS Vanilla versus SE and MFF+SE, matched seeds 42/123/2024; primary Forest IoU",
+  "test_inference": false,
+  "historical_model69_required": true,
+  "include_partial_checkpoints": true,
+  "selection": "existing minimum validation loss checkpoint only; do not select any new checkpoint",
+  "threshold": 0.5,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 42,
+  "panel_count": 30,
+  "training_authorized": false,
+  "optional_representations": "defer until primary A-E report passes gates"
+}

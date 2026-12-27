@@ -1,0 +1,28 @@
+[
+  {
+    "model": "vanilla",
+    "steps": 150,
+    "best_forest_iou": 0.9835262772763945,
+    "final_forest_iou": 0.9835262772763945,
+    "final_forest_f1": 0.9916947292746605,
+    "fitted_to_target": true,
+    "runtime_seconds": 16.48589759999959,
+    "weight_mean_abs_changes": {
+      "encoder_1.conv1.weight": 0.00148969073779881,
+      "binary_last_conv.weight": 0.009596629068255424
+    }
+  },
+  {
+    "model": "stock-mffse",
+    "steps": 100,
+    "best_forest_iou": 0.9724486483980155,
+    "final_forest_iou": 0.9724486483980155,
+    "final_forest_f1": 0.9860319042402644,
+    "fitted_to_target": true,
+    "runtime_seconds": 18.497161700001016,
+    "weight_mean_abs_changes": {
+      "encoder_1.conv1.weight": 0.0012007340556010604,
+      "binary_last_conv.weight": 0.014425475150346756
+    }
+  }
+]

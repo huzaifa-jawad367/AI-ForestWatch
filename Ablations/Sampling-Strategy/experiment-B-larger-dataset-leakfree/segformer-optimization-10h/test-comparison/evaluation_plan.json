@@ -1,0 +1,113 @@
+{
+  "split": "test",
+  "threshold": 0.5,
+  "selection": "minimum validation common W1 focal loss",
+  "sampling": "four nonoverlapping quadrants per source",
+  "test_used_for_selection": false,
+  "jobs": [
+    {
+      "job": "ms-reference",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-reference\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "0f464c2fd2bcd281b1a8bed83d2f9cf8d0a363aa65228134b4a8fcfa976e3a74",
+      "config_sha256": "0705bb87d721f4dbb88322cb60a916fecebf613eac053d15853e56f53ef68b29",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "ms-rgb-preserve",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-rgb-preserve\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-rgb-preserve\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "ac8f434f739ee32b488e49d3466a77ed044bac6e831fd482fd2487801e3c679e",
+      "config_sha256": "2dac72e83b0512d4ba25f0390eb7e568170e78fadce48b20d5ca9d1e6b20c729",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "ms-transfer",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-transfer\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-transfer\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "7a4a951d8e52a2a1287d892ba7ee960d1887e20ac88834f5e21fd261ab50753b",
+      "config_sha256": "8f7b91fbe6dc39d7da7ca942fd3cf2a86e42aeaaadd528b1e97099142357ce2c",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "refine-ce",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-ce\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-ce\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "4409a98f4547cbdc982806a89848699c5b62cc33337e1686115a6c38d759603d",
+      "config_sha256": "7d938d41dccab160a4c0409b2a2ef6856667fe49eb6be4ee2481f047796c5052",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "refine-clip1",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-clip1\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-clip1\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "12001f9437d7d8f32db261fa86ab9312e705400f5990100b89d3026d1f06f6b7",
+      "config_sha256": "a679a218be6bc731f954f26f6dc5011364838263cde86d3cbe32ce660c81af5f",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "refine-imagenet",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-imagenet\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-imagenet\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "162dff9c6214e7f8d47b7d2ccd0dd25995fd046a96b48fa4db67d5bfacab6bc2",
+      "config_sha256": "585fb5a07d7b02c9451504fc3f331d3228be37e81c4735a6b16ac8f5f5b700c5",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "refine-wd1e3",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-wd1e3\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-wd1e3\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "73f72a3416179118d1b822749f0483b103fb3ac804a8a1c1b5b08ba6297ba2ab",
+      "config_sha256": "d4b17f86a2c7b39a447c78c35ea20cd9c56424ddb872559ae7657951a01fcb3c",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-head10",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head10\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head10\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "ba1deb20f4b5205aabec5688dfb3afea4c9b762906a138e799398097192104f0",
+      "config_sha256": "de4f9e40edb4ca2154e1f12ee653eef588fa21d79b11481621bb05efb021fe6d",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-head3",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head3\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head3\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "4fecf519250690df1661a460cfa496896838472b669dd5ab25350883822cc52c",
+      "config_sha256": "f2d8d706c793e6872123ed24a4ebc91e53703e7f3944956a524074f1eac0a588",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-lr1e4",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr1e4\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr1e4\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "afb104babfb97ab267af433c6bb255b1b9f93ab6cc0310829454431ada4cbf99",
+      "config_sha256": "859550a0f1c4eed89f75dcbfc15328f753f159a7276ee6bd73d2a73e2c8baf34",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-lr2e5",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr2e5\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr2e5\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "13241f2424d74e129561f8f573d6d03a65f9e731189f2a1f1e6b4e8d5ca412d7",
+      "config_sha256": "b50a879667caa6666c9842aeaea593899a0b9e9f0adcbcd2593668cddf813a5e",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-no-decay-norm",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-no-decay-norm\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-no-decay-norm\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "b9120f1868b933c2748ff0ac91bf7d7ee2e23c13fc561f036a51de49d8398069",
+      "config_sha256": "56522327b0c973df8c757c8e9c334791949ff79c42c0272fd00d8c392f1d1673",
+      "trained_epochs": 20.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    },
+    {
+      "job": "rgb-reference",
+      "checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_loss.pth",
+      "checkpoint_sha256": "fa4dc1f43535ad09849c0dd4ed77d68a765cbc0b7d5512afd48bde05b6554d51",
+      "config_sha256": "dde92f232c217b316f5bf857dd12ac4b3a205fd40d29ce4be92c5f169cb6257c",
+      "trained_epochs": 60.0,
+      "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8"
+    }
+  ]
+}

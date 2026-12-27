@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "architecture": "CustomSegformer",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 10.430033199998434,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.16513064932346658,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\segformer-b3-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\CustomSegformer\\segformer-b3-ms-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "fb4db2643b90ad3c6fc4be16abf824c2007fe05a1b8c577ff299df3e9ba67160"
+    },
+    "best_val_forest_iou": {
+      "value": 0.0025462783290730916,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\segformer-b3-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\CustomSegformer\\segformer-b3-ms-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "6fe6a2941be55a976eba04548b1022974c52717b0918c8b6a6d1ab12d05065e5"
+    },
+    "best_val_miou": {
+      "value": 0.3683464495110448,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\segformer-b3-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\CustomSegformer\\segformer-b3-ms-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "3dd2b65e71bcbc3b97c05e942b97bb81d72bfe8ce00f69eefa7bf115eb9f0921"
+    },
+    "best_val_accuracy": {
+      "value": 0.7345126370994502,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\segformer-b3-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\CustomSegformer\\segformer-b3-ms-s42\\checkpoints\\best_val_accuracy.pth",
+      "sha256": "898d545cbe2061e5fb531295c9e620da0c51187f8158d313f192f52212e391c6"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\segformer-b3-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\CustomSegformer\\segformer-b3-ms-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping": false,
+  "recipe": {
+    "family": "SegFormerB3",
+    "modality": "MS",
+    "recipe": {
+      "modality": "MS",
+      "encoder_lr": 2e-05,
+      "head_mult": 10.0,
+      "weight_decay": 0.01,
+      "no_decay_norm_bias": true,
+      "warmup": 0.05,
+      "gamma": 2.0,
+      "forest_weight": 16.015226643744583,
+      "input_norm": "dataset",
+      "augmentation": "A1",
+      "grad_clip": 0.5,
+      "ms_input_init": "rgb_preserve"
+    },
+    "recipe_source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\specs\\ms-rgb-preserve.json",
+    "recipe_sha256": "07d1099c465e873a60131693f041158aa3566b8d21a01a675161d5d8e23dac46"
+  },
+  "scheduler_restored_on_resume": true,
+  "primary_selection": "minimum validation loss",
+  "secondary_selection": "maximum validation accuracy",
+  "test_used_for_selection": false
+}

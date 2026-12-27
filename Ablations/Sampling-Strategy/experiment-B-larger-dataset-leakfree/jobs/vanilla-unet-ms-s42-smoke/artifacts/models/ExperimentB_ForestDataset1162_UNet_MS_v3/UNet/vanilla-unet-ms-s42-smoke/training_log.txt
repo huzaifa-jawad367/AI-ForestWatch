@@ -1,0 +1,60 @@
+
+############################################################
+# Training Log - 2026-10-12 12:31:17
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-10-12 12:31:21
+############################################################
+
+############################################################
+# Training Resumed - 2026-10-12 12:31:37
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\jobs\vanilla-unet-ms-s42-smoke\artifacts\models\ExperimentB_ForestDataset1162_UNet_MS_v3\UNet\vanilla-unet-ms-s42-smoke\model_last.pth
+# Resume epoch: 2
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-10-12 12:31:41
+############################################################

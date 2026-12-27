@@ -1,0 +1,6 @@
+{
+  "canonical": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\initial\\unet-rgb.pth",
+  "canonical_sha256": "28569c3011ff389067282f54f56b5c69b6d15141ff2a25c1c433bbfc318ddffe",
+  "copied_tensors": 138,
+  "all_compatible_tensors_equal": true
+}

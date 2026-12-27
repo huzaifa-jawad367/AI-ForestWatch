@@ -1,0 +1,249 @@
+{
+    "name": "PairedDepth60_UNetMS",
+    "n_gpu": 1,
+    "arch": {
+        "type": "ResearchUNet",
+        "args": {
+            "input_channels": 18,
+            "num_classes": 2,
+            "topology": "ENC_4_DEC_4",
+            "use_mff": true,
+            "use_se": true,
+            "full_width": true,
+            "residual_mff": false,
+            "identity_se": false,
+            "se_reduction": 16,
+            "dropout_p": 0.6,
+            "se_flags": {
+                "input": false,
+                "encoder": true,
+                "decoder": false,
+                "bottleneck": false
+            }
+        }
+    },
+    "train_data_loader": {
+        "type": "Landsat8TrainDataLoader",
+        "args": {
+            "data_dir": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\pickle_data",
+            "data_split_lists_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\temp_split_seed42_leakfree",
+            "batch_size": 32,
+            "model_input_size": 128,
+            "bands": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+            ],
+            "num_classes": 2,
+            "one_hot": true,
+            "split_manifest": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\split_manifest.json",
+            "split_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8",
+            "normalization_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\normalization.json",
+            "normalization_sha256": "e748073fff167e334b7479539e42ceedd65a0f79225f9733e930cfe308897a70",
+            "input_clip": 10.0,
+            "num_workers": 0
+        }
+    },
+    "optimizer": {
+        "type": "AdamW",
+        "args": {
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+        }
+    },
+    "loss": "focal_loss2d",
+    "metrics": [
+        "accuracy",
+        "f1_score",
+        "precision",
+        "recall",
+        "compute_iou"
+    ],
+    "lr_scheduler": {
+        "type": "CosineAnnealingLR",
+        "args": {
+            "T_max": 60,
+            "eta_min": 1e-06
+        }
+    },
+    "trainer": {
+        "epochs": 60,
+        "save_dir": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\smokes\\full-mff-encse-s42\\artifacts",
+        "pretrained_model": null,
+        "save_period": 10000,
+        "verbosity": 2,
+        "monitor": "min val_loss",
+        "early_stop": 0,
+        "grad_clip_max_norm": 0.5,
+        "mode": "train",
+        "amp": false,
+        "precision": "fp32",
+        "mask_unknown_labels": true,
+        "unknown_label": 0,
+        "ignore_index": -100
+    },
+    "protocol_id": "ai_forestwatch_3seed_fp32_v3",
+    "seed": 42,
+    "protocol_ablation": {
+        "experiment": "Experiment B larger-dataset architecture comparison",
+        "weighting": "W1",
+        "gamma": 2,
+        "class_weights": [
+            10.0,
+            16.015226643744583
+        ],
+        "class_weights_sha256": "466174b0c046d4c4abbfc9e1d677a52385e7a70efe07499bcf232968fd45b49d"
+    },
+    "sampling_ablation": {
+        "strategy": "random-16",
+        "crops_per_tile_per_sampling_epoch": 16,
+        "source_tile_count": 929,
+        "crops_per_sampling_epoch": 14864,
+        "batch_size": 32,
+        "optimizer_updates_per_budget_epoch": 465,
+        "crop_batches_per_budget_epoch": 465,
+        "seed": 42,
+        "history_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\jobs\\vanilla-unet-ms-s42\\sampling_epochs.jsonl"
+    },
+    "experiment_A": {
+        "experiment_id": "paired-depth-s42-full60",
+        "run_id": "full-mff-encse-s42",
+        "validation_steps": [
+            1,
+            2
+        ],
+        "updates_per_budget_epoch": 465,
+        "max_optimizer_steps": 2,
+        "strategy": "random-16",
+        "random_crops_per_source_per_sampling_epoch": 16,
+        "validation_population_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8",
+        "validation_tile_policy": "four nonoverlapping 128x128 quadrants per complete 256x256 tile",
+        "selection_threshold": 0.5,
+        "primary_selection_criterion": "minimum full-validation corrected W1 focal loss",
+        "git": {
+            "commit": "77e0b5db27331638df8094c1dd319ed25e124d37",
+            "branch": "ablations/sampling-strategy",
+            "dirty": true
+        },
+        "resolved_config_sha256": "0cad86241248e99e5ccb38c497952aecb2a91b03b8be2a30c4b831a89288a0e5"
+    },
+    "experiment_B": {
+        "experiment_id": "B-larger-dataset-architecture-comparison-v1",
+        "architecture": "full-mff-encse-s42",
+        "seed": 42,
+        "run_id": "full-mff-encse-s42",
+        "pilot_seed": 42,
+        "replication_seeds": [
+            123,
+            2024
+        ],
+        "max_budget_epochs": 60,
+        "early_stopping_patience": null,
+        "validation_steps": [
+            465,
+            930,
+            1395,
+            1860,
+            2325,
+            2790,
+            3255,
+            3720,
+            4185,
+            4650,
+            5115,
+            5580,
+            6045,
+            6510,
+            6975,
+            7440,
+            7905,
+            8370,
+            8835,
+            9300,
+            9765,
+            10230,
+            10695,
+            11160,
+            11625,
+            12090,
+            12555,
+            13020,
+            13485,
+            13950,
+            14415,
+            14880,
+            15345,
+            15810,
+            16275,
+            16740,
+            17205,
+            17670,
+            18135,
+            18600,
+            19065,
+            19530,
+            19995,
+            20460,
+            20925,
+            21390,
+            21855,
+            22320,
+            22785,
+            23250,
+            23715,
+            24180,
+            24645,
+            25110,
+            25575,
+            26040,
+            26505,
+            26970,
+            27435,
+            27900
+        ],
+        "stop_on_minimum_validation_loss": true,
+        "primary_selection_criterion": "minimum full-validation corrected W1 focal loss",
+        "threshold": 0.5,
+        "test_status": "not_run_until_validation_checkpoint_locked"
+    },
+    "paired_depth": {
+        "seed": 42,
+        "early_stopping": false,
+        "full_epochs": 60,
+        "optimizer_steps": 27900,
+        "diagnostic_epochs": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            12,
+            20,
+            30,
+            40,
+            50,
+            60
+        ],
+        "shared_initialization": "copy every canonical Vanilla state tensor with identical name and shape",
+        "sampling": "independent coordinate/shuffle/per-sample A1 seeds; identical across architectures",
+        "full_width": true,
+        "encoder_se_only": true,
+        "test_evaluation": false,
+        "smoke": true
+    }
+}

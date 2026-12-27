@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="432pt" viewBox="0 0 864 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T23:36:29.224869</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 864 432 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.66464 210.4488 
+L 367.40736 210.4488 
+Q 386.63136 210.4488 386.63136 203.4288 
+L 386.63136 124.2432 
+Q 386.63136 117.2232 367.40736 117.2232 
+L 73.66464 117.2232 
+Q 54.44064 117.2232 54.44064 124.2432 
+L 54.44064 203.4288 
+Q 54.44064 210.4488 73.66464 210.4488 
+z
+" clip-path="url(#p2e754181c1)" style="fill: #f1f6f7; stroke: #315d92; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 481.21344 210.4488 
+L 790.33536 210.4488 
+Q 809.55936 210.4488 809.55936 203.4288 
+L 809.55936 124.2432 
+Q 809.55936 117.2232 790.33536 117.2232 
+L 481.21344 117.2232 
+Q 461.98944 117.2232 461.98944 124.2432 
+L 461.98944 203.4288 
+Q 461.98944 210.4488 481.21344 210.4488 
+z
+" clip-path="url(#p2e754181c1)" style="fill: #f1f6f7; stroke: #087f75; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 73.66464 353.6568 
+L 367.40736 353.6568 
+Q 386.63136 353.6568 386.63136 346.6368 
+L 386.63136 264.6432 
+Q 386.63136 257.6232 367.40736 257.6232 
+L 73.66464 257.6232 
+Q 54.44064 257.6232 54.44064 264.6432 
+L 54.44064 346.6368 
+Q 54.44064 353.6568 73.66464 353.6568 
+z
+" clip-path="url(#p2e754181c1)" style="fill: #f1f6f7; stroke: #315d92; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 481.21344 353.6568 
+L 790.33536 353.6568 
+Q 809.55936 353.6568 809.55936 346.6368 
+L 809.55936 264.6432 
+Q 809.55936 257.6232 790.33536 257.6232 
+L 481.21344 257.6232 
+Q 461.98944 257.6232 461.98944 264.6432 
+L 461.98944 346.6368 
+Q 461.98944 353.6568 481.21344 353.6568 
+z
+" clip-path="url(#p2e754181c1)" style="fill: #f1f6f7; stroke: #087f75; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #315d92" x="82.1232" y="149.201812" transform="rotate(-0 82.1232 149.201812)">Transferred operating point</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(82.1232 174.782938)">Fit a threshold on other sources.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(82.1232 190.217313)">Measure target recall and realized FPR.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f75" x="489.672" y="149.201812" transform="rotate(-0 489.672 149.201812)">Retrospective recall ceiling</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(489.672 173.717312)">Sweep frozen scores using target labels.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(489.672 190.217313)">Find maximum recall within the FPR cap.</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 387.866464 165.24 
+Q 424.31366 165.24 459.083804 165.24 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 454.683804 163.04 
+L 459.083804 165.24 
+L 454.683804 167.44 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #315d92" x="82.1232" y="289.601812" transform="rotate(-0 82.1232 289.601812)">Large gap and unused FPR budget</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(82.1232 314.117313)">A change in operating point could help.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(82.1232 330.617313)">Test a cutoff estimated from separate local data.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f75" x="489.672" y="289.601812" transform="rotate(-0 489.672 289.601812)">Low ceiling at the same cap</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(489.672 315.182937)">A threshold alone has limited room.</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #132b38" transform="translate(489.672 330.617313)">Test whether different scores improve ranking.</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 220.536 214.973512 
+Q 220.536 234.033163 220.536 251.415763 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 222.736 247.015763 
+L 220.536 251.415763 
+L 218.336 247.015763 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 635.7744 214.973512 
+Q 635.7744 234.033163 635.7744 251.415763 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 637.9744 247.015763 
+L 635.7744 251.415763 
+L 633.5744 247.015763 
+" style="fill: none; stroke: #48616d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132b38" x="47.52" y="41.236406" transform="rotate(-0 47.52 41.236406)">Two reasons Forest recall can be low</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #48616d" x="47.52" y="66.678281" transform="rotate(-0 47.52 66.678281)">Hold the allowable non-Forest false-positive rate fixed and compare two operating points.</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #48616d" x="47.52" y="413.421891" transform="rotate(-0 47.52 413.421891)">A ceiling computed with evaluation labels is a diagnostic. Deployable cutoffs require separate calibration data.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2e754181c1">
+   <rect x="47.52" y="95.04" width="768.96" height="280.8"/>
+  </clipPath>
+ </defs>
+</svg>

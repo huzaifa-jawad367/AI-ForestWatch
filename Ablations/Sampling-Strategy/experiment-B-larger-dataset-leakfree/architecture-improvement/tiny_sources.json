@@ -1,0 +1,26 @@
+{
+  "source_ids": [
+    "karak_2015_65.pkl",
+    "karak_2015_57.pkl",
+    "hangu_2015_10.pkl",
+    "hangu_2015_38.pkl",
+    "kohistan_2015_100.pkl",
+    "kohistan_2015_143.pkl",
+    "kohistan_2015_35.pkl",
+    "kohistan_2015_81.pkl"
+  ],
+  "split": "train",
+  "quadrants_per_source": 4,
+  "total_crops": 32,
+  "selection": "training-only F1-stratified difficult and successful region examples",
+  "source_sha256": {
+    "karak_2015_65.pkl": "9c69b3c7e8f28fe9bdc217448348e0bfdf26c3c85c21a293dc185c1a3003a759",
+    "karak_2015_57.pkl": "540d6a28c470058b44273489afeb175f5ec665dafac6ceefb378015f1debab9b",
+    "hangu_2015_10.pkl": "688ab39e09d4550800ae7f4f5b9a0fa8108ce216b32fc57519b367766f3bc834",
+    "hangu_2015_38.pkl": "17917224cd81e9c494058c6cb33aa7f24d6111e309784019a45af7a40353f80b",
+    "kohistan_2015_100.pkl": "4807c47b3f5d71c0e22adec75241f39ae440f97f735c546ee0d313616027859e",
+    "kohistan_2015_143.pkl": "4670c32910eeee34f633267884549c91948c397b1208b3e5e1db9966c8ed772c",
+    "kohistan_2015_35.pkl": "3d403c18686a1428a0807a5484a3f88dcb6a5a238cc6d312b38ce4d91e3cc985",
+    "kohistan_2015_81.pkl": "da966b2ac78378fefe246a99452b0336ed7a9a79f2478a0adb703fe87b0710eb"
+  }
+}

@@ -1,0 +1,3 @@
+## Current conclusion
+
+This controlled candidate bundle produced no improvement satisfying the prespecified three-seed criteria. The negative trials are retained. The data-source provenance gaps remain unresolved, and further validation reuse would increase selection bias. No improvement or irreducible ceiling is claimed. No new test evaluation was run.

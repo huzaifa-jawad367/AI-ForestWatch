@@ -1,0 +1,16 @@
+{
+  "budgets": [0.01, 0.05, 0.10, 0.20],
+  "primary_fpr": 0.05,
+  "reference_prevalence": [0.10, 0.25, 0.50],
+  "source_label_budgets": [0, 1, 2, 4, 8, -1],
+  "partition_seeds": [42, 123, 2024],
+  "folds": 3,
+  "fitting_grid_steps": 1000,
+  "bootstrap_draws": 1500,
+  "minimum_meaningful_recall_gain": 0.02,
+  "primary_method": "shrink_cdf_k4",
+  "primary_baseline": "global_equal",
+  "archived_latest_test": "retrospective only; calibration on historical validation",
+  "historical_validation": "repeated source-held-out calibration conditional on historically selected checkpoint",
+  "reserved_independent_evaluation": "excluded"
+}

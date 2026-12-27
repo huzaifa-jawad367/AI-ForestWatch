@@ -1,0 +1,32 @@
+
+############################################################
+# Training Log - 2026-12-19 23:35:08
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: CustomSegformer
+Optimizer: AdamW
+Learning rate: 6e-05
+Gradient clipping max norm: 0.5
+LR scheduler interval: step
+LR total optimizer steps: 27900
+LR warmup steps: 1395
+LR polynomial power: 1.0
+Epochs: 60
+Seed: 123
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-12-20 00:02:10
+############################################################

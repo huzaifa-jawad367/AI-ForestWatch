@@ -17,6 +17,8 @@ import model.loss as losses
 from utils.training_protocol import load_normalization, load_checkpoint
 
 
+from Docs.document_paths import source_path
+
 def main():
     output = ROOT / 'Ablations/Sampling-Strategy/max-sampling-p50/test-comparison'
     map_path = ROOT / 'Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42_leakfree/test_datamap.pkl'
@@ -25,7 +27,7 @@ def main():
         ('original-stride-8', ROOT / 'saved/experiments_3seeds/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42_complete_2'),
         ('random-16', ROOT / 'Ablations/Sampling-Strategy/max-sampling-p50/runs/random-16/models/Landsat8_UNet_MS_v3/UNet/unet_ms_s42'),
     ]
-    configs = [json.loads((folder/'config.json').read_text()) for _, folder in runs]
+    configs = [json.loads((source_path(folder/'config.json')).read_text()) for _, folder in runs]
     for config in configs:
         config['train_data_loader']['args'].setdefault('num_workers', 0)
     if configs[0]['train_data_loader'] != configs[1]['train_data_loader']:
@@ -58,7 +60,7 @@ def main():
     loader = DataLoader(dataset, batch_size=32, shuffle=False, num_workers=0)
     print(f'Stride-8 evaluation: {len(dataset.cache)} source tiles, {len(dataset)} crops, {len(loader)} batches', flush=True)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-    manifest = json.loads((ROOT/args['split_manifest']).read_text())
+    manifest = json.loads((source_path(ROOT/args['split_manifest'])).read_text())
     names = {Path(p).name for p in sources}
     overlap = {mode: sorted(names & {Path(p).name for p in manifest['splits'][mode]['file_ids']})
                for mode in ('train', 'val', 'test')}
@@ -98,7 +100,7 @@ def main():
             'Forest IoU','mIoU','Forest Boundary IoU','Mean Boundary IoU']
     marker='## Additional test: seed42 leakfree datamap'
     report_path=output/'RESULTS.md'
-    existing=report_path.read_text(encoding='utf-8').split(marker)[0].rstrip()
+    existing=source_path(report_path).read_text(encoding='utf-8').split(marker)[0].rstrip()
     lines=['',marker,'',f'Datamap: `{map_path.relative_to(ROOT).as_posix()}`.',
            f'The datamap supplies the fixed test source tiles. Evaluation uses {len(dataset):,} dense 128×128 crops at stride 8 over {len(dataset.cache)} source tiles, matching the original fixed-grid convention (origins 0, 8, …, 120; endpoint 128 excluded on 256×256 tiles). Training normalization, derived spectral indices, unknown masking and FP32 are preserved.',
            f'Both checkpoints are selected by minimum validation loss (epochs {results[0]["checkpoint_epoch"]} and {results[1]["checkpoint_epoch"]}).','',

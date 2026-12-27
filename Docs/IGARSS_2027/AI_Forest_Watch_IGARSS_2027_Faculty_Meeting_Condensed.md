@@ -1,0 +1,625 @@
+# AI Forest Watch IGARSS 2027 Faculty Meeting Condensed
+
+[PowerPoint deck](AI_Forest_Watch_IGARSS_2027_Faculty_Meeting_Condensed.pptx)
+
+Slide text extracted from PowerPoint. Figures and layout are in the deck.
+
+## Slide 1
+
+AI FOREST WATCH  /  IEEE IGARSS 2027
+AI Forest Watch
+Research direction for IGARSS
+Faculty discussion on geographic generalization
+in multispectral forest segmentation
+Agree on the paper claim and the experiments needed to support it
+
+## Slide 2
+
+GEOGRAPHIC GENERALIZATION
+Decisions for this meeting
+The paper can move forward with the completed diagnosis while the training comparisons finish.
+AI Forest Watch research handoff
+02
+Choose the primary contribution
+Make geographic recoverability the main result, and decide how much evidence a training method would need to join it.
+Agree on the evidence standard
+Compare scores on the same held pixels at a 5% false-positive rate (FPR) cap. Report transferred recall with its realized FPR.
+Decide what makes the submission
+Confirm the minimum remaining analyses and which spectral, fusion or optimization studies can wait.
+
+## Slide 3
+
+HISTORY
+What the 109 historical runs established
+The registry counts 109 main training records with execution evidence. It tracks 35 diagnostic attempts separately.
+Phase 1 registry · Docs 2, 22, 35, 45, 50, 55–56
+03
+Experiment family
+What changed
+What we learned
+Sampling and regularization
+Dense crops → random-16 and matched update budgets
+Early overfitting persisted. Crop redundancy alone did not explain the plateau.
+Spatial leakage correction
+Separated source tiles before cropping
+Legacy scores and source-separated scores represent different evaluation conditions.
+Architecture and modality
+UNet variants and SegFormer B3 · RGB and MS
+Gains depended on checkpoint, geography and metric. Vanilla UNet remained competitive.
+Paired depth and oracle
+Matched stream diagnostics and eight-model oracle
+Early convergence and complementary errors motivated new hypotheses about transfer.
+
+## Slide 4
+
+METHOD
+A recall ceiling separates two failure modes
+Set a 5% cap on held Non-Forest pixels for score comparisons. Track realized FPR separately for fitted cutoffs.
+Track A report · research/08_track_a/track_a_report.md
+04
+Frozen score
+Produce a Forest score for each valid pixel.
+→
+Remote cutoff
+Fit on calibration sources and measure target recall and FPR.
+→
+Target ceiling
+Use held labels to find the most recall possible at or below 5% FPR.
+→
+Interpretation
+Low FPR leaves budget unused. A low ceiling signals weak ranking.
+Use the same held pixels and FPR cap for ceilings. Report recall and realized FPR together for fitted cutoffs.
+
+## Slide 5
+
+TRACK A · RECOVERABILITY
+Track A found large regional differences
+Previously inspected larger AFW test archive · 117 sources across 16 regions · eight minimum-loss recipes
+Track A report · research/08_track_a/track_a_report.md · tables/complete_regions.csv
+05
+Region
+Observed Forest AP
+AP at common 25% prior
+Recall ceiling at 5% FPR
+Abbottabad
+33.80%
+31.70%
+9.20%
+Hangu
+11.40%
+45.90%
+19.40%
+Haripur
+68.10%
+76.50%
+53.10%
+Karak
+73.00%
+82.60%
+63.70%
+Upper Dir
+76.10%
+57.50%
+29.60%
+Prevalence reweighting changes the ordering and leaves substantial regional variation in discrimination.
+
+## Slide 6
+
+TRACK B · PROTOCOL
+Track B evaluates a held district at a time
+45 checkpoints across 5 multispectral recipes, 3 held districts and 3 seeds. Each fold uses separate threshold calibration sources.
+Track B pilot · overnight-district-pilot/sliding-window/comparison.csv · Track B provenance and external results
+06
+Held district
+Test tiles
+Model recipes
+Seeds
+Karak
+66
+UNet, SE, MFF, MFF+SE, SegFormer B3
+42, 123, 2024
+Hangu
+40
+UNet, SE, MFF, MFF+SE, SegFormer B3
+42, 123, 2024
+Kohistan
+186
+UNet, SE, MFF, MFF+SE, SegFormer B3
+42, 123, 2024
+Training uses random-16 crops. Stride-8 testing stitches 289 overlapping windows per 256 × 256 tile and scores each valid pixel once.
+Archived tiles were assigned by filename district. Acquisition footprints remain unverified.
+
+## Slide 7
+
+GEOGRAPHIC GENERALIZATION
+Transferred cutoffs behave differently by district
+The two recall columns answer different questions and use different operating points.
+Track B, 45 checkpoints, stitched stride-8 evaluation
+07
+Held district
+Transferred recall
+Realized FPR
+Recall ceiling ≤5% FPR
+Karak
+14.88%
+0.44%
+49.89%
+Hangu
+26.25%
+2.69%
+38.38%
+Kohistan
+44.72%
+3.77%
+52.58%
+Karak leaves much of the allowable FPR unused. Hangu has the lowest ceiling, so even the best retrospectively chosen cutoff still misses most Forest pixels.
+
+## Slide 8
+
+GEOGRAPHIC GENERALIZATION
+Recall rankings vary by district under a 5% FPR cap
+Maximum recall under a common held FPR cap. The four UNet recipes had similar minimum validation losses.
+Track B validation histories, 45 runs and Track B qualitative audit
+08
+Held district
+Leading recipe
+Vanilla recall
+Leading recall
+Gain
+Karak
+UNet + MFF + SE
+46.1%
+55.4%
++9.3 pp
+Hangu
+UNet + MFF
+36.9%
+42.7%
++5.8 pp
+Kohistan
+UNet + MFF + SE
+52.48%
+53.44%
++0.96 pp
+Three-seed means. Cutoffs use held labels. Best mean validation losses for UNet variants ranged from 0.09847 to 0.09904.
+
+## Slide 9
+
+TRACK B · QUALITATIVE
+The same score map can reveal different errors
+Same score map under two cutoffs. The retrospective cutoff uses held labels and the two cutoffs can yield different FPRs.
+Track B pilot · overnight-district-pilot/sliding-window/comparison.csv · qualitative_tile_selection.json
+09
+
+## Slide 10
+
+TRACK A · FOLLOW-UP RESULTS
+Local calibration frequently exceeded 5% FPR
+Four local labeled tiles per setting, 45 checkpoints. The methods achieved different FPRs on held tiles.
+Track A follow-up report · research/08_track_a/followup/REPORT.md
+10
+Held district
+Pooled recall / realized FPR
+Adaptive recall / realized FPR
+Karak
+16.58% / 0.53%
+44.92% / 5.19%
+Hangu
+27.57% / 2.93%
+40.97% / 7.47%
+Kohistan
+45.56% / 3.90%
+49.21% / 6.05%
+Cap violations across settings were 60.7% for the safeguard and 6.9% for pooling.
+Karak gained ≥2 pp within the cap in 71/150 settings. The prespecified no-FPR-increase criterion passed in 0/450 settings overall.
+
+## Slide 11
+
+GEOGRAPHIC GENERALIZATION
+Overnight results at a common FPR cap
+All 6 runs complete. Seed 42, Vanilla UNet-MS, stitched stride 8.
+District / method
+Baseline ceiling
+New ceiling
+Change
+Transferred recall / FPR
+Karak / balanced sampling
+47.23%
+53.06%
++5.82 pp
+16.85% / 0.45% → 13.78% / 0.43%
+Karak / weighted CE
+47.23%
+47.39%
++0.15 pp
+16.85% / 0.45% → 0.00% / 0.00%
+Hangu / balanced sampling
+33.92%
+36.96%
++3.04 pp
+19.47% / 1.33% → 17.70% / 0.77%
+Hangu / weighted CE
+33.92%
+42.37%
++8.45 pp
+19.47% / 1.33% → 3.90% / 0.03%
+Kohistan / balanced sampling
+52.10%
+54.67%
++2.57 pp
+46.41% / 4.06% → 44.73% / 3.51%
+Kohistan / weighted CE
+52.10%
+50.01%
+-2.09 pp
+46.41% / 4.06% → 37.34% / 3.07%
+Balanced sampling improved the ceiling in all three districts. Transferred recall and realized FPR both fell in all three.
+Investigation queue and matched stitched score maps. Exploratory results.
+11
+
+## Slide 12
+
+GEOGRAPHIC GENERALIZATION
+What the experiments established
+The held-district results show both cutoff mismatch and limitations in the score ranking.
+Historical registry and matched Track B evaluation
+12
+Architecture helps in specific districts
+At the same 5% FPR cap, MFF+SE improved the Karak recall ceiling by 9.3 points over Vanilla. The leading recipe varies by district.
+False-positive budgets do not transfer reliably
+Karak often leaves budget unused. Local fitting recovered Forest in some settings, but the tested safeguard often exceeded 5% FPR.
+Low ceilings point to limited discrimination
+Hangu had the lowest recall ceiling. A cutoff can use more of the budget, while recovering beyond the ceiling requires better score ranking.
+
+## Slide 13
+
+GEOGRAPHIC GENERALIZATION
+Three directions for the paper
+The diagnostic paper can use completed experiments. A new method depends on further results.
+Track A, Track B and the geographic generalization investigation
+13
+Direction
+Proposed contribution
+What would make it ready
+Geographic recoverability
+Explain when a cutoff can help and when the scores limit recall.
+Verify the main figures, paired comparisons and sensitivity to held sources.
+Geography-aware training
+Test whether geographic exposure improves recall under a common FPR cap.
+Replicate a useful gain across districts and seeds. Check what transfers.
+Spectral or fusion methods
+Test where added spectral information or complementary scores recover misses.
+Show a gain on matched pixels against strong baselines at the same FPR.
+Draft the geographic diagnosis now. Add the training result if it replicates. Keep spectral and fusion work conditional.
+
+## Slide 14
+
+GEOGRAPHIC GENERALIZATION
+What should we agree before we leave?
+Proposed framing for faculty discussion
+AI Forest Watch research direction
+14
+When do geographic forest segmentation failures come from a threshold mismatch, and when do they require better representation learning and geographic generalization?
+Which claim should lead?
+Use the completed geographic diagnosis as the core, with a training contribution conditional on replication.
+What evidence is essential before freeze?
+Agree on the 5% FPR comparison, source-level sensitivity, and the threshold-transfer check.
+
+## Slide 15
+
+GEOGRAPHIC GENERALIZATION
+What needs to be done before the freeze?
+If we lead with geographic recoverability, these checks determine which claims the paper can support.
+Investigation plan and fixed-FPR evaluation protocol
+15
+Verify the geographic diagnosis
+Check source weighting, influential tiles and potential overlap. Lock the common-budget results and low-FPR figures.
+Decide whether to include a training result
+Balanced sampling passed the three-district screen at seed 42. Replicate at seeds 123 and 2024 and report realized FPR for transferred cutoffs.
+Freeze the scope
+Keep spectral value, fusion and SegFormer optimization as follow-ups unless they resolve a specific gap in the chosen paper.
+
+## Slide 16
+
+GEOGRAPHIC GENERALIZATION
+The proposed roadmap to submission
+Tracks A and B provide the core evidence. The training investigation can extend the claim if it replicates.
+Project milestones and current research handoff
+16
+Evidence in hand
+Track A calibration and Track B district holdouts complete
+Verify and freeze
+Check paired results, source sensitivity and final figures
+Choose the claim
+Keep the diagnostic paper. Add a training result if replicated
+Draft and review
+Draft by Jan 6. Faculty review Jan 7–10. Submit Jan 11
+Proposed experiment freeze on Dec 30, with Dec 31 for verification.
+Green = complete. Gray = remaining, in progress or conditional.
+
+## Slide 17
+
+Backup evidence
+Protocols, quantitative results and qualitative examples
+
+## Slide 18
+
+TRACK A · ADAPTATION
+Local fitting exceeded the false-positive budget
+Two requested local labeled tiles · averages across eight checkpoints and three label draws
+Track A report · research/08_track_a/track_a_report.md · tables/primary_policy_summary.csv
+18
+At different realized FPRs, pooled recall/FPR was 44.66% / 5.26%, local was 52.29% / 14.95%, and shrinkage was 41.40% / 5.14%.
+
+## Slide 19
+
+TRACK B · COMPLETED MATRIX
+Highest Forest IoU at cutoff 0.50
+Stitched stride 8 · cutoff 0.50 · three trained seeds per architecture and district
+Track B extension · architecture-extension/sliding-window/comparison.csv · Track B pilot · overnight-district-pilot/sliding-window/comparison.csv
+19
+At the default cutoff, MFF has the highest mean IoU in Hangu. MFF+SE has the highest mean IoU in Karak and Kohistan.
+
+## Slide 20
+
+TRACK B · QUALITATIVE AUDIT
+Karak shows missed patches even in the strongest recipes
+On the median-prevalence tile, MFF, MFF+SE and SegFormer found zero reference Forest pixels at cutoff 0.50.
+Matched stitched prediction maps · qualitative_example_counts.csv
+20
+
+## Slide 21
+
+TRACK B · QUALITATIVE AUDIT
+Hangu combines Forest omissions and false alarms
+At cutoff 0.50, MFF finds 3,068 Forest pixels and flags 1,423 Non-Forest pixels on the disagreement tile.
+Matched stitched prediction maps · qualitative_example_counts.csv
+21
+
+## Slide 22
+
+TRACK B · QUALITATIVE AUDIT
+Kohistan has stronger overlap and localized misses
+MFF+SE leads on district mean IoU. SegFormer detects zero reference Forest pixels on the high-disagreement tile.
+Matched stitched prediction maps · qualitative_example_counts.csv
+22
+
+## Slide 23
+
+TRACK B · SPATIAL ERROR AUDIT
+Boundary recall at a matched FPR cap
+Boundary / interior recall on mixed-class tiles. Each group uses its own held-label 5% FPR cap.
+Track B frozen scores, boundary_fpr_summary.csv
+23
+Architecture
+Karak
+Hangu
+Kohistan
+Vanilla UNet
+13.2% / 56.7%
+15.5% / 58.1%
+6.5% / 68.1%
+UNet + SE
+14.2% / 53.7%
+16.3% / 60.6%
+6.5% / 69.3%
+UNet + MFF
+13.8% / 63.0%
+15.6% / 67.5%
+6.6% / 69.0%
+UNet + MFF + SE
+14.6% / 68.7%
+15.6% / 58.4%
+6.7% / 69.6%
+SegFormer B3
+13.7% / 65.1%
+13.8% / 54.3%
+6.7% / 66.5%
+Karak boundary recall is 13.7% for SegFormer and 13.2% for Vanilla UNet under the same cap.
+
+## Slide 24
+
+TRACK B · EXTERNAL EVIDENCE
+An external forest product also misses the target
+ForTy/GVFT · 8,190 resolved sites in nine geographic zones · cutoff calibrated on other zones
+Track B external ForTy/GVFT operating_points.csv · doi.org/10.1038/s41597-026-08299-5
+24
+Six of nine zones exceeded the 5% target. An area-weighted sensitivity found four exceedances.
+
+## Slide 25
+
+PROPOSAL
+The tested local calibration rule
+The follow-up tested a safeguarded cutoff using a small, separate set of labeled local tiles.
+Track A follow-up protocol and results
+25
+1. Fit remotely
+Fit a pooled operating point from development geographies.
+→
+2. Estimate locally
+Use labeled local calibration sources to estimate the negative-score tail.
+→
+3. Limit the update
+Shrink or fall back to the pooled cutoff when local evidence is weak.
+→
+4. Evaluate once
+Apply to separate held sources. Compare recall and realized FPR.
+Report cap violations and recall gains within 5% FPR. A stricter secondary check also requires no FPR increase versus pooling.
+
+## Slide 26
+
+TRACK B · INFERENCE GEOMETRY
+Stride 8 changed average Forest IoU modestly
+Same checkpoints and test pixels. Cutoff fixed at 0.50. Realized FPR can differ by evaluation geometry.
+Track B pilot · overnight-district-pilot/sliding-window/comparison.csv
+26
+Held district
+Test accuracy
+Forest IoU
+Forest recall
+Karak
+87.07% → 87.48%
+34.20% → 34.16%
+45.64% → 44.19%
+Hangu
+82.52% → 83.61%
+12.25% → 12.82%
+59.75% → 59.04%
+Kohistan
+84.03% → 84.04%
+59.09% → 58.94%
+71.27% → 70.80%
+Stride 8 improved Forest IoU in 12 of 18 pilot runs. Mean Forest recall fell in every district.
+The legacy crop-pooled stride-8 sensitivity uses repeated pixel votes and a smaller footprint.
+
+## Slide 27
+
+TRACK B · MATCHED RESULTS
+Accuracy can hide large differences in Forest overlap
+Each point is one fitted checkpoint at cutoff 0.50. Varying realized FPRs make this a default-behavior diagnostic.
+Track B extension · architecture-extension/sliding-window/comparison.csv · Track B pilot · overnight-district-pilot/sliding-window/comparison.csv
+27
+Horizontal axis  Test accuracy     /     Vertical axis  Forest IoU
+
+## Slide 28
+
+TRACK B · ALL 45 CHECKPOINTS
+Transferred FPR varies across held districts
+45 checkpoints, stitched stride 8. Transferred cutoffs target 5% on calibration sources.
+Track B extension · architecture-extension/sliding-window/comparison.csv · Track B pilot · overnight-district-pilot/sliding-window/comparison.csv
+28
+Held district
+Transferred recall
+Realized FPR
+Ceiling ≤5% FPR
+Runs above cap
+Karak
+14.88%
+0.44%
+49.89%
+0 / 15
+Hangu
+26.25%
+2.69%
+38.38%
+2 / 15
+Kohistan
+44.72%
+3.77%
+52.58%
+1 / 15
+The ceiling is a held-label diagnostic. Transferred recall comes from the observed FPR shown in the table.
+
+## Slide 29
+
+GEOGRAPHIC GENERALIZATION
+SegFormer warrants a closer optimization check
+Means across nine runs per recipe. Best epoch minimizes validation loss.
+Track B validation histories, 45 runs
+29
+Recipe
+Best epoch
+Final train loss
+Best val. loss
+Final val. loss
+Steps clipped
+Vanilla UNet
+23.8
+0.0981
+0.0986
+0.1010
+2.0%
+SegFormer B3
+4.1
+0.0717
+0.1020
+0.1248
+25.2%
+Training loss falls while validation loss rises
+Check encoder and decoder learning rates, warmup, and multispectral input projection.
+
+## Slide 30
+
+GEOGRAPHIC GENERALIZATION
+Geography-aware training
+Test whether training exposure by district limits geographic transfer.
+Direction 1 of 5
+30
+Current baseline
+Random-16 gives each source tile equal crop exposure. Districts with more tiles contribute more crops.
+Controlled intervention
+Sample a district uniformly, then a tile and a valid crop origin. Keep focal loss and the split fixed.
+Readout
+Compare held-label recall ceilings under a common 5% FPR cap. Report transferred recall with its realized FPR.
+
+## Slide 31
+
+GEOGRAPHIC GENERALIZATION
+Learning objectives
+Test whether training loss affects the ranking at low false-positive rates.
+Direction 2 of 5
+31
+First comparison
+Compare weighted focal loss with weighted cross-entropy using the original sampler and class weights.
+Checkpoint control
+Use the same weighted focal validation criterion, initialization and training budget in both arms.
+If the signal warrants it
+Investigate overlap or ranking objectives with the same geographic controls.
+
+## Slide 32
+
+GEOGRAPHIC GENERALIZATION
+Conditional spectral value
+Track C asks where multispectral inputs improve Forest discrimination.
+Direction 3 of 5
+32
+Pair the modalities
+Compare RGB and 18-channel inputs with compatible splits, pixel masks, initialization and optimization.
+Locate the gains
+Compare recall under the same held FPR cap and identify rescued Forest pixels by district.
+Interpretation
+A higher recall ceiling would show improved score separation on those held sources.
+
+## Slide 33
+
+GEOGRAPHIC GENERALIZATION
+Focused SegFormer optimization
+Test a targeted fine-tuning change against the current pretrained recipe.
+Direction 4 of 5
+33
+What to inspect
+Check gradient clipping by stage and whether encoder features drift early in training.
+First intervention
+Test separate encoder and decoder learning rates while holding the other settings fixed.
+Readout
+Measure validation behavior and the recall ceiling under the same held FPR cap.
+
+## Slide 34
+
+GEOGRAPHIC GENERALIZATION
+Usable model complementarity
+Track D asks whether model disagreement can improve decisions at inference.
+Direction 5 of 5
+34
+Locate shared and complementary errors
+Compare matched predictions by district. Use the label-aware oracle only to quantify headroom.
+Test a usable baseline
+Compare fixed score averaging with the best eligible single model using the same calibration sources.
+Readout
+Compare discrimination under the same FPR cap. Report transferred recall, realized FPR and inference cost.
+
+## Slide 35
+
+APPENDIX
+How to read the reported numbers
+Keep the archive, district holdouts and external product separate when interpreting the tables.
+Project source index · Paths are relative to the AI Forest Watch repository
+35
+Historical evidence
+research/01_experiment_registry/experiment_registry.md · Docs/55–56 · research/06_hypothesis_validation/
+Track A and qualitative exhibits
+research/08_track_a/track_a_report.md · research/09_track_b/results_portfolio/
+Track B and external verification
+research/09_track_b/overnight-district-pilot/ · research/09_track_b/external-forty-gvft/
+Aggregation
+District–seed means are descriptive. Seeds share geographic support. The three districts are the pilot’s geographic units.

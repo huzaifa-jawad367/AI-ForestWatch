@@ -1,0 +1,12 @@
+## Tiny-data fitting diagnostic
+
+Eight training-only source tiles (two Karak, two Hangu, four Kohistan), evaluated as 32 fixed nonoverlapping crops. No augmentation, dropout 0, AdamW weight decay 0, LR 3e-4, no scheduler, W1 focal loss, clipping 0.5, FP32. This is an intentional fitting diagnostic, not a protocol performance ablation. Success target: Forest IoU >= 0.97 within 1,500 full-batch updates. Success does not validate label correctness.
+
+| Model | Steps | Best training IoU | Final training F1 | Target reached |
+| --- | ---: | ---: | ---: | --- |
+| vanilla | 150 | 0.9835 | 0.9917 | True |
+| stock-mffse | 100 | 0.9724 | 0.9860 | True |
+
+![Tiny fitting curves](tiny-fit/curves.png)
+
+[Selected training sources](tiny_sources.json), [fitting summary](tiny-fit/summary.json). Per-module gradients and actual weight changes are retained.

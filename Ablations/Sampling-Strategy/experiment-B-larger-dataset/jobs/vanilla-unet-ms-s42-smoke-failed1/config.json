@@ -1,0 +1,151 @@
+{
+  "name": "ExperimentB_ForestDataset1162_UNet_MS_v3",
+  "n_gpu": 1,
+  "arch": {
+    "type": "UNet",
+    "args": {
+      "input_channels": 18,
+      "num_classes": 2,
+      "topology": "ENC_4_DEC_4",
+      "dropout_p": 0.6
+    }
+  },
+  "train_data_loader": {
+    "type": "Landsat8TrainDataLoader",
+    "args": {
+      "data_dir": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\pickle_data",
+      "data_split_lists_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\temp_split_seed42",
+      "batch_size": 32,
+      "model_input_size": 128,
+      "bands": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "num_classes": 2,
+      "one_hot": true,
+      "split_manifest": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\split_manifest.json",
+      "split_manifest_sha256": "0576c10d24e23cd6b7a103db1e7452b3b84e1a575f64d82431be2e7e9ba4d541",
+      "normalization_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\normalization.json",
+      "normalization_sha256": "3ecb9ec8e82ddde4072d2630bc169efae336179102d82fda1086ca8bacb8f685",
+      "input_clip": 10.0,
+      "num_workers": 0
+    }
+  },
+  "optimizer": {
+    "type": "AdamW",
+    "args": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    }
+  },
+  "loss": "focal_loss2d",
+  "metrics": [
+    "accuracy",
+    "f1_score",
+    "precision",
+    "recall",
+    "compute_iou"
+  ],
+  "lr_scheduler": {
+    "type": "CosineAnnealingLR",
+    "args": {
+      "T_max": 60,
+      "eta_min": 1e-06
+    }
+  },
+  "trainer": {
+    "epochs": 60,
+    "save_dir": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\vanilla-unet-ms-s42-smoke\\artifacts",
+    "pretrained_model": null,
+    "save_period": 10000,
+    "verbosity": 2,
+    "monitor": "min val_loss",
+    "early_stop": 999,
+    "grad_clip_max_norm": 0.5,
+    "mode": "train",
+    "amp": false,
+    "precision": "fp32",
+    "mask_unknown_labels": true,
+    "unknown_label": 0,
+    "ignore_index": -100
+  },
+  "protocol_id": "ai_forestwatch_3seed_fp32_v3",
+  "seed": 42,
+  "protocol_ablation": {
+    "experiment": "Experiment B larger-dataset architecture comparison",
+    "weighting": "W1",
+    "gamma": 2,
+    "class_weights": [
+      10.0,
+      16.015226643744583
+    ],
+    "class_weights_sha256": "466174b0c046d4c4abbfc9e1d677a52385e7a70efe07499bcf232968fd45b49d"
+  },
+  "sampling_ablation": {
+    "strategy": "random-16",
+    "crops_per_tile_per_sampling_epoch": 16,
+    "source_tile_count": 929,
+    "crops_per_sampling_epoch": 14864,
+    "batch_size": 32,
+    "optimizer_updates_per_budget_epoch": 465,
+    "crop_batches_per_budget_epoch": 465,
+    "seed": 42,
+    "history_path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\vanilla-unet-ms-s42-smoke\\sampling_epochs.jsonl"
+  },
+  "experiment_A": {
+    "experiment_id": "B-larger-dataset-architecture-comparison-v1",
+    "run_id": "vanilla-unet-ms-s42-smoke",
+    "validation_steps": [
+      1
+    ],
+    "updates_per_budget_epoch": 465,
+    "max_optimizer_steps": 1,
+    "strategy": "random-16",
+    "random_crops_per_source_per_sampling_epoch": 16,
+    "validation_population_sha256": "0576c10d24e23cd6b7a103db1e7452b3b84e1a575f64d82431be2e7e9ba4d541",
+    "validation_tile_policy": "four nonoverlapping 128x128 quadrants per complete 256x256 tile",
+    "selection_threshold": 0.5,
+    "primary_selection_criterion": "minimum full-validation corrected W1 focal loss",
+    "git": {
+      "commit": "77e0b5db27331638df8094c1dd319ed25e124d37",
+      "branch": "ablations/sampling-strategy",
+      "dirty": true
+    }
+  },
+  "experiment_B": {
+    "experiment_id": "B-larger-dataset-architecture-comparison-v1",
+    "architecture": "UNet",
+    "seed": 42,
+    "run_id": "vanilla-unet-ms-s42-smoke",
+    "pilot_seed": 42,
+    "replication_seeds": [
+      123,
+      2024
+    ],
+    "max_budget_epochs": 1,
+    "early_stopping_patience": 999,
+    "validation_steps": [
+      1
+    ],
+    "stop_on_minimum_validation_loss": true,
+    "primary_selection_criterion": "minimum full-validation corrected W1 focal loss",
+    "threshold": 0.5,
+    "test_status": "not_run_until_validation_checkpoint_locked"
+  }
+}

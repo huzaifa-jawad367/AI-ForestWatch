@@ -1,0 +1,14 @@
+{
+  "partition_rows": 180,
+  "source_registry_rows": 1162,
+  "duplicate_image_hashes": 0,
+  "phase6_rows_reproduced": 24,
+  "max_ap_difference": 3.3306690738754696e-16,
+  "unique_checkpoints": 58,
+  "included": {
+    "additional": 16,
+    "historical": 26,
+    "latest": 16
+  },
+  "spatial_footprints": "unverified"
+}

@@ -1,0 +1,2 @@
+run_id,global_step,budget_epoch,epoch,learning_rate,batch_loss_weighted_focal,batch_common_unweighted_focal,preclip_grad_norm,clip_threshold,clipped,crops_this_step,crops_seen,source_exposures_cumulative,unique_training_sources_seen,data_loader_wait_seconds,step_wall_seconds,elapsed_seconds,scheduler_epoch_position
+vanilla-unet-ms-s42-preflight6,1,0.000423728813559322,1,0.0003,0.2783593237400055,0.21316121493683707,4.667108535766602,0.5,True,32,32,32,31,0.12949600000138162,0.6838728000002448,0.9166467000031844,0

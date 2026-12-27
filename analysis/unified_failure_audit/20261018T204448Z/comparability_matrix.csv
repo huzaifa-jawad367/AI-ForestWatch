@@ -1,0 +1,730 @@
+model_a,model_b,same_pixels,same_modality,same_preprocessing,matched_seed,comparison
+unet-mff-se-ms-s123,unet-mff-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,unet-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,vanilla-unet-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,segformerb3-rgb-s123,True,False,False,True,modality confounded
+unet-mff-se-ms-s123,segformerb3-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s123,unet-rgb-s123,True,False,False,True,modality confounded
+unet-mff-se-ms-s123,unet-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s123,unetmffse-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s123,unetse-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s123,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s123,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-mff-se-ms-s123,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-mff-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,vanilla-unet-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,segformerb3-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,segformerb3-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,unet-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,unet-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,unetmffse-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,unetse-rgb-s42,True,False,False,False,modality confounded
+unet-mff-se-ms-s2024,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s2024,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-mff-se-ms-s2024,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42,unet-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s42,unet-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-mff-se-ms-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-mff-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,vanilla-unet-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,segformerb3-rgb-s123,True,False,False,True,modality confounded
+unet-se-ms-s123,segformerb3-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s123,unet-rgb-s123,True,False,False,True,modality confounded
+unet-se-ms-s123,unet-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s123,unetmffse-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s123,unetse-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s123,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s123,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-se-ms-s123,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-mff-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,vanilla-unet-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,segformerb3-rgb-s123,True,False,False,False,modality confounded
+unet-se-ms-s2024,segformerb3-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s2024,unet-rgb-s123,True,False,False,False,modality confounded
+unet-se-ms-s2024,unet-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s2024,unetmffse-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s2024,unetse-rgb-s42,True,False,False,False,modality confounded
+unet-se-ms-s2024,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s2024,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-se-ms-s2024,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+unet-se-ms-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+unet-se-ms-s42,unet-rgb-s123,True,False,False,False,modality confounded
+unet-se-ms-s42,unet-rgb-s42,True,False,False,True,modality confounded
+unet-se-ms-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+unet-se-ms-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+unet-se-ms-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-se-ms-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-se-ms-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-mff-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-se-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,vanilla-unet-ms-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,segformerb3-rgb-s123,True,False,False,True,modality confounded
+vanilla-unet-ms-s123,segformerb3-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s123,unet-rgb-s123,True,False,False,True,modality confounded
+vanilla-unet-ms-s123,unet-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s123,unetmffse-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s123,unetse-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s123,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s123,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+vanilla-unet-ms-s123,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-mff-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-mff-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-se-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,unet-se-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,vanilla-unet-ms-s2024,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,vanilla-unet-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,segformerb3-ms-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,segformerb3-rgb-s123,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,segformerb3-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,unet-rgb-s123,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,unet-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,unetmffse-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,unetse-rgb-s42,True,False,False,False,modality confounded
+vanilla-unet-ms-s2024,compact-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,full-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,full-mff-only-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,residual-mff-encse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,residual-mff-identityse-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,residual-mff-identityse-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,residual-mff-identityse-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,vanilla-d4-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,vanilla-spectral-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s2024,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+vanilla-unet-ms-s2024,unet-mff-se-ms-s42-dropout02,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+vanilla-unet-ms-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+vanilla-unet-ms-s42,unet-rgb-s123,True,False,False,False,modality confounded
+vanilla-unet-ms-s42,unet-rgb-s42,True,False,False,True,modality confounded
+vanilla-unet-ms-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+vanilla-unet-ms-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+vanilla-unet-ms-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-unet-ms-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+vanilla-unet-ms-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+segformerb3-ms-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+segformerb3-ms-s42,unet-rgb-s123,True,False,False,False,modality confounded
+segformerb3-ms-s42,unet-rgb-s42,True,False,False,True,modality confounded
+segformerb3-ms-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+segformerb3-ms-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+segformerb3-ms-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-ms-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+segformerb3-ms-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,unet-mff-se-ms-s123,True,False,False,True,modality confounded
+segformerb3-rgb-s123,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s123,unet-mff-se-ms-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,unet-se-ms-s123,True,False,False,True,modality confounded
+segformerb3-rgb-s123,unet-se-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s123,unet-se-ms-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,vanilla-unet-ms-s123,True,False,False,True,modality confounded
+segformerb3-rgb-s123,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s123,vanilla-unet-ms-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,segformerb3-ms-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,segformerb3-rgb-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,segformerb3-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,unet-rgb-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,unet-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,unetmffse-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,unetse-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s123,compact-mff-encse-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,full-mff-encse-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,full-mff-only-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,residual-mff-encse-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,residual-mff-identityse-d4-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,residual-mff-identityse-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,residual-mff-identityse-spectral-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,vanilla-d4-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,vanilla-spectral-s42,True,False,False,False,modality confounded
+segformerb3-rgb-s123,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+segformerb3-rgb-s123,unet-mff-se-ms-s42-dropout02,True,False,False,False,modality confounded
+segformerb3-rgb-s42,unet-mff-se-ms-s123,True,False,False,False,modality confounded
+segformerb3-rgb-s42,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s42,unet-mff-se-ms-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,unet-se-ms-s123,True,False,False,False,modality confounded
+segformerb3-rgb-s42,unet-se-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s42,unet-se-ms-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,vanilla-unet-ms-s123,True,False,False,False,modality confounded
+segformerb3-rgb-s42,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+segformerb3-rgb-s42,vanilla-unet-ms-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,segformerb3-ms-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,segformerb3-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,segformerb3-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,unet-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,unet-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,unetmffse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,unetse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+segformerb3-rgb-s42,compact-mff-encse-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,full-mff-encse-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,full-mff-only-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,residual-mff-encse-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,residual-mff-identityse-d4-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,residual-mff-identityse-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,residual-mff-identityse-spectral-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,vanilla-d4-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,vanilla-spectral-s42,True,False,False,True,modality confounded
+segformerb3-rgb-s42,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+segformerb3-rgb-s42,unet-mff-se-ms-s42-dropout02,True,False,False,True,modality confounded
+unet-rgb-s123,unet-mff-se-ms-s123,True,False,False,True,modality confounded
+unet-rgb-s123,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s123,unet-mff-se-ms-s42,True,False,False,False,modality confounded
+unet-rgb-s123,unet-se-ms-s123,True,False,False,True,modality confounded
+unet-rgb-s123,unet-se-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s123,unet-se-ms-s42,True,False,False,False,modality confounded
+unet-rgb-s123,vanilla-unet-ms-s123,True,False,False,True,modality confounded
+unet-rgb-s123,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s123,vanilla-unet-ms-s42,True,False,False,False,modality confounded
+unet-rgb-s123,segformerb3-ms-s42,True,False,False,False,modality confounded
+unet-rgb-s123,segformerb3-rgb-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s123,segformerb3-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s123,unet-rgb-s123,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s123,unet-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s123,unetmffse-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s123,unetse-rgb-s42,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s123,compact-mff-encse-s42,True,False,False,False,modality confounded
+unet-rgb-s123,full-mff-encse-s42,True,False,False,False,modality confounded
+unet-rgb-s123,full-mff-only-s42,True,False,False,False,modality confounded
+unet-rgb-s123,residual-mff-encse-s42,True,False,False,False,modality confounded
+unet-rgb-s123,residual-mff-identityse-d4-s42,True,False,False,False,modality confounded
+unet-rgb-s123,residual-mff-identityse-s42,True,False,False,False,modality confounded
+unet-rgb-s123,residual-mff-identityse-spectral-s42,True,False,False,False,modality confounded
+unet-rgb-s123,vanilla-d4-s42,True,False,False,False,modality confounded
+unet-rgb-s123,vanilla-spectral-s42,True,False,False,False,modality confounded
+unet-rgb-s123,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+unet-rgb-s123,unet-mff-se-ms-s42-dropout02,True,False,False,False,modality confounded
+unet-rgb-s42,unet-mff-se-ms-s123,True,False,False,False,modality confounded
+unet-rgb-s42,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s42,unet-mff-se-ms-s42,True,False,False,True,modality confounded
+unet-rgb-s42,unet-se-ms-s123,True,False,False,False,modality confounded
+unet-rgb-s42,unet-se-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s42,unet-se-ms-s42,True,False,False,True,modality confounded
+unet-rgb-s42,vanilla-unet-ms-s123,True,False,False,False,modality confounded
+unet-rgb-s42,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+unet-rgb-s42,vanilla-unet-ms-s42,True,False,False,True,modality confounded
+unet-rgb-s42,segformerb3-ms-s42,True,False,False,True,modality confounded
+unet-rgb-s42,segformerb3-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s42,segformerb3-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s42,unet-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-rgb-s42,unet-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s42,unetmffse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s42,unetse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-rgb-s42,compact-mff-encse-s42,True,False,False,True,modality confounded
+unet-rgb-s42,full-mff-encse-s42,True,False,False,True,modality confounded
+unet-rgb-s42,full-mff-only-s42,True,False,False,True,modality confounded
+unet-rgb-s42,residual-mff-encse-s42,True,False,False,True,modality confounded
+unet-rgb-s42,residual-mff-identityse-d4-s42,True,False,False,True,modality confounded
+unet-rgb-s42,residual-mff-identityse-s42,True,False,False,True,modality confounded
+unet-rgb-s42,residual-mff-identityse-spectral-s42,True,False,False,True,modality confounded
+unet-rgb-s42,vanilla-d4-s42,True,False,False,True,modality confounded
+unet-rgb-s42,vanilla-spectral-s42,True,False,False,True,modality confounded
+unet-rgb-s42,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+unet-rgb-s42,unet-mff-se-ms-s42-dropout02,True,False,False,True,modality confounded
+unetmffse-rgb-s42,unet-mff-se-ms-s123,True,False,False,False,modality confounded
+unetmffse-rgb-s42,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+unetmffse-rgb-s42,unet-mff-se-ms-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,unet-se-ms-s123,True,False,False,False,modality confounded
+unetmffse-rgb-s42,unet-se-ms-s2024,True,False,False,False,modality confounded
+unetmffse-rgb-s42,unet-se-ms-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,vanilla-unet-ms-s123,True,False,False,False,modality confounded
+unetmffse-rgb-s42,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+unetmffse-rgb-s42,vanilla-unet-ms-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,segformerb3-ms-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,segformerb3-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,segformerb3-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,unet-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,unet-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,unetmffse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,unetse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetmffse-rgb-s42,compact-mff-encse-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,full-mff-encse-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,full-mff-only-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,residual-mff-encse-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,residual-mff-identityse-d4-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,residual-mff-identityse-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,residual-mff-identityse-spectral-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,vanilla-d4-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,vanilla-spectral-s42,True,False,False,True,modality confounded
+unetmffse-rgb-s42,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+unetmffse-rgb-s42,unet-mff-se-ms-s42-dropout02,True,False,False,True,modality confounded
+unetse-rgb-s42,unet-mff-se-ms-s123,True,False,False,False,modality confounded
+unetse-rgb-s42,unet-mff-se-ms-s2024,True,False,False,False,modality confounded
+unetse-rgb-s42,unet-mff-se-ms-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,unet-se-ms-s123,True,False,False,False,modality confounded
+unetse-rgb-s42,unet-se-ms-s2024,True,False,False,False,modality confounded
+unetse-rgb-s42,unet-se-ms-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,vanilla-unet-ms-s123,True,False,False,False,modality confounded
+unetse-rgb-s42,vanilla-unet-ms-s2024,True,False,False,False,modality confounded
+unetse-rgb-s42,vanilla-unet-ms-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,segformerb3-ms-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,segformerb3-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,segformerb3-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,unet-rgb-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,unet-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,unetmffse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,unetse-rgb-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unetse-rgb-s42,compact-mff-encse-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,full-mff-encse-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,full-mff-only-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,residual-mff-encse-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,residual-mff-identityse-d4-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,residual-mff-identityse-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,residual-mff-identityse-spectral-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,vanilla-d4-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,vanilla-spectral-s42,True,False,False,True,modality confounded
+unetse-rgb-s42,historical-model69,True,False,False,False,historical descriptive; exposure unknown
+unetse-rgb-s42,unet-mff-se-ms-s42-dropout02,True,False,False,True,modality confounded
+compact-mff-encse-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+compact-mff-encse-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+compact-mff-encse-s42,unet-rgb-s123,True,False,False,False,modality confounded
+compact-mff-encse-s42,unet-rgb-s42,True,False,False,True,modality confounded
+compact-mff-encse-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+compact-mff-encse-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+compact-mff-encse-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+compact-mff-encse-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+compact-mff-encse-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+full-mff-encse-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+full-mff-encse-s42,unet-rgb-s123,True,False,False,False,modality confounded
+full-mff-encse-s42,unet-rgb-s42,True,False,False,True,modality confounded
+full-mff-encse-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+full-mff-encse-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+full-mff-encse-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-encse-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+full-mff-encse-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+full-mff-only-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+full-mff-only-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+full-mff-only-s42,unet-rgb-s123,True,False,False,False,modality confounded
+full-mff-only-s42,unet-rgb-s42,True,False,False,True,modality confounded
+full-mff-only-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+full-mff-only-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+full-mff-only-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+full-mff-only-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+full-mff-only-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+residual-mff-encse-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+residual-mff-encse-s42,unet-rgb-s123,True,False,False,False,modality confounded
+residual-mff-encse-s42,unet-rgb-s42,True,False,False,True,modality confounded
+residual-mff-encse-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-encse-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-encse-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-encse-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+residual-mff-encse-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-d4-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-d4-s42,unet-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-d4-s42,unet-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-d4-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-d4-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-d4-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-d4-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+residual-mff-identityse-d4-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-s42,unet-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-s42,unet-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+residual-mff-identityse-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-spectral-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-spectral-s42,unet-rgb-s123,True,False,False,False,modality confounded
+residual-mff-identityse-spectral-s42,unet-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-spectral-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-spectral-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+residual-mff-identityse-spectral-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+residual-mff-identityse-spectral-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+residual-mff-identityse-spectral-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+vanilla-d4-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+vanilla-d4-s42,unet-rgb-s123,True,False,False,False,modality confounded
+vanilla-d4-s42,unet-rgb-s42,True,False,False,True,modality confounded
+vanilla-d4-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+vanilla-d4-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+vanilla-d4-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-d4-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+vanilla-d4-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,segformerb3-rgb-s123,True,False,False,False,modality confounded
+vanilla-spectral-s42,segformerb3-rgb-s42,True,False,False,True,modality confounded
+vanilla-spectral-s42,unet-rgb-s123,True,False,False,False,modality confounded
+vanilla-spectral-s42,unet-rgb-s42,True,False,False,True,modality confounded
+vanilla-spectral-s42,unetmffse-rgb-s42,True,False,False,True,modality confounded
+vanilla-spectral-s42,unetse-rgb-s42,True,False,False,True,modality confounded
+vanilla-spectral-s42,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+vanilla-spectral-s42,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+vanilla-spectral-s42,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences
+historical-model69,unet-mff-se-ms-s123,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-mff-se-ms-s2024,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-mff-se-ms-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-se-ms-s123,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-se-ms-s2024,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-se-ms-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,vanilla-unet-ms-s123,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,vanilla-unet-ms-s2024,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,vanilla-unet-ms-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,segformerb3-ms-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,segformerb3-rgb-s123,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,segformerb3-rgb-s42,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,unet-rgb-s123,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,unet-rgb-s42,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,unetmffse-rgb-s42,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,unetse-rgb-s42,True,False,False,False,historical descriptive; exposure unknown
+historical-model69,compact-mff-encse-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,full-mff-encse-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,full-mff-only-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,residual-mff-encse-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,residual-mff-identityse-d4-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,residual-mff-identityse-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,residual-mff-identityse-spectral-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,vanilla-d4-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,vanilla-spectral-s42,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+historical-model69,unet-mff-se-ms-s42-dropout02,True,True,False,False,historical descriptive; exposure unknown
+unet-mff-se-ms-s42-dropout02,unet-mff-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,unet-mff-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,unet-mff-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,unet-se-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,unet-se-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,unet-se-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,vanilla-unet-ms-s123,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,vanilla-unet-ms-s2024,True,True,True,False,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,vanilla-unet-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,segformerb3-ms-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,segformerb3-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s42-dropout02,segformerb3-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42-dropout02,unet-rgb-s123,True,False,False,False,modality confounded
+unet-mff-se-ms-s42-dropout02,unet-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42-dropout02,unetmffse-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42-dropout02,unetse-rgb-s42,True,False,False,True,modality confounded
+unet-mff-se-ms-s42-dropout02,compact-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,full-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,full-mff-only-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,residual-mff-encse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,residual-mff-identityse-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,residual-mff-identityse-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,residual-mff-identityse-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,vanilla-d4-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,vanilla-spectral-s42,True,True,True,True,same modality; inspect architecture/recipe differences
+unet-mff-se-ms-s42-dropout02,historical-model69,True,True,False,False,historical descriptive; exposure unknown
+unet-mff-se-ms-s42-dropout02,unet-mff-se-ms-s42-dropout02,True,True,True,True,same modality; inspect architecture/recipe differences

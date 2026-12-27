@@ -1,0 +1,40 @@
+{
+  "checkpoint_policy": "minimum_validation_loss",
+  "threshold": 0.5,
+  "training_jobs_completed_before_test": [
+    "vanilla-unet-ms-s42",
+    "vanilla-unet-ms-s123",
+    "vanilla-unet-ms-s2024",
+    "unet-se-ms-s42",
+    "unet-se-ms-s123",
+    "unet-se-ms-s2024",
+    "unet-mff-se-ms-s42",
+    "unet-mff-se-ms-s123",
+    "unet-mff-se-ms-s2024"
+  ],
+  "test_manifest_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8",
+  "test_source_count": 117,
+  "test_unique_pixel_aggregation": true,
+  "previous_small_test_source_overlap": [
+    "abbottabad_2015_43.pkl",
+    "battagram_2015_13.pkl",
+    "battagram_2015_16.pkl",
+    "battagram_2015_25.pkl",
+    "battagram_2015_32.pkl",
+    "battagram_2015_6.pkl",
+    "chitral_2015_16.pkl",
+    "chitral_2015_17.pkl",
+    "chitral_2015_28.pkl",
+    "chitral_2015_4.pkl",
+    "chitral_2015_48.pkl",
+    "chitral_2015_5.pkl",
+    "chitral_2015_51.pkl",
+    "chitral_2015_71.pkl",
+    "hangu_2015_33.pkl",
+    "kohistan_2015_6.pkl",
+    "kohistan_2015_60.pkl"
+  ],
+  "threshold_selection_on_test": false,
+  "checkpoint_selection_on_test": false,
+  "test_used_for_hyperparameter_or_architecture_selection": false
+}

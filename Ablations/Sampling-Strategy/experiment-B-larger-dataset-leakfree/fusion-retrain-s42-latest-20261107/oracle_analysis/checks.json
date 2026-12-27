@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "oracle_unanimous_error_retained": true,
+  "unknown_excluded": true,
+  "majority_tie_nonforest": true,
+  "soft_average_threshold_fixed": true,
+  "pooled_counts_verified": true,
+  "no_training_or_inference": true
+}

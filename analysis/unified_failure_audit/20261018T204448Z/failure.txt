@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\analysis\unified_failure_audit\unified_audit.py", line 20, in main
+    if args.stage in ('all','infer'):inference.infer(cfg,out)
+                                     ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\analysis\unified_failure_audit\inference.py", line 120, in infer
+    if any(r['status']=='BLOCKED_discrepancy' and r['model_id']==name for r in reproduction):raise RuntimeError('Gate B discrepancy: '+name)
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gate B discrepancy: unet-mff-se-ms-s42-smoke

@@ -1,0 +1,789 @@
+{
+  "cohort": [
+    {
+      "tile_id": "KP-JRC-336000-3796800",
+      "crs": "EPSG:32643",
+      "district": "abbottabad",
+      "pixels": 39135,
+      "bounds": [
+        336000,
+        3790080,
+        342720,
+        3796800
+      ],
+      "district_mask_sha256": "4d729142c560b598c4bf229daf9d7c57b84e7891e790c3c621bf1016720e9820"
+    },
+    {
+      "tile_id": "KP-JRC-349440-3763200",
+      "crs": "EPSG:32643",
+      "district": "abbottabad",
+      "pixels": 29712,
+      "bounds": [
+        349440,
+        3756480,
+        356160,
+        3763200
+      ],
+      "district_mask_sha256": "4d729142c560b598c4bf229daf9d7c57b84e7891e790c3c621bf1016720e9820"
+    },
+    {
+      "tile_id": "KP-JRC-342720-3769920",
+      "crs": "EPSG:32643",
+      "district": "abbottabad",
+      "pixels": 50176,
+      "bounds": [
+        342720,
+        3763200,
+        349440,
+        3769920
+      ],
+      "district_mask_sha256": "4d729142c560b598c4bf229daf9d7c57b84e7891e790c3c621bf1016720e9820"
+    },
+    {
+      "tile_id": "KP-JRC-329280-3769920",
+      "crs": "EPSG:32643",
+      "district": "abbottabad",
+      "pixels": 50159,
+      "bounds": [
+        329280,
+        3763200,
+        336000,
+        3769920
+      ],
+      "district_mask_sha256": "4d729142c560b598c4bf229daf9d7c57b84e7891e790c3c621bf1016720e9820"
+    },
+    {
+      "tile_id": "KP-JRC-309120-3850560",
+      "crs": "EPSG:32643",
+      "district": "battagram",
+      "pixels": 49383,
+      "bounds": [
+        309120,
+        3843840,
+        315840,
+        3850560
+      ],
+      "district_mask_sha256": "d148beee505fd05949731c0421ca3684bf0eac9f7ed3728b5b6e68dae656819e"
+    },
+    {
+      "tile_id": "KP-JRC-336000-3857280",
+      "crs": "EPSG:32643",
+      "district": "battagram",
+      "pixels": 45772,
+      "bounds": [
+        336000,
+        3850560,
+        342720,
+        3857280
+      ],
+      "district_mask_sha256": "d148beee505fd05949731c0421ca3684bf0eac9f7ed3728b5b6e68dae656819e"
+    },
+    {
+      "tile_id": "KP-JRC-315840-3837120",
+      "crs": "EPSG:32643",
+      "district": "battagram",
+      "pixels": 50176,
+      "bounds": [
+        315840,
+        3830400,
+        322560,
+        3837120
+      ],
+      "district_mask_sha256": "d148beee505fd05949731c0421ca3684bf0eac9f7ed3728b5b6e68dae656819e"
+    },
+    {
+      "tile_id": "KP-JRC-315840-3870720",
+      "crs": "EPSG:32643",
+      "district": "battagram",
+      "pixels": 48469,
+      "bounds": [
+        315840,
+        3864000,
+        322560,
+        3870720
+      ],
+      "district_mask_sha256": "d148beee505fd05949731c0421ca3684bf0eac9f7ed3728b5b6e68dae656819e"
+    },
+    {
+      "tile_id": "KP-JRC-262080-3830400",
+      "crs": "EPSG:32643",
+      "district": "buner",
+      "pixels": 50176,
+      "bounds": [
+        262080,
+        3823680,
+        268800,
+        3830400
+      ],
+      "district_mask_sha256": "ff09f6fff0ab6e2a2624bc0056aff34602c00e6733162f8c37169e28b2d1fee3"
+    },
+    {
+      "tile_id": "KP-JRC-268800-3796800",
+      "crs": "EPSG:32643",
+      "district": "buner",
+      "pixels": 50176,
+      "bounds": [
+        268800,
+        3790080,
+        275520,
+        3796800
+      ],
+      "district_mask_sha256": "ff09f6fff0ab6e2a2624bc0056aff34602c00e6733162f8c37169e28b2d1fee3"
+    },
+    {
+      "tile_id": "KP-JRC-255360-3837120",
+      "crs": "EPSG:32643",
+      "district": "buner",
+      "pixels": 41706,
+      "bounds": [
+        255360,
+        3830400,
+        262080,
+        3837120
+      ],
+      "district_mask_sha256": "ff09f6fff0ab6e2a2624bc0056aff34602c00e6733162f8c37169e28b2d1fee3"
+    },
+    {
+      "tile_id": "KP-JRC-275520-3837120",
+      "crs": "EPSG:32643",
+      "district": "buner",
+      "pixels": 41860,
+      "bounds": [
+        275520,
+        3830400,
+        282240,
+        3837120
+      ],
+      "district_mask_sha256": "ff09f6fff0ab6e2a2624bc0056aff34602c00e6733162f8c37169e28b2d1fee3"
+    },
+    {
+      "tile_id": "KP-JRC-94080-3702720",
+      "crs": "EPSG:32643",
+      "district": "hangu",
+      "pixels": 50176,
+      "bounds": [
+        94080,
+        3696000,
+        100800,
+        3702720
+      ],
+      "district_mask_sha256": "0b18dc6adb8a033304c5f8cac76d42a9f9db96813ab62ff5b995edac84b31d24"
+    },
+    {
+      "tile_id": "KP-JRC-100800-3696000",
+      "crs": "EPSG:32643",
+      "district": "hangu",
+      "pixels": 35787,
+      "bounds": [
+        100800,
+        3689280,
+        107520,
+        3696000
+      ],
+      "district_mask_sha256": "0b18dc6adb8a033304c5f8cac76d42a9f9db96813ab62ff5b995edac84b31d24"
+    },
+    {
+      "tile_id": "KP-JRC-80640-3702720",
+      "crs": "EPSG:32643",
+      "district": "hangu",
+      "pixels": 21032,
+      "bounds": [
+        80640,
+        3696000,
+        87360,
+        3702720
+      ],
+      "district_mask_sha256": "0b18dc6adb8a033304c5f8cac76d42a9f9db96813ab62ff5b995edac84b31d24"
+    },
+    {
+      "tile_id": "KP-JRC-94080-3709440",
+      "crs": "EPSG:32643",
+      "district": "hangu",
+      "pixels": 50176,
+      "bounds": [
+        94080,
+        3702720,
+        100800,
+        3709440
+      ],
+      "district_mask_sha256": "0b18dc6adb8a033304c5f8cac76d42a9f9db96813ab62ff5b995edac84b31d24"
+    },
+    {
+      "tile_id": "KP-JRC-288960-3763200",
+      "crs": "EPSG:32643",
+      "district": "haripur",
+      "pixels": 42010,
+      "bounds": [
+        288960,
+        3756480,
+        295680,
+        3763200
+      ],
+      "district_mask_sha256": "9c28a548c8146f4e4f68416fb8f578c8cc9d096f705aeafb1af2823947a2a024"
+    },
+    {
+      "tile_id": "KP-JRC-315840-3756480",
+      "crs": "EPSG:32643",
+      "district": "haripur",
+      "pixels": 50176,
+      "bounds": [
+        315840,
+        3749760,
+        322560,
+        3756480
+      ],
+      "district_mask_sha256": "9c28a548c8146f4e4f68416fb8f578c8cc9d096f705aeafb1af2823947a2a024"
+    },
+    {
+      "tile_id": "KP-JRC-302400-3769920",
+      "crs": "EPSG:32643",
+      "district": "haripur",
+      "pixels": 50176,
+      "bounds": [
+        302400,
+        3763200,
+        309120,
+        3769920
+      ],
+      "district_mask_sha256": "9c28a548c8146f4e4f68416fb8f578c8cc9d096f705aeafb1af2823947a2a024"
+    },
+    {
+      "tile_id": "KP-JRC-315840-3769920",
+      "crs": "EPSG:32643",
+      "district": "haripur",
+      "pixels": 45885,
+      "bounds": [
+        315840,
+        3763200,
+        322560,
+        3769920
+      ],
+      "district_mask_sha256": "9c28a548c8146f4e4f68416fb8f578c8cc9d096f705aeafb1af2823947a2a024"
+    },
+    {
+      "tile_id": "KP-JRC-161280-3669120",
+      "crs": "EPSG:32643",
+      "district": "karak",
+      "pixels": 43526,
+      "bounds": [
+        161280,
+        3662400,
+        168000,
+        3669120
+      ],
+      "district_mask_sha256": "6aa4357145c8b53d39637f04329fb02aff90b6a39b896a2ae3e7ff5f84861fba"
+    },
+    {
+      "tile_id": "KP-JRC-127680-3682560",
+      "crs": "EPSG:32643",
+      "district": "karak",
+      "pixels": 50176,
+      "bounds": [
+        127680,
+        3675840,
+        134400,
+        3682560
+      ],
+      "district_mask_sha256": "6aa4357145c8b53d39637f04329fb02aff90b6a39b896a2ae3e7ff5f84861fba"
+    },
+    {
+      "tile_id": "KP-JRC-141120-3675840",
+      "crs": "EPSG:32643",
+      "district": "karak",
+      "pixels": 50176,
+      "bounds": [
+        141120,
+        3669120,
+        147840,
+        3675840
+      ],
+      "district_mask_sha256": "6aa4357145c8b53d39637f04329fb02aff90b6a39b896a2ae3e7ff5f84861fba"
+    },
+    {
+      "tile_id": "KP-JRC-120960-3662400",
+      "crs": "EPSG:32643",
+      "district": "karak",
+      "pixels": 50176,
+      "bounds": [
+        120960,
+        3655680,
+        127680,
+        3662400
+      ],
+      "district_mask_sha256": "6aa4357145c8b53d39637f04329fb02aff90b6a39b896a2ae3e7ff5f84861fba"
+    },
+    {
+      "tile_id": "KP-JRC-154560-3716160",
+      "crs": "EPSG:32643",
+      "district": "kohat",
+      "pixels": 50176,
+      "bounds": [
+        154560,
+        3709440,
+        161280,
+        3716160
+      ],
+      "district_mask_sha256": "a57e035310083ca601ab792490bbb8258069ffce13a3bdb5a59f08f3ac3cfff3"
+    },
+    {
+      "tile_id": "KP-JRC-208320-3722880",
+      "crs": "EPSG:32643",
+      "district": "kohat",
+      "pixels": 50176,
+      "bounds": [
+        208320,
+        3716160,
+        215040,
+        3722880
+      ],
+      "district_mask_sha256": "a57e035310083ca601ab792490bbb8258069ffce13a3bdb5a59f08f3ac3cfff3"
+    },
+    {
+      "tile_id": "KP-JRC-168000-3702720",
+      "crs": "EPSG:32643",
+      "district": "kohat",
+      "pixels": 50176,
+      "bounds": [
+        168000,
+        3696000,
+        174720,
+        3702720
+      ],
+      "district_mask_sha256": "a57e035310083ca601ab792490bbb8258069ffce13a3bdb5a59f08f3ac3cfff3"
+    },
+    {
+      "tile_id": "KP-JRC-208320-3729600",
+      "crs": "EPSG:32643",
+      "district": "kohat",
+      "pixels": 50176,
+      "bounds": [
+        208320,
+        3722880,
+        215040,
+        3729600
+      ],
+      "district_mask_sha256": "a57e035310083ca601ab792490bbb8258069ffce13a3bdb5a59f08f3ac3cfff3"
+    },
+    {
+      "tile_id": "KP-JRC-322560-3917760",
+      "crs": "EPSG:32643",
+      "district": "kohistan",
+      "pixels": 50176,
+      "bounds": [
+        322560,
+        3911040,
+        329280,
+        3917760
+      ],
+      "district_mask_sha256": "72a2153a96b6fdcd9319e2d22a4fc3c3c6f1160f5d2e30e7203d6cef5f0cbb92"
+    },
+    {
+      "tile_id": "KP-JRC-342720-3870720",
+      "crs": "EPSG:32643",
+      "district": "kohistan",
+      "pixels": 32979,
+      "bounds": [
+        342720,
+        3864000,
+        349440,
+        3870720
+      ],
+      "district_mask_sha256": "72a2153a96b6fdcd9319e2d22a4fc3c3c6f1160f5d2e30e7203d6cef5f0cbb92"
+    },
+    {
+      "tile_id": "KP-JRC-376320-3931200",
+      "crs": "EPSG:32643",
+      "district": "kohistan",
+      "pixels": 50176,
+      "bounds": [
+        376320,
+        3924480,
+        383040,
+        3931200
+      ],
+      "district_mask_sha256": "72a2153a96b6fdcd9319e2d22a4fc3c3c6f1160f5d2e30e7203d6cef5f0cbb92"
+    },
+    {
+      "tile_id": "KP-JRC-342720-3951360",
+      "crs": "EPSG:32643",
+      "district": "kohistan",
+      "pixels": 25468,
+      "bounds": [
+        342720,
+        3944640,
+        349440,
+        3951360
+      ],
+      "district_mask_sha256": "72a2153a96b6fdcd9319e2d22a4fc3c3c6f1160f5d2e30e7203d6cef5f0cbb92"
+    },
+    {
+      "tile_id": "KP-JRC-208320-3850560",
+      "crs": "EPSG:32643",
+      "district": "lower_dir",
+      "pixels": 50176,
+      "bounds": [
+        208320,
+        3843840,
+        215040,
+        3850560
+      ],
+      "district_mask_sha256": "7d1b9f9da596ee81b60f07d6137a75b541f8b029dc4e74d57d03abd2ad7222ba"
+    },
+    {
+      "tile_id": "KP-JRC-194880-3864000",
+      "crs": "EPSG:32643",
+      "district": "lower_dir",
+      "pixels": 50150,
+      "bounds": [
+        194880,
+        3857280,
+        201600,
+        3864000
+      ],
+      "district_mask_sha256": "7d1b9f9da596ee81b60f07d6137a75b541f8b029dc4e74d57d03abd2ad7222ba"
+    },
+    {
+      "tile_id": "KP-JRC-208320-3843840",
+      "crs": "EPSG:32643",
+      "district": "lower_dir",
+      "pixels": 50176,
+      "bounds": [
+        208320,
+        3837120,
+        215040,
+        3843840
+      ],
+      "district_mask_sha256": "7d1b9f9da596ee81b60f07d6137a75b541f8b029dc4e74d57d03abd2ad7222ba"
+    },
+    {
+      "tile_id": "KP-JRC-215040-3877440",
+      "crs": "EPSG:32643",
+      "district": "lower_dir",
+      "pixels": 26491,
+      "bounds": [
+        215040,
+        3870720,
+        221760,
+        3877440
+      ],
+      "district_mask_sha256": "7d1b9f9da596ee81b60f07d6137a75b541f8b029dc4e74d57d03abd2ad7222ba"
+    },
+    {
+      "tile_id": "KP-JRC-221760-3837120",
+      "crs": "EPSG:32643",
+      "district": "malakand",
+      "pixels": 50139,
+      "bounds": [
+        221760,
+        3830400,
+        228480,
+        3837120
+      ],
+      "district_mask_sha256": "ac98bdfd295d5c684b1a3652560cfb3ededa5f946a84ff9c56073952dd5ba78a"
+    },
+    {
+      "tile_id": "KP-JRC-215040-3837120",
+      "crs": "EPSG:32643",
+      "district": "malakand",
+      "pixels": 48940,
+      "bounds": [
+        215040,
+        3830400,
+        221760,
+        3837120
+      ],
+      "district_mask_sha256": "ac98bdfd295d5c684b1a3652560cfb3ededa5f946a84ff9c56073952dd5ba78a"
+    },
+    {
+      "tile_id": "KP-JRC-201600-3823680",
+      "crs": "EPSG:32643",
+      "district": "malakand",
+      "pixels": 50124,
+      "bounds": [
+        201600,
+        3816960,
+        208320,
+        3823680
+      ],
+      "district_mask_sha256": "ac98bdfd295d5c684b1a3652560cfb3ededa5f946a84ff9c56073952dd5ba78a"
+    },
+    {
+      "tile_id": "KP-JRC-194880-3837120",
+      "crs": "EPSG:32643",
+      "district": "malakand",
+      "pixels": 45015,
+      "bounds": [
+        194880,
+        3830400,
+        201600,
+        3837120
+      ],
+      "district_mask_sha256": "ac98bdfd295d5c684b1a3652560cfb3ededa5f946a84ff9c56073952dd5ba78a"
+    },
+    {
+      "tile_id": "KP-JRC-349440-3816960",
+      "crs": "EPSG:32643",
+      "district": "mansehra",
+      "pixels": 48324,
+      "bounds": [
+        349440,
+        3810240,
+        356160,
+        3816960
+      ],
+      "district_mask_sha256": "41f2bc2dcfef391dad4bbe5c4cbb380cc4c87de43dd3ab65f11a992843e1360a"
+    },
+    {
+      "tile_id": "KP-JRC-322560-3823680",
+      "crs": "EPSG:32643",
+      "district": "mansehra",
+      "pixels": 50176,
+      "bounds": [
+        322560,
+        3816960,
+        329280,
+        3823680
+      ],
+      "district_mask_sha256": "41f2bc2dcfef391dad4bbe5c4cbb380cc4c87de43dd3ab65f11a992843e1360a"
+    },
+    {
+      "tile_id": "KP-JRC-376320-3870720",
+      "crs": "EPSG:32643",
+      "district": "mansehra",
+      "pixels": 50176,
+      "bounds": [
+        376320,
+        3864000,
+        383040,
+        3870720
+      ],
+      "district_mask_sha256": "41f2bc2dcfef391dad4bbe5c4cbb380cc4c87de43dd3ab65f11a992843e1360a"
+    },
+    {
+      "tile_id": "KP-JRC-309120-3796800",
+      "crs": "EPSG:32643",
+      "district": "mansehra",
+      "pixels": 48717,
+      "bounds": [
+        309120,
+        3790080,
+        315840,
+        3796800
+      ],
+      "district_mask_sha256": "41f2bc2dcfef391dad4bbe5c4cbb380cc4c87de43dd3ab65f11a992843e1360a"
+    },
+    {
+      "tile_id": "KP-JRC-208320-3749760",
+      "crs": "EPSG:32643",
+      "district": "nowshera",
+      "pixels": 50176,
+      "bounds": [
+        208320,
+        3743040,
+        215040,
+        3749760
+      ],
+      "district_mask_sha256": "9be580d24202f07eed3b9f8e2b12010d74e2d5d79611c6602d529b75d60b611c"
+    },
+    {
+      "tile_id": "KP-JRC-221760-3756480",
+      "crs": "EPSG:32643",
+      "district": "nowshera",
+      "pixels": 50176,
+      "bounds": [
+        221760,
+        3749760,
+        228480,
+        3756480
+      ],
+      "district_mask_sha256": "9be580d24202f07eed3b9f8e2b12010d74e2d5d79611c6602d529b75d60b611c"
+    },
+    {
+      "tile_id": "KP-JRC-201600-3776640",
+      "crs": "EPSG:32643",
+      "district": "nowshera",
+      "pixels": 39941,
+      "bounds": [
+        201600,
+        3769920,
+        208320,
+        3776640
+      ],
+      "district_mask_sha256": "9be580d24202f07eed3b9f8e2b12010d74e2d5d79611c6602d529b75d60b611c"
+    },
+    {
+      "tile_id": "KP-JRC-221760-3769920",
+      "crs": "EPSG:32643",
+      "district": "nowshera",
+      "pixels": 50176,
+      "bounds": [
+        221760,
+        3763200,
+        228480,
+        3769920
+      ],
+      "district_mask_sha256": "9be580d24202f07eed3b9f8e2b12010d74e2d5d79611c6602d529b75d60b611c"
+    },
+    {
+      "tile_id": "KP-JRC-282240-3850560",
+      "crs": "EPSG:32643",
+      "district": "shangla",
+      "pixels": 50176,
+      "bounds": [
+        282240,
+        3843840,
+        288960,
+        3850560
+      ],
+      "district_mask_sha256": "dc897cad7c4e058a2062172c9a8d06afdf94a0e59c35e5cb7502f482c6c04407"
+    },
+    {
+      "tile_id": "KP-JRC-282240-3870720",
+      "crs": "EPSG:32643",
+      "district": "shangla",
+      "pixels": 50176,
+      "bounds": [
+        282240,
+        3864000,
+        288960,
+        3870720
+      ],
+      "district_mask_sha256": "dc897cad7c4e058a2062172c9a8d06afdf94a0e59c35e5cb7502f482c6c04407"
+    },
+    {
+      "tile_id": "KP-JRC-288960-3843840",
+      "crs": "EPSG:32643",
+      "district": "shangla",
+      "pixels": 45794,
+      "bounds": [
+        288960,
+        3837120,
+        295680,
+        3843840
+      ],
+      "district_mask_sha256": "dc897cad7c4e058a2062172c9a8d06afdf94a0e59c35e5cb7502f482c6c04407"
+    },
+    {
+      "tile_id": "KP-JRC-275520-3843840",
+      "crs": "EPSG:32643",
+      "district": "shangla",
+      "pixels": 48450,
+      "bounds": [
+        275520,
+        3837120,
+        282240,
+        3843840
+      ],
+      "district_mask_sha256": "dc897cad7c4e058a2062172c9a8d06afdf94a0e59c35e5cb7502f482c6c04407"
+    },
+    {
+      "tile_id": "KP-JRC-275520-3911040",
+      "crs": "EPSG:32643",
+      "district": "swat",
+      "pixels": 50176,
+      "bounds": [
+        275520,
+        3904320,
+        282240,
+        3911040
+      ],
+      "district_mask_sha256": "bd76ea25a0098fc5be38a9766f16a2e8dd909904ab8ee14c155ebbbd1d2fd8dd"
+    },
+    {
+      "tile_id": "KP-JRC-255360-3911040",
+      "crs": "EPSG:32643",
+      "district": "swat",
+      "pixels": 49888,
+      "bounds": [
+        255360,
+        3904320,
+        262080,
+        3911040
+      ],
+      "district_mask_sha256": "bd76ea25a0098fc5be38a9766f16a2e8dd909904ab8ee14c155ebbbd1d2fd8dd"
+    },
+    {
+      "tile_id": "KP-JRC-288960-3917760",
+      "crs": "EPSG:32643",
+      "district": "swat",
+      "pixels": 50176,
+      "bounds": [
+        288960,
+        3911040,
+        295680,
+        3917760
+      ],
+      "district_mask_sha256": "bd76ea25a0098fc5be38a9766f16a2e8dd909904ab8ee14c155ebbbd1d2fd8dd"
+    },
+    {
+      "tile_id": "KP-JRC-275520-3924480",
+      "crs": "EPSG:32643",
+      "district": "swat",
+      "pixels": 50176,
+      "bounds": [
+        275520,
+        3917760,
+        282240,
+        3924480
+      ],
+      "district_mask_sha256": "bd76ea25a0098fc5be38a9766f16a2e8dd909904ab8ee14c155ebbbd1d2fd8dd"
+    },
+    {
+      "tile_id": "KP-JRC-302400-3843840",
+      "crs": "EPSG:32643",
+      "district": "tor_ghar",
+      "pixels": 39373,
+      "bounds": [
+        302400,
+        3837120,
+        309120,
+        3843840
+      ],
+      "district_mask_sha256": "ea5c2da2cc7bb53b8deb48cc18ec46a2c79821efce08f85d86c96f9e97eb286e"
+    },
+    {
+      "tile_id": "KP-JRC-302400-3823680",
+      "crs": "EPSG:32643",
+      "district": "tor_ghar",
+      "pixels": 39109,
+      "bounds": [
+        302400,
+        3816960,
+        309120,
+        3823680
+      ],
+      "district_mask_sha256": "ea5c2da2cc7bb53b8deb48cc18ec46a2c79821efce08f85d86c96f9e97eb286e"
+    },
+    {
+      "tile_id": "KP-JRC-295680-3816960",
+      "crs": "EPSG:32643",
+      "district": "tor_ghar",
+      "pixels": 40764,
+      "bounds": [
+        295680,
+        3810240,
+        302400,
+        3816960
+      ],
+      "district_mask_sha256": "ea5c2da2cc7bb53b8deb48cc18ec46a2c79821efce08f85d86c96f9e97eb286e"
+    },
+    {
+      "tile_id": "KP-JRC-302400-3850560",
+      "crs": "EPSG:32643",
+      "district": "tor_ghar",
+      "pixels": 33014,
+      "bounds": [
+        302400,
+        3843840,
+        309120,
+        3850560
+      ],
+      "district_mask_sha256": "ea5c2da2cc7bb53b8deb48cc18ec46a2c79821efce08f85d86c96f9e97eb286e"
+    }
+  ],
+  "label": "JRC/GFC2020/V4",
+  "embedding_year": 2020,
+  "sampling_seed": 42,
+  "nepal_model_sha256": "49e73a989bf0e89fda52a5d2028062905de717de090898d0c8556e50e02460fd",
+  "evaluator_sha256": "c392dad5879896400389696b4457ca7f8a891a5bf1f27ae2e07e4995c3509207"
+}

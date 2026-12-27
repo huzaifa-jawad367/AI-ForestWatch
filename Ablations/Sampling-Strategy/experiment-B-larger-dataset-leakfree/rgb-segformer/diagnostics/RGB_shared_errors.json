@@ -1,0 +1,17 @@
+{
+  "modality": "RGB",
+  "models": 5,
+  "validation_sources": 116,
+  "common_fn": 217421,
+  "common_fp": 353105,
+  "common_error_fraction_valid": 0.09995693550382131,
+  "common_error_fraction_any_error": 0.3832379816201932,
+  "common_error_within_3px_boundary": 0.5798754132151733,
+  "models_included": [
+    "segformerb3-rgb-s123",
+    "segformerb3-rgb-s42",
+    "unet-rgb-s42",
+    "unetmffse-rgb-s42",
+    "unetse-rgb-s42"
+  ]
+}

@@ -1,0 +1,113 @@
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 48549.84it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.weight                     | UNEXPECTED |                                                                                                  
+classifier.bias                       | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Traceback (most recent call last):
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\rgb-segformer\run_suite.py", line 304, in <module>
+    elif a.one: one(a.one[0],a.one[1],int(a.one[2]),a.smoke or a.smoke_cpu,a.smoke_cpu)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\rgb-segformer\run_suite.py", line 168, in one
+    train.main(parser)
+    ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\train.py", line 213, in main
+    trainer.train()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\run_experiment_B.py", line 247, in train
+    window = self._finish_validation(window)
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\rgb-segformer\run_suite.py", line 99, in _finish_validation
+    return super()._finish_validation(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-A-early-step\early_step_trainer.py", line 418, in _finish_validation
+    atomic_json(self.output_dir/'progress.json',summary)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-A-early-step\early_step_trainer.py", line 40, in atomic_json
+    temp.replace(path)
+    ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Huzaifa Jawad\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\jobs\\segformerb3-ms-s42\\artifacts\\models\\ExperimentB_SegFormerB3_MS\\CustomSegformer\\segformerb3-ms-s42\\progress.json.tmp' -> 'C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\jobs\\segformerb3-ms-s42\\artifacts\\models\\ExperimentB_SegFormerB3_MS\\CustomSegformer\\segformerb3-ms-s42\\progress.json'
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 66128.31it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 42032.73it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 44456.83it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 45753.39it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 46056.60it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 47710.89it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 42237.63it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.bias                       | UNEXPECTED |                                                                                                  
+classifier.weight                     | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.

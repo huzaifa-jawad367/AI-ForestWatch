@@ -1,0 +1,4 @@
+split,source_tiles,valid_pixels,forest_pixels,labelled_all_zero_physical_pixels,forest_all_zero_physical_pixels,labelled_any_nonfinite_physical_pixels,forest_any_nonfinite_physical_pixels,labelled_all_zero_rgb_pixels,shared_errors,shared_errors_on_zero_physical,shared_errors_on_nonfinite_physical
+train,929,46980722,12707527,75489,6957,0,0,75489,0,0,0
+val,116,5707718,1505388,14124,912,0,0,14124,371688,629,0
+test,117,5633002,1634894,8858,1588,0,0,8858,0,0,0

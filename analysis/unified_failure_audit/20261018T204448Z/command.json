@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\analysis\\unified_failure_audit\\unified_audit.py",
+    "report",
+    "--config",
+    "analysis/unified_failure_audit/20261018T204448Z/config_resolved.yaml"
+  ],
+  "config_sha256": "c7ecf677e773f2012b289c3eb3c173eb797615f6e9e4b1a811d40175f2cb88bc"
+}

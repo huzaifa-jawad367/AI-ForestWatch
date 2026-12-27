@@ -1,0 +1,18 @@
+
+############################################################
+# Training Log - 2026-11-07 08:28:44
+############################################################
+
+############################################################
+# Training Complete - 2026-11-07 08:28:49
+############################################################
+
+############################################################
+# Training Resumed - 2026-11-07 08:29:03
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\fusion-retrain-s42-latest-20261107\smokes\segformer-b3-rgb-s42\artifacts\models\FusionRetrainLatest20261107\CustomSegformer\segformer-b3-rgb-s42\model_last.pth
+# Resume epoch: 2
+############################################################
+
+############################################################
+# Training Complete - 2026-11-07 08:29:13
+############################################################

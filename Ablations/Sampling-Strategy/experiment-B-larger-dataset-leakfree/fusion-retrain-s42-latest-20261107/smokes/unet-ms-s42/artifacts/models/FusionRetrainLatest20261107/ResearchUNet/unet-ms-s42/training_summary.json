@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "architecture": "ResearchUNet",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 10.053542100009508,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.17004317374869868,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-ms-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "50a008c5c750ad299ba6680fbf624ce92bf0222ffad56a1b0580dd8a1d0c6633"
+    },
+    "best_val_forest_iou": {
+      "value": 0.3821995578797046,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-ms-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "b167d60264e386c6698edeaf3805ef489912e2b7054774216a68c1adb1be7935"
+    },
+    "best_val_miou": {
+      "value": 0.516203373926716,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-ms-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "b203c7ddec3291236a10adaee74e25b594891e8d80bf4e89e140f547e61b7307"
+    },
+    "best_val_accuracy": {
+      "value": 0.7124355127565868,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-ms-s42\\checkpoints\\best_val_accuracy.pth",
+      "sha256": "e706f7db7cd6cd2222457c38c2d61889b45ebb07c2e0ab1cf0779a4dacf5b510"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-ms-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping": false,
+  "recipe": {
+    "family": "UNet",
+    "modality": "MS",
+    "architecture": {
+      "input_channels": 18,
+      "num_classes": 2,
+      "topology": "ENC_4_DEC_4",
+      "use_mff": false,
+      "use_se": false,
+      "full_width": false,
+      "residual_mff": false,
+      "identity_se": false,
+      "se_reduction": 16,
+      "dropout_p": 0.6,
+      "se_flags": {
+        "input": false,
+        "encoder": false,
+        "decoder": false,
+        "bottleneck": false
+      }
+    }
+  },
+  "scheduler_restored_on_resume": true,
+  "primary_selection": "minimum validation loss",
+  "secondary_selection": "maximum validation accuracy",
+  "test_used_for_selection": false
+}

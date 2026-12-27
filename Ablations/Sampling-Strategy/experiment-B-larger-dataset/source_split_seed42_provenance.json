@@ -1,0 +1,93 @@
+{
+  "algorithm": "author_single_shuffle_80_10_10_deterministic_v1",
+  "author_code_reference": "old code/dataset.py:382-405",
+  "complete_source_coverage": true,
+  "data_directory": "Data/AI_ForestWatch/Forest-Dataset/pickle_data",
+  "input_order_before_shuffle": "case-insensitive filename sort",
+  "membership_csv": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42/split_membership.csv",
+  "membership_csv_sha256": "D7C51C780DF974EF70A599C303FBB7D5DE49A07D70C2F2AD2B324B4A6812FB47",
+  "output_directory": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42",
+  "pairwise_overlap": {
+    "train_test": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    },
+    "train_val": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    },
+    "val_test": {
+      "exact_window_overlap": 0,
+      "source_file_overlap": 0
+    }
+  },
+  "remainder_policy": "floor train count; split remainder in half; odd extra goes to test",
+  "schema_version": 1,
+  "seed": 42,
+  "sorted_source_filename_sha256": "A6A4F44F2445497AB426336F146AABDA898481613BFE931B56C8481DBC9D01D1",
+  "source_file_count": 1162,
+  "source_inventory_name_size_sha256": "FDA6DD38AD0347F717F85253ED07198105E089CA7FADC82D318BAA353C80887C",
+  "splits": {
+    "test": {
+      "assigned_file_count": 117,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42/test_datamap.pkl",
+      "datamap_sha256": "D10190670E77DF1BC6559287165DCBE2BAFBC7C6719C134FC0572F4D3FF842FC",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 117
+      },
+      "label_shape_counts": {
+        "(256, 256)": 117
+      },
+      "membership_filename_sha256": "EEA9DA8684F17CA319516DDD22579E643E609C1525121C2AF9F1798E4CBA88F9",
+      "stride": 128,
+      "unique_window_count": 117,
+      "window_count": 117,
+      "window_eligible_file_count": 117
+    },
+    "train": {
+      "assigned_file_count": 929,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42/train_datamap.pkl",
+      "datamap_sha256": "4B837317E2C094EC0B0AB1EDEAC7B81966988E8A508F1747CAD73BCD0A40A617",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 929
+      },
+      "label_shape_counts": {
+        "(256, 256)": 929
+      },
+      "membership_filename_sha256": "B20A781A204063A65C936719C87BE3C69627946D4D624E0E2B7189E94CE531A8",
+      "stride": 8,
+      "unique_window_count": 237824,
+      "window_count": 237824,
+      "window_eligible_file_count": 929
+    },
+    "val": {
+      "assigned_file_count": 116,
+      "crop_size": 128,
+      "datamap_path": "Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42/val_datamap.pkl",
+      "datamap_sha256": "46F7C37EAB5D7A44A64A97C74C65072FA1DCAFABAF53638186B2E77C4845FA40",
+      "duplicate_window_count": 0,
+      "invalid_file_count": 0,
+      "invalid_files": [],
+      "label_dtype_counts": {
+        "uint16": 116
+      },
+      "label_shape_counts": {
+        "(256, 256)": 116
+      },
+      "membership_filename_sha256": "5A1494A5CBD92DC7640E2131138E58C7024B5206276BC87251942DC7E71D6970",
+      "stride": 128,
+      "unique_window_count": 116,
+      "window_count": 116,
+      "window_eligible_file_count": 116
+    }
+  },
+  "train_fraction": 0.8
+}

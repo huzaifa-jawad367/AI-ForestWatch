@@ -1,0 +1,35 @@
+[
+  {
+    "run": "matrix_fp32_seed042_20260919_045700",
+    "config": "saved\\experiments_3seeds\\models\\Landsat8_CustomSegformer_MS\\CustomSegformer\\matrix_fp32_seed042_20260919_045700\\config.json",
+    "channels": 18,
+    "split": "legacy/unpinned",
+    "checkpoint_present": false,
+    "logged_epochs": 0,
+    "selected": null
+  },
+  {
+    "run": "matrix_fp32_seed042_20260919_045955",
+    "config": "saved\\experiments_3seeds\\models\\Landsat8_CustomSegformer_MS\\CustomSegformer\\matrix_fp32_seed042_20260919_045955\\config.json",
+    "channels": 18,
+    "split": "legacy/unpinned",
+    "checkpoint_present": false,
+    "logged_epochs": 0,
+    "selected": null
+  },
+  {
+    "run": "segformer_rgb_s42",
+    "config": "saved\\experiments_3seeds\\models\\Landsat8_CustomSegformer_RGB_v3\\CustomSegformer\\segformer_rgb_s42\\config.json",
+    "channels": 3,
+    "split": "config/protocol_v3/artifacts/small/split.json",
+    "checkpoint_present": true,
+    "logged_epochs": 11,
+    "selected": {
+      "epoch": 1,
+      "val_loss": 0.12210535975104263,
+      "val_recall_forest": 0.3531983694073668,
+      "val_iou_forest": 0.28867895159879403,
+      "val_mean_iou": 0.5456401969574516
+    }
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "identity": "a2506df350143aade2ad9f0726d8fbbfb85bb5f2dd7961a97879da68d5e9e0c9",
+  "complete": true,
+  "best_epoch": 9,
+  "best_validation_loss": 0.8643809893856877,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1925794397081648,
+      "validation_loss": 1.345591019893038,
+      "seconds": 1.0243938999992679
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1086232378369285,
+      "validation_loss": 1.1973387054775073,
+      "seconds": 1.0153712000028463
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0392174607231504,
+      "validation_loss": 0.9614240440769471,
+      "seconds": 1.012215999995533
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0746047298113506,
+      "validation_loss": 0.8861813130586044,
+      "seconds": 1.0153377000024193
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0004932426270985,
+      "validation_loss": 0.9651221080102782,
+      "seconds": 1.016667600000801
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9713538714817592,
+      "validation_loss": 0.980929428252621,
+      "seconds": 1.0138590999995358
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.946478579725538,
+      "validation_loss": 0.887737594652867,
+      "seconds": 1.0184226999990642
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9960087480999175,
+      "validation_loss": 0.8976003778153572,
+      "seconds": 1.0167642999949749
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9667525461741856,
+      "validation_loss": 0.8643809893856877,
+      "seconds": 1.0179370999976527
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9331728390284947,
+      "validation_loss": 0.9161143993985825,
+      "seconds": 1.0145527000058792
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.9940252814974103,
+      "validation_loss": 0.8761630153310471,
+      "seconds": 1.0145943999959854
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.9557225647426787,
+      "validation_loss": 0.8659458108570265,
+      "seconds": 1.0168034999951487
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.9059745612598601,
+      "validation_loss": 0.8948254101518271,
+      "seconds": 1.0160292999935336
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.9095438434964135,
+      "validation_loss": 0.8997311453888381,
+      "seconds": 1.0151266999964719
+    }
+  ],
+  "peak_mib": 3717.4,
+  "best_sha256": "86aaca97b2787bcc337c9f2ac51109e987ada82fefb3a5975123789e236b0eb2"
+}

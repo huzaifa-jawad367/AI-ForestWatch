@@ -1,0 +1,195 @@
+{
+  "references": [
+    {
+      "region": "karak",
+      "finite_fraction": 0.0,
+      "finite_values": [],
+      "interpretation": "unverified FNF reference; not the missing historical GroundTruth raster"
+    },
+    {
+      "region": "hangu",
+      "finite_fraction": 0.0,
+      "finite_values": [],
+      "interpretation": "unverified FNF reference; not the missing historical GroundTruth raster"
+    },
+    {
+      "region": "kohistan",
+      "finite_fraction": 1.0,
+      "finite_values": [
+        0.0,
+        1.0
+      ],
+      "interpretation": "unverified FNF reference; not the missing historical GroundTruth raster"
+    }
+  ],
+  "crop_matches": [
+    {
+      "source_id": "karak_2015_1.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_63.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_30.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_45.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_64.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_10.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_38.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "karak_2015_7.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_19.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_10.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_18.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_30.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_37.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_4.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_1.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "hangu_2015_25.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_1.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_76.pkl",
+      "split": "train",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_102.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_7.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_117.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_178.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_144.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    },
+    {
+      "source_id": "kohistan_2015_160.pkl",
+      "split": "val",
+      "matches": [],
+      "match_count": 0,
+      "method": "three nonzero anchors; matching 5x5 patches and complete 11-band tile at atol 1e-7 / rtol 1e-6"
+    }
+  ]
+}

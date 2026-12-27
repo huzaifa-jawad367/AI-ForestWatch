@@ -1,0 +1,49 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.14.0.dev20260627+cu132",
+  "seed": 42,
+  "archived_counts": {
+    "karak": {
+      "tn": 2775121,
+      "fp": 138047,
+      "fn": 271119,
+      "tp": 232887,
+      "forest_iou": 0.36272239207666657
+    },
+    "hangu": {
+      "tn": 1430274,
+      "fp": 260107,
+      "fn": 30623,
+      "tp": 41182,
+      "forest_iou": 0.12407505603895008
+    },
+    "kohistan": {
+      "tn": 6393498,
+      "fp": 606072,
+      "fn": 1079843,
+      "tp": 2276723,
+      "forest_iou": 0.5745473091410318
+    }
+  },
+  "models": {
+    "unet": {
+      "steps": 60,
+      "initial_loss": 1.2890453338623047,
+      "final_loss": 0.11878848075866699,
+      "synthetic_forest_iou": 1.0,
+      "seconds_per_step": 0.024652151666638627,
+      "peak_mib": 922.5,
+      "unlabelled_hls_forward_passes": 2
+    },
+    "prithvi": {
+      "steps": 60,
+      "initial_loss": 1.3019914627075195,
+      "final_loss": 0.029233932495117188,
+      "synthetic_forest_iou": 0.9863045700102204,
+      "seconds_per_step": 0.00176305999999992,
+      "peak_mib": 1250.1,
+      "unlabelled_hls_forward_passes": 2,
+      "encoder_loaded_mib": 1162.4
+    }
+  }
+}

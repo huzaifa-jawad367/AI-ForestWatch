@@ -1,0 +1,58 @@
+[
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\run_suite.py",
+    "sha256": "9beed39909c7b71e04599dea8ff7ec9b8f02df1632b7030a6bfeb35690ba682f"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\run_pair.py",
+    "sha256": "6121d267049ffc657b4ea679471f3240afcb310ee14909a95f16f998b02be189"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\tune.py",
+    "sha256": "76daa1293a7f5ddd336c6c72238e1613accdd9f4185619a24411bc52b11e3475"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\utils\\lr_scheduler.py",
+    "sha256": "800604e54008f17cb503126ec0e88d55e6510391271e6e5b1a2bc343d0a3c8a7"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\base\\base_trainer.py",
+    "sha256": "062ff486ba6272c25039ddfb65737c18b703a6b7d979982b91b7bd7264ea60d1"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\architecture-improvement\\models.py",
+    "sha256": "77e00e8d19a5591df7115d7b169a68bece63cc8d3a8e5d631c66ce434610fb9f"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\architecture-improvement\\run_trial.py",
+    "sha256": "131bdef79ad8abc95b13842020c1182c09b1443f1a9392013f8c9f7a48e9b8e1"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\run_experiment_B.py",
+    "sha256": "44f158b050592723ad8cd38b65e5c6d7fdabe10d04f80b7ca83ebf25e2f7e39b"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\early_step_trainer.py",
+    "sha256": "270d6f717650cd11dc9622040e95bae3e6bd77bb7dd63439f46536075183ff66"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\model\\models\\unet.py",
+    "sha256": "e205e3101b621b4c3cdf242e6aedb311cd780aebf315444257d203ae94fbab21"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\model\\models\\segformer.py",
+    "sha256": "9f3416bcb56c387bbfd8505349c460e287f445979470da9256df52fec56ac385"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\base\\base_dataset.py",
+    "sha256": "18010152514cca5f8ca7451cd8d8952f07da9728ce9c3128e4ccc94b3dcf4d9a"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\data_loader\\data_loaders.py",
+    "sha256": "5005b1b77ea087fba943401771acd4a0aadd0c7498880d92c9aae728527f495f"
+  },
+  {
+    "source": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\model\\loss.py",
+    "sha256": "6f1e9cb8b3f3b77b7e8bdd9932e676a47e1ade79c76b3aa8d8478c3ad441d140"
+  }
+]

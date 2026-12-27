@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "architecture": "UNetSE",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 61,
+  "runtime_seconds": 7.403605199999902,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.16715265131293647,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetSE_MS_v3\\UNetSE\\unet-se-ms-s42-smoke\\checkpoints\\best_val_loss.pth",
+      "sha256": "d12fd07375b344aef7d139fd04d285b4e9f5f7575efb4b4b63b289cbac35d82c"
+    },
+    "best_val_forest_iou": {
+      "value": 0.0,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetSE_MS_v3\\UNetSE\\unet-se-ms-s42-smoke\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "de33a319806b3bbf7e16979634448cb55083cd45776239c023c61a0bbb70348e"
+    },
+    "best_val_miou": {
+      "value": 0.36816805204086767,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetSE_MS_v3\\UNetSE\\unet-se-ms-s42-smoke\\checkpoints\\best_val_miou.pth",
+      "sha256": "f1ad85bcc5108596e9f2034716055880b2fffea3961e9e0c50dddf82cefa8133"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetSE_MS_v3\\UNetSE\\unet-se-ms-s42-smoke\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 0,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116
+}

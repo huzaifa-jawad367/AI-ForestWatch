@@ -1,0 +1,5 @@
+{
+  "error": "RuntimeError('Trial rgb-reference failed; see suite-error.txt; stopped instead of propagating an invalid ranking')",
+  "time_unix": 1792671667.3968656,
+  "action": "suite"
+}

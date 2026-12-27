@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "baseline_validation_metrics_reproduced": true,
+  "all_checked_gradient_groups_finite_and_nonzero": true,
+  "all_audit_document_links_exist": true,
+  "validation_valid_pixels": 5707718,
+  "training_updates": 0
+}

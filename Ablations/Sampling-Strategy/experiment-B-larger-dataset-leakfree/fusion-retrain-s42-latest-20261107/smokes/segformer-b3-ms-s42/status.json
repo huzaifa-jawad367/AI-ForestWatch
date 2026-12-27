@@ -1,0 +1,5 @@
+{
+  "stage": "smoke_completed",
+  "optimizer_steps": 2,
+  "epochs": 0.004301075268817204
+}

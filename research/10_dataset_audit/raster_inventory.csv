@@ -1,0 +1,59 @@
+path,shape,affine_tags,tiff_datetime,filename_years
+all_billion_tree_regions\landsat-8\muzaffarabad\landsat8_2014_region_muzaffarabad.tif,"(5872, 4698, 11)",True,,2014
+all_billion_tree_regions\landsat-8\muzaffarabad\landsat8_2015_region_muzaffarabad.tif,"(5872, 4698, 11)",True,,2015
+all_billion_tree_regions\landsat-8\muzaffarabad\landsat8_20211_region_muzaffarabad.tif,"(5872, 4698, 11)",True,,2021
+all_billion_tree_regions\landsat-8\test_data\landsat8_2015_region_muzaffarabad.tif,"(1629, 1782, 11)",True,,2015
+all_billion_tree_regions\landsat-8\test_data\landsat8_2016_region_abbottabad.tif,"(2472, 2490, 11)",True,,2016
+all_billion_tree_regions\landsat-8\test_data\landsat8_2017_region_abbottabad.tif,"(2472, 2490, 11)",True,,2017
+all_billion_tree_regions\landsat-8\test_data\landsat8_2020_region_muzaf.tif,"(1149, 1422, 11)",True,,2020
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_abbottabad.tif,"(2472, 2490)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_battagram.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_buner.tif,"(2573, 2576)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_chitral.tif,"(3688, 2398)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_hangu.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_haripur.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_karak.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_kohat.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_kohistan.tif,"(4438, 5737)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_lower_dir.tif,"(1998, 3132)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_malakand.tif,"(1321, 2692)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_mansehra.tif,"(4375, 6042)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_nowshehra.tif,"(3140, 3560)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_shangla.tif,"(2892, 2239)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_swat.tif,"(5955, 3450)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_tor_ghar.tif,"(1975, 1028)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\fnf_self_2015_region_upper_dir.tif,"(4293, 3804)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_abbottabad.tif,"(2472, 2490, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_battagram.tif,"(1855, 2923, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_buner.tif,"(2573, 2576, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_chitral.tif,"(3688, 2398, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_hangu.tif,"(1788, 3322, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_haripur.tif,"(3140, 3560, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_karak.tif,"(2635, 3291, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_kohat.tif,"(3104, 4367, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_kohistan.tif,"(4438, 5737, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_lower_dir.tif,"(1998, 3132, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_malakand.tif,"(1321, 2692, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_mansehra.tif,"(4375, 6042, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_nowshehra.tif,"(1981, 2600, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_shangla.tif,"(2892, 2239, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_swat.tif,"(5955, 3450, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_tor_ghar.tif,"(1975, 1028, 12)",True,,2015
+all_billion_tree_regions\landsat-8\train_data\landsat8_2015_region_upper_dir.tif,"(4293, 3804, 12)",True,,2015
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\abbottabad_shapefile.tif,"(2061, 2075)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\battagram_shapefile.tif,"(1545, 2437)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\buner_shapefile.tif,"(2145, 2147)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\chitral_shapefile.tif,"(3074, 1998)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\hangu_shapefile.tif,"(1490, 2768)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\haripur_shapefile.tif,"(2617, 2967)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\karak_shapefile.tif,"(2196, 2743)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\kohat_shapefile.tif,"(2587, 3639)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\kohistan_shapefile.tif,"(3698, 4780)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\lower_dir_shapefile.tif,"(1665, 2610)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\malakand_shapefile.tif,"(1101, 2243)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\mansehra_shapefile.tif,"(3646, 5036)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\nowshehra_shapefile.tif,"(1651, 2167)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\shangla_shapefile.tif,"(2410, 1866)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\swat_shapefile.tif,"(4963, 2875)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\tor_ghar_shapefile.tif,"(1646, 857)",True,,
+District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\District_Shapefiles_as_Clipping_bands\upper_dir_shapefile.tif,"(3577, 3170)",True,,

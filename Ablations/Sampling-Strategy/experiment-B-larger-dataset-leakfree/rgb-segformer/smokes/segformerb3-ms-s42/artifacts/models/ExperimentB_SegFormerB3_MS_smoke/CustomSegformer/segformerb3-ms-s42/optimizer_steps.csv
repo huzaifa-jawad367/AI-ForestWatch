@@ -1,0 +1,3 @@
+run_id,global_step,budget_epoch,epoch,learning_rate,batch_loss_weighted_focal,batch_common_unweighted_focal,preclip_grad_norm,clip_threshold,clipped,crops_this_step,crops_seen,source_exposures_cumulative,unique_training_sources_seen,data_loader_wait_seconds,step_wall_seconds,elapsed_seconds,scheduler_epoch_position
+segformerb3-ms-s42,1,0.002150537634408602,1,4.3010752688172045e-08,0.2568110525608063,0.2682972756961747,4.7074456214904785,0.5,True,32,32,32,32,0.1742245999921579,1.061128600005759,1.3825802000064868,1
+segformerb3-ms-s42,2,0.004301075268817204,1,8.602150537634409e-08,0.28107160329818726,0.28662584770602234,6.009191513061523,0.5,True,32,64,64,61,0.14000700000906363,0.11924070000532083,5.817201199999545,2

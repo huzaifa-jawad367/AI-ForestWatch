@@ -1,0 +1,231 @@
+[
+  {
+    "region": "karak",
+    "imagery": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_karak.tif",
+      "width": 3291,
+      "height": 2635,
+      "shape": [
+        2635,
+        3291,
+        12
+      ],
+      "axes": "YXS",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        70.74861683140115,
+        33.37757811792391,
+        0.0
+      ],
+      "band_descriptions": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "BQA"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "1dc44a8a28cda45de0ba1446918339b48949f1c0d7cfdd09619631de01dd9556"
+    },
+    "available_fnf": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_karak.tif",
+      "width": 3560,
+      "height": 3140,
+      "shape": [
+        3140,
+        3560
+      ],
+      "axes": "YX",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        72.4738313345527,
+        34.45488272240425,
+        0.0
+      ],
+      "band_descriptions": [
+        "classification"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "7e18241f4dbd69e3f3e72e5bbea192718754ae37b8fdd0ca627b8517d58e0368"
+    },
+    "available_fnf_origin_matches_imagery": false,
+    "fnf_is_training_ground_truth": "not established; historical generator points to missing GroundTruth/{region}_2015.tif",
+    "available_fnf_values": [
+      null
+    ]
+  },
+  {
+    "region": "hangu",
+    "imagery": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_hangu.tif",
+      "width": 3322,
+      "height": 1788,
+      "shape": [
+        1788,
+        3322,
+        12
+      ],
+      "axes": "YXS",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        70.48922829311165,
+        33.61024177651087,
+        0.0
+      ],
+      "band_descriptions": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "BQA"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "2dde8aa2cbb67ef84f37a0d28ea32a1e82bd020bd2da547b99fd58b2515fe4cc"
+    },
+    "available_fnf": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_hangu.tif",
+      "width": 3560,
+      "height": 3140,
+      "shape": [
+        3140,
+        3560
+      ],
+      "axes": "YX",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        72.4738313345527,
+        34.45488272240425,
+        0.0
+      ],
+      "band_descriptions": [
+        "classification"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "7e18241f4dbd69e3f3e72e5bbea192718754ae37b8fdd0ca627b8517d58e0368"
+    },
+    "available_fnf_origin_matches_imagery": false,
+    "fnf_is_training_ground_truth": "not established; historical generator points to missing GroundTruth/{region}_2015.tif",
+    "available_fnf_values": [
+      null
+    ]
+  },
+  {
+    "region": "kohistan",
+    "imagery": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_kohistan.tif",
+      "width": 5737,
+      "height": 4438,
+      "shape": [
+        4438,
+        5737,
+        12
+      ],
+      "axes": "YXS",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        72.68426168985769,
+        35.89039054642724,
+        0.0
+      ],
+      "band_descriptions": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "BQA"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "a13c5e1f7b606b62183eb3a49ff9294170ae9cd6597ecde4f88adf121dcae8b9"
+    },
+    "available_fnf": {
+      "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_kohistan.tif",
+      "width": 5737,
+      "height": 4438,
+      "shape": [
+        4438,
+        5737
+      ],
+      "axes": "YX",
+      "pixel_scale": [
+        0.00022457882102988038,
+        0.00022457882102988038,
+        0.0
+      ],
+      "tiepoint": [
+        0.0,
+        0.0,
+        0.0,
+        72.68426168985769,
+        35.89039054642724,
+        0.0
+      ],
+      "band_descriptions": [
+        "classification"
+      ],
+      "acquisition_date": "not established; filename year 2015 is not an acquisition date",
+      "sha256": "a7462c538b6584b31d585025fb0198a2cc57472fdfd8abb4dbe73cb42e855a42"
+    },
+    "available_fnf_origin_matches_imagery": true,
+    "fnf_is_training_ground_truth": "not established; historical generator points to missing GroundTruth/{region}_2015.tif",
+    "available_fnf_values": [
+      0.0,
+      1.0
+    ]
+  }
+]

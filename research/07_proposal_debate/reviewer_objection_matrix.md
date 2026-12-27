@@ -1,0 +1,17 @@
+# Reviewer objection matrix
+
+“Gating” is fatal to the specified claim until resolved. “Addressable” permits a narrower claim or new evidence. “Presentation” requires clarity, not new empirical support. Agreement is editorial judgment, not evidence.
+
+| Dispute | Claim at risk | Strongest objection and severity | Evidence/repair required |
+| --- | --- | --- | --- |
+| A | Accuracy-led retention universally worsens Forest recall; forest cost study adds novel method | Gating for universality and causal training interpretation. Only eight fixed recipe trajectories on reused archive; general imbalance and cutoffs already known. | Paired source/hard counts at same cutoff, narrower saved-policy claim, comparators N20/N22; independent trajectories/population for generality. |
+| B | Regional rules generalize, Karak lead robust | Gating for transfer, addressable as case. Source removal reverses two high-recall comparisons. | Distinct protected support and equally informed global comparator. Show actual prevalence and common-prior curve and tile influence. |
+| C | A single break-even applies to deployment | Gating for operational interpretation. Eq. (ΔFP + r ΔFN) uses scenario weights, not stakeholder valuations. RGB MFF+SE and source weighting undermine universal ratio. | Show numerator and denominator; class/support uncertainty and per-source estimates. Stakeholder or validated endpoint for real cost claim. |
+| D | Prior paper reproduced and multi-window context causes metric shift | Gating for attribution. P6-01 fixes quadrant outputs and changes only support/weights. | Verify legacy evaluator and independent checkpoint effect; match actual per-window scores for context. No assumed raster stride. |
+| E | Common omissions prove wrong labels; few flips demonstrate universally fragile IoU | Gating for reference inference. Shared labels/inputs create correlated errors, synthetic changes are adversarial and scenario-specific. | Class-condition by known transition and source. Independent dated blind review for correctness, metric-specific bounds and credible constraints. |
+| F | A selector can reach oracle or margin is a novel baseline win | Gating for method claim. Computed margin rule collapses to mean2 for oppositely classified outputs outside ties. | Same information access, best single and fixed stacks, protected sources, distinct prospective feature and measured forwards/time. |
+| G | Full-width MFF+SE trains faster because mff4 restores depth | Gating for cause; addressable scoped timing. One paired seed, incomplete factorial, target-dependent clock. | Multiple targets, comparable hardware/steps and sham perturbation; complete matched controls only if warranted. |
+| H | Additional bands themselves cause scene-specific gains | Gating for physical attribution. Checkpoint, optimization and input projection change together. | Matched controls with physical bands vs indices, observable strata and common operating cost; independent date/source for transfer. |
+| All | Retrospective held-out archive is untouched, or a strong numerical result is a submission decision | Gating for confirmatory scope, presentation for readiness | Explicit role separation and prior inspection, no test fitting, advisor chooses claims; use official criteria as context. |
+
+[Debate](research_proposal_debate.md) · [Phase 6 assumption audit](../06_hypothesis_validation/methodological_assumption_audit.md)

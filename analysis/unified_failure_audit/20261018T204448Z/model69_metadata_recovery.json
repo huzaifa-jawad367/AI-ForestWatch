@@ -1,0 +1,10 @@
+{
+  "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\models\\model_69_topologyENC_4_DEC_4_lr1e-06_bands18.pt",
+  "sha256": "0f7d4353e1507e93ee8b835c0da4a734c99288a4abdf43164369adf5be3aecd8",
+  "container_type": "OrderedDict",
+  "entries": 138,
+  "all_entries_tensors": true,
+  "training_membership_recovered": false,
+  "preprocessing_uncertainty": true,
+  "search": "literal model_69/model69/69_topology search outside generated experiments and saved outputs; existing diagnostics provide validated raw inference path; no membership manifest recovered"
+}

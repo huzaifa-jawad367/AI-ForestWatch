@@ -1,0 +1,23 @@
+{
+  "name": "full-mff-only",
+  "architecture": {
+    "input_channels": 18,
+    "num_classes": 2,
+    "topology": "ENC_4_DEC_4",
+    "use_mff": true,
+    "use_se": false,
+    "full_width": true,
+    "residual_mff": false,
+    "identity_se": false,
+    "se_reduction": 16,
+    "dropout_p": 0.6,
+    "se_flags": {
+      "input": false,
+      "encoder": false,
+      "decoder": false,
+      "bottleneck": false
+    }
+  },
+  "hypothesis": "Complete the Vanilla/SE/MFF/MFF+SE factorial at full original skip widths and matched SE placement.",
+  "augmentation": "A1"
+}

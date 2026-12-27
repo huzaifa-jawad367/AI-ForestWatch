@@ -1,0 +1,205 @@
+{
+  "stage": "finished",
+  "started_utc": "2026-12-21T23:13:38.013426+00:00",
+  "jobs": [
+    {
+      "district": "karak",
+      "architecture": "UNetMFF",
+      "seed": 42,
+      "run_id": "karak-unetmff-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetMFFSE",
+      "seed": 42,
+      "run_id": "karak-unetmffse-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "CustomSegformer",
+      "seed": 42,
+      "run_id": "karak-customsegformer-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFF",
+      "seed": 42,
+      "run_id": "hangu-unetmff-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFFSE",
+      "seed": 42,
+      "run_id": "hangu-unetmffse-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "CustomSegformer",
+      "seed": 42,
+      "run_id": "hangu-customsegformer-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFF",
+      "seed": 42,
+      "run_id": "kohistan-unetmff-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFFSE",
+      "seed": 42,
+      "run_id": "kohistan-unetmffse-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "CustomSegformer",
+      "seed": 42,
+      "run_id": "kohistan-customsegformer-ms-s42",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetMFF",
+      "seed": 123,
+      "run_id": "karak-unetmff-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetMFFSE",
+      "seed": 123,
+      "run_id": "karak-unetmffse-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "CustomSegformer",
+      "seed": 123,
+      "run_id": "karak-customsegformer-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFF",
+      "seed": 123,
+      "run_id": "hangu-unetmff-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFFSE",
+      "seed": 123,
+      "run_id": "hangu-unetmffse-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "hangu",
+      "architecture": "CustomSegformer",
+      "seed": 123,
+      "run_id": "hangu-customsegformer-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFF",
+      "seed": 123,
+      "run_id": "kohistan-unetmff-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFFSE",
+      "seed": 123,
+      "run_id": "kohistan-unetmffse-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "CustomSegformer",
+      "seed": 123,
+      "run_id": "kohistan-customsegformer-ms-s123",
+      "state": "completed"
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetMFF",
+      "seed": 2024,
+      "run_id": "karak-unetmff-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-21T23:21:33.025584+00:00"
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetMFFSE",
+      "seed": 2024,
+      "run_id": "karak-unetmffse-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T00:06:52.964308+00:00"
+    },
+    {
+      "district": "karak",
+      "architecture": "CustomSegformer",
+      "seed": 2024,
+      "run_id": "karak-customsegformer-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T00:39:54.485143+00:00"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFF",
+      "seed": 2024,
+      "run_id": "hangu-unetmff-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T01:36:18.062716+00:00"
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetMFFSE",
+      "seed": 2024,
+      "run_id": "hangu-unetmffse-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T02:47:04.481132+00:00"
+    },
+    {
+      "district": "hangu",
+      "architecture": "CustomSegformer",
+      "seed": 2024,
+      "run_id": "hangu-customsegformer-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T03:19:22.429624+00:00"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFF",
+      "seed": 2024,
+      "run_id": "kohistan-unetmff-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T04:17:50.152113+00:00"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetMFFSE",
+      "seed": 2024,
+      "run_id": "kohistan-unetmffse-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T05:21:34.390873+00:00"
+    },
+    {
+      "district": "kohistan",
+      "architecture": "CustomSegformer",
+      "seed": 2024,
+      "run_id": "kohistan-customsegformer-ms-s2024",
+      "state": "completed",
+      "updated_utc": "2026-12-22T05:53:32.432020+00:00"
+    }
+  ],
+  "ended_utc": "2026-12-22T05:59:05.987397+00:00"
+}

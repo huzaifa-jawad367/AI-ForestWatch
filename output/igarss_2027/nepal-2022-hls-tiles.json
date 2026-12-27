@@ -1,0 +1,5953 @@
+{
+  "spec_sha256": "6bc284a39faff89b641a3789871fb5dc247566e059b85493bcb33b6118b91d4b",
+  "reference_fingerprints": {
+    "NP/achham": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "4f6ae061208037f7a68239b2cce90ec7b0c5b3044e67054fef9f184ef22d3bda"
+    ],
+    "NP/baitadi": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "ba615240eb030509a33e957aa64c0e2a051d747abc4f73aaa5cc2f61abde1630"
+    ],
+    "NP/bajhang": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "0bc60d6caf9d5ff3c0d7755265c371100883bb0a1168297b297efc7d5a61b3b4"
+    ],
+    "NP/bajura": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "677679abe759d4fecf078e8992c8b8410ee4512986e641b2c803109b557f7dee"
+    ],
+    "NP/dadeldhura": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "bdd36336dcd1f19d487937556669d199b8db6aa66c5ec55d08b9b48aab874b5d"
+    ],
+    "NP/darchula": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "fb7d81a3dafa9f61f0f9e98268554b6e8c6b0c3c150b8a39d237d92506bb5e7c"
+    ],
+    "NP/doti": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "427b929f7f5fff86ff0cde00efa45c2bb289ae30ddd394ac610c54ca67b12ed8"
+    ],
+    "NP/kailali": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "aeb9316750bfb92eeea388378da7df3adcacff1e07e1c6ba33f8116284fb27db"
+    ],
+    "NP/kanchanpur": [
+      "acd98a7decdf10927f206b820f6a38049c64e4c4e469337176736e523b773f99",
+      "8ce28a102ac9931a81203d9d06e4e24f5f0b51b75522800fd8408dee88af9eb4"
+    ]
+  },
+  "block_roles": {
+    "NP-41-241": "train",
+    "NP-34-246": "train",
+    "NP-31-236": "train",
+    "NP-38-239": "train",
+    "NP-33-237": "train",
+    "NP-39-246": "train",
+    "NP-36-234": "train",
+    "NP-36-245": "train",
+    "NP-38-241": "train",
+    "NP-30-237": "train",
+    "NP-40-240": "train",
+    "NP-38-244": "train",
+    "NP-38-238": "train",
+    "NP-32-238": "train",
+    "NP-34-235": "train",
+    "NP-42-244": "train",
+    "NP-37-241": "train",
+    "NP-42-246": "train",
+    "NP-37-245": "train",
+    "NP-37-237": "train",
+    "NP-40-245": "train",
+    "NP-38-234": "train",
+    "NP-37-238": "train",
+    "NP-39-239": "train",
+    "NP-34-242": "train",
+    "NP-39-247": "train",
+    "NP-38-242": "train",
+    "NP-35-244": "train",
+    "NP-38-236": "train",
+    "NP-34-241": "train",
+    "NP-36-238": "train",
+    "NP-30-238": "train",
+    "NP-40-237": "train",
+    "NP-36-247": "train",
+    "NP-35-242": "train",
+    "NP-36-242": "train",
+    "NP-39-245": "train",
+    "NP-36-243": "train",
+    "NP-33-236": "train",
+    "NP-40-246": "train",
+    "NP-41-243": "train",
+    "NP-37-248": "train",
+    "NP-35-246": "train",
+    "NP-40-244": "train",
+    "NP-33-244": "train",
+    "NP-32-240": "train",
+    "NP-39-242": "train",
+    "NP-31-238": "train",
+    "NP-39-244": "train",
+    "NP-32-243": "train",
+    "NP-32-244": "train",
+    "NP-38-240": "train",
+    "NP-31-239": "train",
+    "NP-33-242": "train",
+    "NP-35-236": "train",
+    "NP-36-248": "train",
+    "NP-37-239": "train",
+    "NP-40-243": "train",
+    "NP-40-239": "train",
+    "NP-39-241": "train",
+    "NP-35-240": "train",
+    "NP-36-246": "train",
+    "NP-33-239": "train",
+    "NP-34-237": "train",
+    "NP-35-239": "train",
+    "NP-35-241": "train",
+    "NP-41-245": "train",
+    "NP-34-244": "train",
+    "NP-35-237": "train",
+    "NP-41-242": "train",
+    "NP-37-246": "train",
+    "NP-41-244": "train",
+    "NP-37-242": "train",
+    "NP-37-236": "train",
+    "NP-42-242": "train",
+    "NP-36-240": "train",
+    "NP-33-241": "validation",
+    "NP-39-238": "validation",
+    "NP-38-245": "validation",
+    "NP-39-240": "validation",
+    "NP-37-234": "validation",
+    "NP-36-244": "validation",
+    "NP-32-242": "validation",
+    "NP-35-238": "validation",
+    "NP-40-242": "validation",
+    "NP-40-238": "validation",
+    "NP-36-236": "validation",
+    "NP-42-243": "validation",
+    "NP-38-235": "validation",
+    "NP-42-245": "validation",
+    "NP-34-236": "validation",
+    "NP-35-243": "validation",
+    "NP-31-237": "validation",
+    "NP-33-238": "validation",
+    "NP-36-241": "validation",
+    "NP-37-240": "test",
+    "NP-34-240": "test",
+    "NP-35-235": "test",
+    "NP-36-235": "test",
+    "NP-37-244": "test",
+    "NP-33-235": "test",
+    "NP-42-241": "test",
+    "NP-38-246": "test",
+    "NP-38-237": "test",
+    "NP-37-235": "test",
+    "NP-37-247": "test",
+    "NP-32-241": "test",
+    "NP-32-239": "test",
+    "NP-34-239": "test",
+    "NP-32-236": "test",
+    "NP-33-243": "test",
+    "NP-34-238": "test",
+    "NP-41-237": "test",
+    "NP-35-245": "test",
+    "NP-32-237": "test",
+    "NP-39-243": "test",
+    "NP-37-243": "test",
+    "NP-34-245": "test",
+    "NP-34-243": "test",
+    "NP-33-245": "test",
+    "NP-41-246": "test",
+    "NP-36-237": "test",
+    "NP-40-241": "test",
+    "NP-33-240": "test",
+    "NP-38-243": "test",
+    "NP-35-247": "test",
+    "NP-36-239": "test"
+  },
+  "candidate_count": 435,
+  "export_tiles": [
+    {
+      "tile_id": "NP-76-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3218880,
+        517440,
+        3225600
+      ],
+      "block": "NP-38-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50153,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3198720,
+        537600,
+        3205440
+      ],
+      "block": "NP-39-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45088,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-82-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3185280,
+        557760,
+        3192000
+      ],
+      "block": "NP-41-237",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 28223,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-76-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3239040,
+        517440,
+        3245760
+      ],
+      "block": "NP-38-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30537,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3225600,
+        530880,
+        3232320
+      ],
+      "block": "NP-39-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-80-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3239040,
+        544320,
+        3245760
+      ],
+      "block": "NP-40-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 26708,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-81-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3225600,
+        551040,
+        3232320
+      ],
+      "block": "NP-40-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 39185,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3205440,
+        544320,
+        3212160
+      ],
+      "block": "NP-40-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44372,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-76-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3205440,
+        517440,
+        3212160
+      ],
+      "block": "NP-38-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29217,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3205440,
+        537600,
+        3212160
+      ],
+      "block": "NP-39-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-78-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3212160,
+        530880,
+        3218880
+      ],
+      "block": "NP-39-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3225600,
+        537600,
+        3232320
+      ],
+      "block": "NP-39-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-81-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3192000,
+        551040,
+        3198720
+      ],
+      "block": "NP-40-237",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40763,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3198720,
+        544320,
+        3205440
+      ],
+      "block": "NP-40-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 43978,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-76-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3232320,
+        517440,
+        3239040
+      ],
+      "block": "NP-38-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 41333,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-81-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3218880,
+        551040,
+        3225600
+      ],
+      "block": "NP-40-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42912,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3239040,
+        537600,
+        3245760
+      ],
+      "block": "NP-39-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30506,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3212160,
+        517440,
+        3218880
+      ],
+      "block": "NP-38-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35028,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3239040,
+        524160,
+        3245760
+      ],
+      "block": "NP-38-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3225600,
+        544320,
+        3232320
+      ],
+      "block": "NP-40-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3205440,
+        524160,
+        3212160
+      ],
+      "block": "NP-38-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3212160,
+        537600,
+        3218880
+      ],
+      "block": "NP-39-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3225600,
+        517440,
+        3232320
+      ],
+      "block": "NP-38-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45676,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3212160,
+        544320,
+        3218880
+      ],
+      "block": "NP-40-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42636,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3239040,
+        530880,
+        3245760
+      ],
+      "block": "NP-39-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40797,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3212160,
+        524160,
+        3218880
+      ],
+      "block": "NP-38-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3245760,
+        524160,
+        3252480
+      ],
+      "block": "NP-38-241",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29678,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-81-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3232320,
+        551040,
+        3239040
+      ],
+      "block": "NP-40-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 31713,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3198720,
+        524160,
+        3205440
+      ],
+      "block": "NP-38-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40277,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3218880,
+        530880,
+        3225600
+      ],
+      "block": "NP-39-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3225600,
+        524160,
+        3232320
+      ],
+      "block": "NP-38-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3218880,
+        544320,
+        3225600
+      ],
+      "block": "NP-40-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3218880,
+        537600,
+        3225600
+      ],
+      "block": "NP-39-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3205440,
+        530880,
+        3212160
+      ],
+      "block": "NP-39-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-77-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3232320,
+        524160,
+        3239040
+      ],
+      "block": "NP-38-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3198720,
+        530880,
+        3205440
+      ],
+      "block": "NP-39-238",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42356,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-77-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3218880,
+        524160,
+        3225600
+      ],
+      "block": "NP-38-239",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3232320,
+        530880,
+        3239040
+      ],
+      "block": "NP-39-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-80-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3232320,
+        544320,
+        3239040
+      ],
+      "block": "NP-40-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3232320,
+        537600,
+        3239040
+      ],
+      "block": "NP-39-240",
+      "district": "achham",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-69-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3252480,
+        470400,
+        3259200
+      ],
+      "block": "NP-34-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 41452,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3259200,
+        436800,
+        3265920
+      ],
+      "block": "NP-32-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 24318,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-64-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3245760,
+        436800,
+        3252480
+      ],
+      "block": "NP-32-241",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47441,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3279360,
+        477120,
+        3286080
+      ],
+      "block": "NP-35-244",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3272640,
+        483840,
+        3279360
+      ],
+      "block": "NP-35-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 25403,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-66-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3272640,
+        450240,
+        3279360
+      ],
+      "block": "NP-33-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40408,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3252480,
+        477120,
+        3259200
+      ],
+      "block": "NP-35-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 31306,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-65-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3259200,
+        443520,
+        3265920
+      ],
+      "block": "NP-32-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50106,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-68-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3272640,
+        463680,
+        3279360
+      ],
+      "block": "NP-34-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3252480,
+        490560,
+        3259200
+      ],
+      "block": "NP-36-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33744,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3265920,
+        477120,
+        3272640
+      ],
+      "block": "NP-35-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-65-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3245760,
+        443520,
+        3252480
+      ],
+      "block": "NP-32-241",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 37261,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3265920,
+        443520,
+        3272640
+      ],
+      "block": "NP-32-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 38291,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3252480,
+        436800,
+        3259200
+      ],
+      "block": "NP-32-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47956,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-67-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3272640,
+        456960,
+        3279360
+      ],
+      "block": "NP-33-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3252480,
+        456960,
+        3259200
+      ],
+      "block": "NP-33-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 37961,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3272640,
+        470400,
+        3279360
+      ],
+      "block": "NP-34-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-68-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3279360,
+        463680,
+        3286080
+      ],
+      "block": "NP-34-244",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47780,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3265920,
+        450240,
+        3272640
+      ],
+      "block": "NP-33-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-68-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3252480,
+        463680,
+        3259200
+      ],
+      "block": "NP-34-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49386,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3265920,
+        470400,
+        3272640
+      ],
+      "block": "NP-34-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3259200,
+        477120,
+        3265920
+      ],
+      "block": "NP-35-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3259200,
+        450240,
+        3265920
+      ],
+      "block": "NP-33-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3279360,
+        470400,
+        3286080
+      ],
+      "block": "NP-34-244",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3259200,
+        470400,
+        3265920
+      ],
+      "block": "NP-34-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3259200,
+        483840,
+        3265920
+      ],
+      "block": "NP-35-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 43891,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3252480,
+        450240,
+        3259200
+      ],
+      "block": "NP-33-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 36747,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3259200,
+        463680,
+        3265920
+      ],
+      "block": "NP-34-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3252480,
+        483840,
+        3259200
+      ],
+      "block": "NP-35-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49353,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3259200,
+        456960,
+        3265920
+      ],
+      "block": "NP-33-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3265920,
+        463680,
+        3272640
+      ],
+      "block": "NP-34-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3272640,
+        477120,
+        3279360
+      ],
+      "block": "NP-35-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-67-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3265920,
+        456960,
+        3272640
+      ],
+      "block": "NP-33-243",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3252480,
+        443520,
+        3259200
+      ],
+      "block": "NP-32-242",
+      "district": "baitadi",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-79-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3306240,
+        537600,
+        3312960
+      ],
+      "block": "NP-39-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3299520,
+        524160,
+        3306240
+      ],
+      "block": "NP-38-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-74-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3286080,
+        504000,
+        3292800
+      ],
+      "block": "NP-37-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35493,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-77-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3286080,
+        524160,
+        3292800
+      ],
+      "block": "NP-38-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3279360,
+        490560,
+        3286080
+      ],
+      "block": "NP-36-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50137,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-76-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3306240,
+        517440,
+        3312960
+      ],
+      "block": "NP-38-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-75-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3299520,
+        510720,
+        3306240
+      ],
+      "block": "NP-37-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30410,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3265920,
+        483840,
+        3272640
+      ],
+      "block": "NP-35-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 36861,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-75-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3319680,
+        510720,
+        3326400
+      ],
+      "block": "NP-37-247",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 26184,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-80-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3299520,
+        544320,
+        3306240
+      ],
+      "block": "NP-40-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3299520,
+        517440,
+        3306240
+      ],
+      "block": "NP-38-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-79-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3265920,
+        537600,
+        3272640
+      ],
+      "block": "NP-39-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 43810,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-78-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3319680,
+        530880,
+        3326400
+      ],
+      "block": "NP-39-247",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33505,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3279360,
+        497280,
+        3286080
+      ],
+      "block": "NP-36-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-75-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3272640,
+        510720,
+        3279360
+      ],
+      "block": "NP-37-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-76-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3259200,
+        517440,
+        3265920
+      ],
+      "block": "NP-38-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3292800,
+        524160,
+        3299520
+      ],
+      "block": "NP-38-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-77-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3265920,
+        524160,
+        3272640
+      ],
+      "block": "NP-38-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-71-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3279360,
+        483840,
+        3286080
+      ],
+      "block": "NP-35-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 25589,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3279360,
+        504000,
+        3286080
+      ],
+      "block": "NP-37-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-73-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3252480,
+        497280,
+        3259200
+      ],
+      "block": "NP-36-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33057,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3312960,
+        517440,
+        3319680
+      ],
+      "block": "NP-38-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-78-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3292800,
+        530880,
+        3299520
+      ],
+      "block": "NP-39-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3272640,
+        530880,
+        3279360
+      ],
+      "block": "NP-39-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3265920,
+        490560,
+        3272640
+      ],
+      "block": "NP-36-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3272640,
+        504000,
+        3279360
+      ],
+      "block": "NP-37-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-80-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3312960,
+        544320,
+        3319680
+      ],
+      "block": "NP-40-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3279360,
+        544320,
+        3286080
+      ],
+      "block": "NP-40-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46607,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3259200,
+        530880,
+        3265920
+      ],
+      "block": "NP-39-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42087,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3286080,
+        537600,
+        3292800
+      ],
+      "block": "NP-39-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3292800,
+        557760,
+        3299520
+      ],
+      "block": "NP-41-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29263,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3312960,
+        510720,
+        3319680
+      ],
+      "block": "NP-37-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3252480,
+        504000,
+        3259200
+      ],
+      "block": "NP-37-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44197,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3306240,
+        530880,
+        3312960
+      ],
+      "block": "NP-39-246",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3279360,
+        517440,
+        3286080
+      ],
+      "block": "NP-38-244",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3292800,
+        544320,
+        3299520
+      ],
+      "block": "NP-40-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3259200,
+        524160,
+        3265920
+      ],
+      "block": "NP-38-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3259200,
+        497280,
+        3265920
+      ],
+      "block": "NP-36-242",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3299520,
+        530880,
+        3306240
+      ],
+      "block": "NP-39-245",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3272640,
+        497280,
+        3279360
+      ],
+      "block": "NP-36-243",
+      "district": "bajhang",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3245760,
+        557760,
+        3252480
+      ],
+      "block": "NP-41-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29266,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3259200,
+        544320,
+        3265920
+      ],
+      "block": "NP-40-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-84-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3245760,
+        571200,
+        3252480
+      ],
+      "block": "NP-42-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49158,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-84-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3279360,
+        571200,
+        3286080
+      ],
+      "block": "NP-42-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 38376,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-85-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        571200,
+        3272640,
+        577920,
+        3279360
+      ],
+      "block": "NP-42-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 31614,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-82-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3306240,
+        557760,
+        3312960
+      ],
+      "block": "NP-41-246",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44064,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-85-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        571200,
+        3306240,
+        577920,
+        3312960
+      ],
+      "block": "NP-42-246",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45011,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-85-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        571200,
+        3299520,
+        577920,
+        3306240
+      ],
+      "block": "NP-42-245",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42051,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-80-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3245760,
+        544320,
+        3252480
+      ],
+      "block": "NP-40-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-82-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3265920,
+        557760,
+        3272640
+      ],
+      "block": "NP-41-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-81-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3259200,
+        551040,
+        3265920
+      ],
+      "block": "NP-40-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-83-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3306240,
+        564480,
+        3312960
+      ],
+      "block": "NP-41-246",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-81-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3279360,
+        551040,
+        3286080
+      ],
+      "block": "NP-40-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35990,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-84-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3272640,
+        571200,
+        3279360
+      ],
+      "block": "NP-42-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-81-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3245760,
+        551040,
+        3252480
+      ],
+      "block": "NP-40-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-79-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3252480,
+        537600,
+        3259200
+      ],
+      "block": "NP-39-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-84-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3292800,
+        571200,
+        3299520
+      ],
+      "block": "NP-42-245",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50149,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-80-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3265920,
+        544320,
+        3272640
+      ],
+      "block": "NP-40-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47572,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3245760,
+        537600,
+        3252480
+      ],
+      "block": "NP-39-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-83-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3292800,
+        564480,
+        3299520
+      ],
+      "block": "NP-41-245",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3252480,
+        557760,
+        3259200
+      ],
+      "block": "NP-41-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3286080,
+        557760,
+        3292800
+      ],
+      "block": "NP-41-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47107,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-85-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        571200,
+        3252480,
+        577920,
+        3259200
+      ],
+      "block": "NP-42-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 39708,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-84-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3286080,
+        571200,
+        3292800
+      ],
+      "block": "NP-42-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35413,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-84-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3306240,
+        571200,
+        3312960
+      ],
+      "block": "NP-42-246",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50171,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-83-486",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3265920,
+        564480,
+        3272640
+      ],
+      "block": "NP-41-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3252480,
+        530880,
+        3259200
+      ],
+      "block": "NP-39-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40260,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-81-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        544320,
+        3272640,
+        551040,
+        3279360
+      ],
+      "block": "NP-40-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-78-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        524160,
+        3245760,
+        530880,
+        3252480
+      ],
+      "block": "NP-39-241",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48160,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-83-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3299520,
+        564480,
+        3306240
+      ],
+      "block": "NP-41-245",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3259200,
+        557760,
+        3265920
+      ],
+      "block": "NP-41-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-83-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3279360,
+        564480,
+        3286080
+      ],
+      "block": "NP-41-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-85-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        571200,
+        3259200,
+        577920,
+        3265920
+      ],
+      "block": "NP-42-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49368,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-487",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3272640,
+        557760,
+        3279360
+      ],
+      "block": "NP-41-243",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-79-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        530880,
+        3259200,
+        537600,
+        3265920
+      ],
+      "block": "NP-39-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48286,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-82-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        551040,
+        3279360,
+        557760,
+        3286080
+      ],
+      "block": "NP-41-244",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-84-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        564480,
+        3299520,
+        571200,
+        3306240
+      ],
+      "block": "NP-42-245",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-83-485",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3259200,
+        564480,
+        3265920
+      ],
+      "block": "NP-41-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-80-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        537600,
+        3252480,
+        544320,
+        3259200
+      ],
+      "block": "NP-40-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-83-484",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        557760,
+        3252480,
+        564480,
+        3259200
+      ],
+      "block": "NP-41-242",
+      "district": "bajura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3239040,
+        463680,
+        3245760
+      ],
+      "block": "NP-34-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3239040,
+        456960,
+        3245760
+      ],
+      "block": "NP-33-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-68-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3225600,
+        463680,
+        3232320
+      ],
+      "block": "NP-34-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 41990,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3225600,
+        443520,
+        3232320
+      ],
+      "block": "NP-32-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3239040,
+        450240,
+        3245760
+      ],
+      "block": "NP-33-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-65-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3239040,
+        443520,
+        3245760
+      ],
+      "block": "NP-32-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50041,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-63-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3218880,
+        430080,
+        3225600
+      ],
+      "block": "NP-31-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30145,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3245760,
+        456960,
+        3252480
+      ],
+      "block": "NP-33-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-64-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3218880,
+        436800,
+        3225600
+      ],
+      "block": "NP-32-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3212160,
+        456960,
+        3218880
+      ],
+      "block": "NP-33-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46749,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3245760,
+        450240,
+        3252480
+      ],
+      "block": "NP-33-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48814,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-66-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3232320,
+        450240,
+        3239040
+      ],
+      "block": "NP-33-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3245760,
+        477120,
+        3252480
+      ],
+      "block": "NP-35-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49881,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3232320,
+        470400,
+        3239040
+      ],
+      "block": "NP-34-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50170,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-69-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3239040,
+        470400,
+        3245760
+      ],
+      "block": "NP-34-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3212160,
+        436800,
+        3218880
+      ],
+      "block": "NP-32-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29297,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3232320,
+        443520,
+        3239040
+      ],
+      "block": "NP-32-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3232320,
+        456960,
+        3239040
+      ],
+      "block": "NP-33-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-66-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3218880,
+        450240,
+        3225600
+      ],
+      "block": "NP-33-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3239040,
+        477120,
+        3245760
+      ],
+      "block": "NP-35-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48335,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3245760,
+        470400,
+        3252480
+      ],
+      "block": "NP-34-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49228,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3225600,
+        436800,
+        3232320
+      ],
+      "block": "NP-32-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46559,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3218880,
+        456960,
+        3225600
+      ],
+      "block": "NP-33-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48191,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3245760,
+        463680,
+        3252480
+      ],
+      "block": "NP-34-241",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48366,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3232320,
+        436800,
+        3239040
+      ],
+      "block": "NP-32-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 36016,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3212160,
+        450240,
+        3218880
+      ],
+      "block": "NP-33-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45774,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3225600,
+        456960,
+        3232320
+      ],
+      "block": "NP-33-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-68-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3232320,
+        463680,
+        3239040
+      ],
+      "block": "NP-34-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3218880,
+        443520,
+        3225600
+      ],
+      "block": "NP-32-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-66-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3225600,
+        450240,
+        3232320
+      ],
+      "block": "NP-33-240",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3212160,
+        443520,
+        3218880
+      ],
+      "block": "NP-32-239",
+      "district": "dadeldhura",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33973,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-68-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3306240,
+        463680,
+        3312960
+      ],
+      "block": "NP-34-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33793,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3286080,
+        490560,
+        3292800
+      ],
+      "block": "NP-36-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 43392,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-75-495",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3326400,
+        510720,
+        3333120
+      ],
+      "block": "NP-37-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 37425,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-73-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3292800,
+        497280,
+        3299520
+      ],
+      "block": "NP-36-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3292800,
+        483840,
+        3299520
+      ],
+      "block": "NP-35-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-75-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3292800,
+        510720,
+        3299520
+      ],
+      "block": "NP-37-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 32035,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3299520,
+        463680,
+        3306240
+      ],
+      "block": "NP-34-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47986,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3286080,
+        477120,
+        3292800
+      ],
+      "block": "NP-35-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 38367,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3292800,
+        450240,
+        3299520
+      ],
+      "block": "NP-33-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29265,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-73-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3319680,
+        497280,
+        3326400
+      ],
+      "block": "NP-36-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3319680,
+        483840,
+        3326400
+      ],
+      "block": "NP-35-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45865,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-496",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3333120,
+        504000,
+        3339840
+      ],
+      "block": "NP-37-248",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-495",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3326400,
+        504000,
+        3333120
+      ],
+      "block": "NP-37-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-71-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3306240,
+        483840,
+        3312960
+      ],
+      "block": "NP-35-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3299520,
+        477120,
+        3306240
+      ],
+      "block": "NP-35-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3286080,
+        456960,
+        3292800
+      ],
+      "block": "NP-33-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3292800,
+        470400,
+        3299520
+      ],
+      "block": "NP-34-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-65-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3286080,
+        443520,
+        3292800
+      ],
+      "block": "NP-32-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 27268,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3292800,
+        456960,
+        3299520
+      ],
+      "block": "NP-33-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45134,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-73-497",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3339840,
+        497280,
+        3346560
+      ],
+      "block": "NP-36-248",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 20563,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3319680,
+        504000,
+        3326400
+      ],
+      "block": "NP-37-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45968,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3306240,
+        490560,
+        3312960
+      ],
+      "block": "NP-36-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3286080,
+        463680,
+        3292800
+      ],
+      "block": "NP-34-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45374,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3312960,
+        504000,
+        3319680
+      ],
+      "block": "NP-37-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 27331,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3306240,
+        470400,
+        3312960
+      ],
+      "block": "NP-34-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3299520,
+        490560,
+        3306240
+      ],
+      "block": "NP-36-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3299520,
+        504000,
+        3306240
+      ],
+      "block": "NP-37-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3286080,
+        483840,
+        3292800
+      ],
+      "block": "NP-35-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 43620,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-494",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3319680,
+        490560,
+        3326400
+      ],
+      "block": "NP-36-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3312960,
+        477120,
+        3319680
+      ],
+      "block": "NP-35-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 41293,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-488",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3279360,
+        456960,
+        3286080
+      ],
+      "block": "NP-33-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30460,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-496",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3333120,
+        497280,
+        3339840
+      ],
+      "block": "NP-36-248",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-493",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3312960,
+        497280,
+        3319680
+      ],
+      "block": "NP-36-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-489",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3286080,
+        470400,
+        3292800
+      ],
+      "block": "NP-34-244",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46105,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-492",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3306240,
+        504000,
+        3312960
+      ],
+      "block": "NP-37-246",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45573,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-490",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3292800,
+        477120,
+        3299520
+      ],
+      "block": "NP-35-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-496",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3333120,
+        490560,
+        3339840
+      ],
+      "block": "NP-36-248",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 21277,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3299520,
+        483840,
+        3306240
+      ],
+      "block": "NP-35-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-495",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3326400,
+        490560,
+        3333120
+      ],
+      "block": "NP-36-247",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 42829,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-491",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3299520,
+        470400,
+        3306240
+      ],
+      "block": "NP-34-245",
+      "district": "darchula",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-76-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3245760,
+        517440,
+        3252480
+      ],
+      "block": "NP-38-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 28421,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3205440,
+        483840,
+        3212160
+      ],
+      "block": "NP-35-238",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44082,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-74-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3232320,
+        504000,
+        3239040
+      ],
+      "block": "NP-37-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3245760,
+        504000,
+        3252480
+      ],
+      "block": "NP-37-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49306,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3239040,
+        490560,
+        3245760
+      ],
+      "block": "NP-36-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-69-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3225600,
+        470400,
+        3232320
+      ],
+      "block": "NP-34-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 32051,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-75-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3205440,
+        510720,
+        3212160
+      ],
+      "block": "NP-37-238",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 47181,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3245760,
+        490560,
+        3252480
+      ],
+      "block": "NP-36-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 45644,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-68-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3218880,
+        463680,
+        3225600
+      ],
+      "block": "NP-34-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40531,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3205440,
+        490560,
+        3212160
+      ],
+      "block": "NP-36-238",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3245760,
+        497280,
+        3252480
+      ],
+      "block": "NP-36-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-72-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3218880,
+        490560,
+        3225600
+      ],
+      "block": "NP-36-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3212160,
+        504000,
+        3218880
+      ],
+      "block": "NP-37-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3239040,
+        497280,
+        3245760
+      ],
+      "block": "NP-36-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-75-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3225600,
+        510720,
+        3232320
+      ],
+      "block": "NP-37-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 30854,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3232320,
+        477120,
+        3239040
+      ],
+      "block": "NP-35-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 28959,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3218880,
+        470400,
+        3225600
+      ],
+      "block": "NP-34-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3212160,
+        477120,
+        3218880
+      ],
+      "block": "NP-35-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3218880,
+        497280,
+        3225600
+      ],
+      "block": "NP-36-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-71-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3239040,
+        483840,
+        3245760
+      ],
+      "block": "NP-35-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46592,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3232320,
+        510720,
+        3239040
+      ],
+      "block": "NP-37-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3232320,
+        490560,
+        3239040
+      ],
+      "block": "NP-36-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3212160,
+        470400,
+        3218880
+      ],
+      "block": "NP-34-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40095,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3239040,
+        504000,
+        3245760
+      ],
+      "block": "NP-37-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3212160,
+        497280,
+        3218880
+      ],
+      "block": "NP-36-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3205440,
+        504000,
+        3212160
+      ],
+      "block": "NP-37-238",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49414,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3205440,
+        497280,
+        3212160
+      ],
+      "block": "NP-36-238",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3218880,
+        510720,
+        3225600
+      ],
+      "block": "NP-37-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 36826,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3232320,
+        483840,
+        3239040
+      ],
+      "block": "NP-35-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3212160,
+        483840,
+        3218880
+      ],
+      "block": "NP-35-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3245760,
+        483840,
+        3252480
+      ],
+      "block": "NP-35-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29073,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3225600,
+        497280,
+        3232320
+      ],
+      "block": "NP-36-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-483",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3245760,
+        510720,
+        3252480
+      ],
+      "block": "NP-37-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3212160,
+        510720,
+        3218880
+      ],
+      "block": "NP-37-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-480",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3225600,
+        477120,
+        3232320
+      ],
+      "block": "NP-35-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3218880,
+        477120,
+        3225600
+      ],
+      "block": "NP-35-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-481",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3232320,
+        497280,
+        3239040
+      ],
+      "block": "NP-36-240",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-482",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3239040,
+        510720,
+        3245760
+      ],
+      "block": "NP-37-241",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-479",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3218880,
+        504000,
+        3225600
+      ],
+      "block": "NP-37-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3212160,
+        490560,
+        3218880
+      ],
+      "block": "NP-36-239",
+      "district": "doti",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3192000,
+        456960,
+        3198720
+      ],
+      "block": "NP-33-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 26107,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-469",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3151680,
+        504000,
+        3158400
+      ],
+      "block": "NP-37-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-71-470",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3158400,
+        483840,
+        3165120
+      ],
+      "block": "NP-35-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48549,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-469",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3151680,
+        490560,
+        3158400
+      ],
+      "block": "NP-36-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 31177,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3198720,
+        477120,
+        3205440
+      ],
+      "block": "NP-35-238",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-73-470",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3158400,
+        497280,
+        3165120
+      ],
+      "block": "NP-36-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-69-471",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3165120,
+        470400,
+        3171840
+      ],
+      "block": "NP-34-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 29192,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3171840,
+        490560,
+        3178560
+      ],
+      "block": "NP-36-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-76-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3185280,
+        517440,
+        3192000
+      ],
+      "block": "NP-38-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35861,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3185280,
+        504000,
+        3192000
+      ],
+      "block": "NP-37-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-470",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3158400,
+        517440,
+        3165120
+      ],
+      "block": "NP-38-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49819,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-74-471",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3165120,
+        504000,
+        3171840
+      ],
+      "block": "NP-37-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-76-469",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3151680,
+        517440,
+        3158400
+      ],
+      "block": "NP-38-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 26206,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3178560,
+        470400,
+        3185280
+      ],
+      "block": "NP-34-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-68-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3212160,
+        463680,
+        3218880
+      ],
+      "block": "NP-34-239",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 37164,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-77-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3178560,
+        524160,
+        3185280
+      ],
+      "block": "NP-38-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 49443,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-469",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3151680,
+        510720,
+        3158400
+      ],
+      "block": "NP-37-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-69-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3205440,
+        470400,
+        3212160
+      ],
+      "block": "NP-34-238",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46937,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-72-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3198720,
+        490560,
+        3205440
+      ],
+      "block": "NP-36-238",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 39087,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3185280,
+        497280,
+        3192000
+      ],
+      "block": "NP-36-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-71-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3171840,
+        483840,
+        3178560
+      ],
+      "block": "NP-35-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-471",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3165120,
+        477120,
+        3171840
+      ],
+      "block": "NP-35-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50050,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-68-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3185280,
+        463680,
+        3192000
+      ],
+      "block": "NP-34-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-72-470",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        483840,
+        3158400,
+        490560,
+        3165120
+      ],
+      "block": "NP-36-235",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-70-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3185280,
+        477120,
+        3192000
+      ],
+      "block": "NP-35-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3185280,
+        524160,
+        3192000
+      ],
+      "block": "NP-38-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35020,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-74-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3171840,
+        504000,
+        3178560
+      ],
+      "block": "NP-37-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-469",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3151680,
+        497280,
+        3158400
+      ],
+      "block": "NP-36-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48618,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3192000,
+        504000,
+        3198720
+      ],
+      "block": "NP-37-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44419,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-77-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        517440,
+        3171840,
+        524160,
+        3178560
+      ],
+      "block": "NP-38-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3198720,
+        497280,
+        3205440
+      ],
+      "block": "NP-36-238",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 38504,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3178560,
+        477120,
+        3185280
+      ],
+      "block": "NP-35-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-69-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        463680,
+        3185280,
+        470400,
+        3192000
+      ],
+      "block": "NP-34-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-70-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        470400,
+        3192000,
+        477120,
+        3198720
+      ],
+      "block": "NP-35-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-74-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        497280,
+        3178560,
+        504000,
+        3185280
+      ],
+      "block": "NP-37-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-73-468",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        490560,
+        3144960,
+        497280,
+        3151680
+      ],
+      "block": "NP-36-234",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 21816,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-75-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        504000,
+        3185280,
+        510720,
+        3192000
+      ],
+      "block": "NP-37-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-76-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        510720,
+        3178560,
+        517440,
+        3185280
+      ],
+      "block": "NP-38-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-71-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        477120,
+        3178560,
+        483840,
+        3185280
+      ],
+      "block": "NP-35-236",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-68-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        456960,
+        3192000,
+        463680,
+        3198720
+      ],
+      "block": "NP-34-237",
+      "district": "kailali",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3178560,
+        430080,
+        3185280
+      ],
+      "block": "NP-31-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 35697,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3192000,
+        430080,
+        3198720
+      ],
+      "block": "NP-31-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-66-471",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3165120,
+        450240,
+        3171840
+      ],
+      "block": "NP-33-235",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 24845,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-66-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3192000,
+        450240,
+        3198720
+      ],
+      "block": "NP-33-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3198720,
+        456960,
+        3205440
+      ],
+      "block": "NP-33-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 31659,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-65-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3171840,
+        443520,
+        3178560
+      ],
+      "block": "NP-32-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-61-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        409920,
+        3192000,
+        416640,
+        3198720
+      ],
+      "block": "NP-30-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3185280,
+        430080,
+        3192000
+      ],
+      "block": "NP-31-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-64-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3192000,
+        436800,
+        3198720
+      ],
+      "block": "NP-32-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-64-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3198720,
+        436800,
+        3205440
+      ],
+      "block": "NP-32-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3198720,
+        450240,
+        3205440
+      ],
+      "block": "NP-33-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-65-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3178560,
+        443520,
+        3185280
+      ],
+      "block": "NP-32-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-61-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        409920,
+        3198720,
+        416640,
+        3205440
+      ],
+      "block": "NP-30-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46516,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-62-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        416640,
+        3192000,
+        423360,
+        3198720
+      ],
+      "block": "NP-31-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-64-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3185280,
+        436800,
+        3192000
+      ],
+      "block": "NP-32-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3171840,
+        456960,
+        3178560
+      ],
+      "block": "NP-33-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 40006,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3178560,
+        436800,
+        3185280
+      ],
+      "block": "NP-32-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-62-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        416640,
+        3205440,
+        423360,
+        3212160
+      ],
+      "block": "NP-31-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-65-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3185280,
+        443520,
+        3192000
+      ],
+      "block": "NP-32-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-62-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        416640,
+        3212160,
+        423360,
+        3218880
+      ],
+      "block": "NP-31-239",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-65-475",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3192000,
+        443520,
+        3198720
+      ],
+      "block": "NP-32-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "test"
+    },
+    {
+      "tile_id": "NP-67-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3185280,
+        456960,
+        3192000
+      ],
+      "block": "NP-33-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 28119,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-65-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3205440,
+        443520,
+        3212160
+      ],
+      "block": "NP-32-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-67-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        450240,
+        3178560,
+        456960,
+        3185280
+      ],
+      "block": "NP-33-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 46309,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3205440,
+        430080,
+        3212160
+      ],
+      "block": "NP-31-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-478",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3212160,
+        430080,
+        3218880
+      ],
+      "block": "NP-31-239",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 33072,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3185280,
+        450240,
+        3192000
+      ],
+      "block": "NP-33-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-64-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        430080,
+        3205440,
+        436800,
+        3212160
+      ],
+      "block": "NP-32-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-473",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3178560,
+        450240,
+        3185280
+      ],
+      "block": "NP-33-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-63-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        423360,
+        3198720,
+        430080,
+        3205440
+      ],
+      "block": "NP-31-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-65-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        436800,
+        3198720,
+        443520,
+        3205440
+      ],
+      "block": "NP-32-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-472",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3171840,
+        450240,
+        3178560
+      ],
+      "block": "NP-33-236",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-62-476",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        416640,
+        3198720,
+        423360,
+        3205440
+      ],
+      "block": "NP-31-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 50176,
+      "split": "train"
+    },
+    {
+      "tile_id": "NP-66-477",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        443520,
+        3205440,
+        450240,
+        3212160
+      ],
+      "block": "NP-33-238",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 48253,
+      "split": "validation"
+    },
+    {
+      "tile_id": "NP-62-474",
+      "country": "NP",
+      "crs": "EPSG:32644",
+      "bounds": [
+        416640,
+        3185280,
+        423360,
+        3192000
+      ],
+      "block": "NP-31-237",
+      "district": "kanchanpur",
+      "year": 2022,
+      "region": null,
+      "reference_pixels": 44267,
+      "split": "validation"
+    }
+  ]
+}

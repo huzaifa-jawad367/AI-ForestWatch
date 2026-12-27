@@ -1,0 +1,6 @@
+{
+  "stage": "failed",
+  "error": "RuntimeError('preflight-se-only-s42 failed with exit code 1; see preflight-se-only-s42-error.txt')",
+  "heartbeat_unix": 1792560447.7169304,
+  "monitor_pid": 38208
+}

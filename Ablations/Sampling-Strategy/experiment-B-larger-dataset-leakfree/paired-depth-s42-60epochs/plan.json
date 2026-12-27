@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "epochs": 60,
+  "early_stopping": false,
+  "optimizer_steps_per_run": 27900,
+  "updates_per_epoch": 465,
+  "crops_per_update": 32,
+  "crop_exposures_per_run": 892800,
+  "source_split": {
+    "train": 929,
+    "val": 116,
+    "test": 117
+  },
+  "diagnostic_epochs": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "jobs": [
+    "vanilla-s42",
+    "full-mff-encse-s42"
+  ],
+  "queue": "sequential: Vanilla then full-width MFF + encoder-only SE",
+  "canonical_initial_state_sha256": "fe3580dbfcf201ffe0ee319aad0a57b2c2db5802296ce479f32b2a2e9652f1f2",
+  "test_evaluated": false
+}

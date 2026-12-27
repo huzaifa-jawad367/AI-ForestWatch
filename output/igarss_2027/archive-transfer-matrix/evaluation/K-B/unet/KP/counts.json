@@ -1,0 +1,141 @@
+{
+  "binding": "50ba5d027cc79ac2f302e441db49103ada425721db934bf674a0040699f4f47b",
+  "tiles": {
+    "KP-buner_2015_2": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 11634,
+        "fp": 2280,
+        "fn": 7930,
+        "tp": 6356
+      },
+      "no_wooded": {
+        "tn": 11634,
+        "fp": 2280,
+        "fn": 7930,
+        "tp": 6356
+      },
+      "wooded_pixels": 0
+    },
+    "KP-buner_2015_44": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 42890,
+        "fp": 3214,
+        "fn": 3790,
+        "tp": 282
+      },
+      "no_wooded": {
+        "tn": 42890,
+        "fp": 3214,
+        "fn": 3790,
+        "tp": 282
+      },
+      "wooded_pixels": 0
+    },
+    "KP-buner_2015_9": {
+      "district": "buner",
+      "region": "B",
+      "all": {
+        "tn": 15312,
+        "fp": 830,
+        "fn": 19916,
+        "tp": 11245
+      },
+      "no_wooded": {
+        "tn": 15312,
+        "fp": 830,
+        "fn": 19916,
+        "tp": 11245
+      },
+      "wooded_pixels": 0
+    },
+    "KP-lower_dir_2015_11": {
+      "district": "lower_dir",
+      "region": "B",
+      "all": {
+        "tn": 39245,
+        "fp": 4684,
+        "fn": 4126,
+        "tp": 2121
+      },
+      "no_wooded": {
+        "tn": 39245,
+        "fp": 4684,
+        "fn": 4126,
+        "tp": 2121
+      },
+      "wooded_pixels": 0
+    },
+    "KP-malakand_2015_15": {
+      "district": "malakand",
+      "region": "B",
+      "all": {
+        "tn": 35574,
+        "fp": 5917,
+        "fn": 1330,
+        "tp": 7355
+      },
+      "no_wooded": {
+        "tn": 35574,
+        "fp": 5917,
+        "fn": 1330,
+        "tp": 7355
+      },
+      "wooded_pixels": 0
+    },
+    "KP-malakand_2015_21": {
+      "district": "malakand",
+      "region": "B",
+      "all": {
+        "tn": 28045,
+        "fp": 5875,
+        "fn": 2594,
+        "tp": 2928
+      },
+      "no_wooded": {
+        "tn": 28045,
+        "fp": 5875,
+        "fn": 2594,
+        "tp": 2928
+      },
+      "wooded_pixels": 0
+    },
+    "KP-nowshehra_2015_37": {
+      "district": "nowshera",
+      "region": "B",
+      "all": {
+        "tn": 16277,
+        "fp": 6231,
+        "fn": 18963,
+        "tp": 8641
+      },
+      "no_wooded": {
+        "tn": 16277,
+        "fp": 6231,
+        "fn": 18963,
+        "tp": 8641
+      },
+      "wooded_pixels": 0
+    },
+    "KP-nowshehra_2015_5": {
+      "district": "nowshera",
+      "region": "B",
+      "all": {
+        "tn": 36455,
+        "fp": 434,
+        "fn": 1676,
+        "tp": 120
+      },
+      "no_wooded": {
+        "tn": 36455,
+        "fp": 434,
+        "fn": 1676,
+        "tp": 120
+      },
+      "wooded_pixels": 0
+    }
+  }
+}

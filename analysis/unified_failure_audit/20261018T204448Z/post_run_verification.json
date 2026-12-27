@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "tests": 9,
+  "exact_repeat_inference": true,
+  "source_tiles": 116,
+  "whole_region_reaggregation_exact": true,
+  "quality_sources": 1162
+}

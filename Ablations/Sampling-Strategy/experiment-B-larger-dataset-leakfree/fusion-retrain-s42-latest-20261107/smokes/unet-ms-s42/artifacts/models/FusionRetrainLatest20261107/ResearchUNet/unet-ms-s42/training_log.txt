@@ -1,0 +1,18 @@
+
+############################################################
+# Training Log - 2026-11-07 08:24:24
+############################################################
+
+############################################################
+# Training Complete - 2026-11-07 08:24:30
+############################################################
+
+############################################################
+# Training Resumed - 2026-11-07 08:24:44
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\fusion-retrain-s42-latest-20261107\smokes\unet-ms-s42\artifacts\models\FusionRetrainLatest20261107\ResearchUNet\unet-ms-s42\model_last.pth
+# Resume epoch: 2
+############################################################
+
+############################################################
+# Training Complete - 2026-11-07 08:24:48
+############################################################

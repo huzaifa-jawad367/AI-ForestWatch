@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "karak_2015_1.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  },
+  {
+    "source_id": "karak_2015_63.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  },
+  {
+    "source_id": "hangu_2015_19.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  },
+  {
+    "source_id": "hangu_2015_10.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  },
+  {
+    "source_id": "kohistan_2015_1.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  },
+  {
+    "source_id": "kohistan_2015_76.pkl",
+    "split": "train",
+    "imagery_matches": 0,
+    "source_locations": []
+  }
+]

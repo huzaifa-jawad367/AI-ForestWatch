@@ -1,0 +1,12 @@
+﻿{
+    "trigger":  "training and fixed-policy evaluation queue completed",
+    "action":  "oracle_followup.py watch",
+    "worker_wrapper_pid":  1268,
+    "plan":  "oracle_analysis/plan.json",
+    "policies":  [
+                     "best_val_loss",
+                     "best_val_accuracy"
+                 ],
+    "status":  "oracle_analysis/status.json",
+    "task":  "all-eight-model oracle with regional validation and test reporting"
+}

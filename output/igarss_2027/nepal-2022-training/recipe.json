@@ -1,0 +1,43 @@
+{
+  "manifest_sha256": "15b53d744c280610770ac60c962580c19ff24b3df0a1a6d1e627d165acfaabea",
+  "seed": 42,
+  "batch": 8,
+  "maximum_epochs": 30,
+  "patience": 5,
+  "rates": {
+    "unet": 0.0003,
+    "prithvi": 0.001
+  },
+  "weight_decay": 0.01,
+  "normalization_mean": [
+    1087.0,
+    1342.0,
+    1433.0,
+    2734.0,
+    1958.0,
+    1363.0
+  ],
+  "normalization_std": [
+    2248.0,
+    2179.0,
+    2178.0,
+    1850.0,
+    1242.0,
+    1049.0
+  ],
+  "encoder": {
+    "config.json": "748bc314d9b0653b00e3a2eaf14b69b4c27a295d73eb0b85112fe21bd2c36aa8",
+    "prithvi_mae.py": "9cee9a8cb17c3859d6365a7e58f723e0f4c08e3e29aa4b8e6523506db70321da",
+    "Prithvi_EO_V2_300M.pt": "faab2c8b776f0723f93431747603a7ec586a54fc45473613b4322c29752486e7"
+  },
+  "vgg_sha256": "8a7190461cb581dbcbd2c3b58f43cf12a0bca3ccf92898f867e4a9e9b898c464",
+  "code": {
+    "nepal_pilot.py": "e7c1b2e10449892a44cf1235d7abf1b103ee18af138c723eea7ccf4b38ea93d7",
+    "models.py": "5ce305d72de8b27be0a77af6a5ed7fe32f2eec23ce57e605036eac03cd503025",
+    "protocol.py": "3bdf2d2e0bb29981f53d026be31b431291fab7854114d0663456e53af7d175da",
+    "unet.py": "e205e3101b621b4c3cdf242e6aedb311cd780aebf315444257d203ae94fbab21",
+    "se_blocks.py": "190681175e69fbd411d34154c29df0e5e026c03efbdd026791a5d44dee3aa0af"
+  },
+  "torch": "2.14.0.dev20260627+cu132",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

@@ -1,0 +1,56 @@
+{
+  "experiment_id": "A-early-step-validation-v1",
+  "architecture": "UNetMFFSE",
+  "seed": 42,
+  "status": "completed",
+  "config_sha256": "db621ae725de37d709246ccba1006f1d5848ae0a69268601eb8e854b12ab32e6",
+  "source_config": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\unet-mff-se-ms-s42\\config.json",
+  "prior_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\architecture-ms-final\\jobs\\mffse-s42\\models\\Landsat8_UNetMFFSE_MS_v3\\UNetMFFSE\\s42\\model_best.pth",
+  "prior_checkpoint_sha256": "236ddc5dcb117efad0ea21806f26cffd6416fc80893fb2be848484b3409d968d",
+  "split_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+  "normalization_sha256": "5835d8c93a1904ebe06d81ce00058d5f23bf3f5bc930d717e4168dabf676f0be",
+  "git": {
+    "commit": "77e0b5db27331638df8094c1dd319ed25e124d37",
+    "branch": "ablations/sampling-strategy",
+    "dirty": true
+  },
+  "python": "3.14.5",
+  "pytorch": "2.14.0.dev20260627+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "validation_steps": [
+    100,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2360,
+    3000,
+    4000,
+    5000
+  ],
+  "max_optimizer_steps": 5000,
+  "W1_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "initial_lr": 0.0003,
+  "scheduler": {
+    "type": "CosineAnnealingLR",
+    "args": {
+      "T_max": 60,
+      "eta_min": 1e-06
+    }
+  },
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "selection": "validation-only; independent minimum loss, maximum Forest IoU, maximum mIoU; threshold 0.50",
+  "test_status": "completed_after_validation_checkpoint_lock",
+  "test_evaluation": "all 3 prespecified validation checkpoint policies; threshold 0.50; no test-driven selection"
+}

@@ -1,0 +1,3 @@
+# Historical Model 69 provenance
+
+The supplied state dictionary is reconstructed with the repository ENC_4_DEC_4 Vanilla UNet, 18 inputs and 2 outputs, matching the earlier strict-load inference path. Raw 18-channel inputs (11 physical bands plus seven derived indices), no fitted normalization, softmax channel 1 = forest. Preprocessing is defensible from the prior evaluator but original training recipe/membership remains unresolved. All evaluation tile memberships are **unknown**, never held out. Prior exposure is possible, not demonstrated. Strict load and reference-metric reproduction are required gates.

@@ -1,0 +1,18 @@
+{
+  "job": "weighting-W1",
+  "weighting": "W1",
+  "rule": "Higher validation Forest F1 at each objective-loss-selected checkpoint; ties by higher mIoU then lower common unweighted validation focal loss; exact ties retain W0",
+  "test_used": false,
+  "W1_minus_W0_at_loss_selected_checkpoints": {
+    "val_precision_forest": -0.05851909219735518,
+    "val_recall_forest": 0.151684562257559,
+    "val_f1_forest": 0.0338801322559934,
+    "val_iou_forest": 0.032779024442704474,
+    "val_mean_iou": -0.0005902954712249109,
+    "val_precision_non_forest": 0.02964380709408898,
+    "val_recall_non_forest": -0.06875353220808622,
+    "val_f1_non_forest": -0.021571669197508303,
+    "val_iou_non_forest": -0.03395961538515435,
+    "val_common_unweighted_focal_loss": 0.004843753184542762
+  }
+}

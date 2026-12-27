@@ -1,0 +1,7 @@
+﻿{
+    "test_used":  false,
+    "remaining_compute_hours":  5.6,
+    "restarted_at_utc":  "2026-10-22T08:41:18.6746979Z",
+    "reason":  "Repaired installed Transformers input projection lookup; RGB projection equivalence check passed",
+    "completed_screens_reused":  8
+}

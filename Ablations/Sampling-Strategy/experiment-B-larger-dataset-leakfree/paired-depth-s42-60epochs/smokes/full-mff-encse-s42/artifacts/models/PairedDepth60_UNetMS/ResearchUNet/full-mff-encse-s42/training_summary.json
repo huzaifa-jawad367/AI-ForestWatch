@@ -1,0 +1,79 @@
+{
+  "status": "completed",
+  "architecture": "ResearchUNet",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 10.257313000000067,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.172956414373208,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\smokes\\full-mff-encse-s42\\artifacts\\models\\PairedDepth60_UNetMS\\ResearchUNet\\full-mff-encse-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "4f0fc8806d156252fc3a5c7098ea993bccdc747609134a723cbeee89814f7a08"
+    },
+    "best_val_forest_iou": {
+      "value": 0.12769289841437814,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\smokes\\full-mff-encse-s42\\artifacts\\models\\PairedDepth60_UNetMS\\ResearchUNet\\full-mff-encse-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "dbebb10a1b485bcb679d4c86d112b3c5e2d33f63666b64ca087c9cdb10bd8576"
+    },
+    "best_val_miou": {
+      "value": 0.38079770232838595,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\smokes\\full-mff-encse-s42\\artifacts\\models\\PairedDepth60_UNetMS\\ResearchUNet\\full-mff-encse-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "f85b58f6689420005b3402ff846184627c673515df6fbfe8a3629dd0d30ab260"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\smokes\\full-mff-encse-s42\\artifacts\\models\\PairedDepth60_UNetMS\\ResearchUNet\\full-mff-encse-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 0,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping_enabled": false,
+  "early_stopping_patience": null,
+  "full_epochs_requested": 60,
+  "paired_depth": {
+    "seed": 42,
+    "early_stopping": false,
+    "full_epochs": 60,
+    "optimizer_steps": 27900,
+    "diagnostic_epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "shared_initialization": "copy every canonical Vanilla state tensor with identical name and shape",
+    "sampling": "independent coordinate/shuffle/per-sample A1 seeds; identical across architectures",
+    "full_width": true,
+    "encoder_se_only": true,
+    "test_evaluation": false,
+    "smoke": true
+  }
+}

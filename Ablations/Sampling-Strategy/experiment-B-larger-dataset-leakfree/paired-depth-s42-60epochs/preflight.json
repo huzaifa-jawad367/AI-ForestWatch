@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "pairing": [
+    {
+      "job": "vanilla-s42",
+      "coordinate_augmentation_hash": "2d844700a7a3f58d8801ada9a34915d0a6d96c951924807724773a3d9be003d1",
+      "image_mask_hash": "a1ea84396e1a2a108f1d3e814094a5a9de83946c3d018e88bb3ba214684a4a85",
+      "resume_stream_exact": true
+    },
+    {
+      "job": "full-mff-encse-s42",
+      "coordinate_augmentation_hash": "2d844700a7a3f58d8801ada9a34915d0a6d96c951924807724773a3d9be003d1",
+      "image_mask_hash": "a1ea84396e1a2a108f1d3e814094a5a9de83946c3d018e88bb3ba214684a4a85",
+      "resume_stream_exact": true
+    }
+  ],
+  "batch32_fp32_forward_backward_and_full_validation": true,
+  "no_early_stop": true,
+  "shared_initialization_verified": true
+}

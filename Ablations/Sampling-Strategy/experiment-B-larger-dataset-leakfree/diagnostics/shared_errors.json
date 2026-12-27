@@ -1,0 +1,20 @@
+{
+  "models": 9,
+  "validation_sources": 116,
+  "valid_pixels": 5707718,
+  "common_false_negative_pixels": 225703,
+  "common_false_positive_pixels": 369144,
+  "common_error_fraction_of_valid": 0.1042180079674574,
+  "common_error_fraction_of_any_model_error": 0.42069012340353,
+  "common_error_within_3px_of_known_class_boundary": 0.5729759080906519,
+  "selected_sources": [
+    "mansehra_2015_21.pkl",
+    "karak_2015_10.pkl",
+    "kohat_2015_42.pkl",
+    "mansehra_2015_59.pkl",
+    "kohistan_2015_128.pkl",
+    "kohistan_2015_144.pkl"
+  ],
+  "selection_rule": "top 3 common FN counts, then top 3 common FP counts; validation only; deduplicated",
+  "label_quality_causality": "not established by shared model errors or visual inspection"
+}

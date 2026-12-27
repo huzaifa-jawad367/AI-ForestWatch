@@ -1,0 +1,8 @@
+{
+  "stage": "passed",
+  "updates": 2,
+  "resumed_after_step": 1,
+  "best_val_accuracy_retained": true,
+  "paired_batch_hashes": true,
+  "full_validation": true
+}

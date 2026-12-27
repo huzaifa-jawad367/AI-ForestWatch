@@ -1,0 +1,17 @@
+{
+  "priority_criteria": [
+    "shared_error_rate",
+    "oracle_rescue_pixels",
+    "disagreement_rate",
+    "shared_interior_errors",
+    "spectral_shift_proxy",
+    "annotation_geometry_review_flag"
+  ],
+  "new_panel_sources": [
+    "malakand_2015_11.pkl",
+    "kohistan_2015_144.pkl"
+  ],
+  "geometry_flags": "Prior visual anomalies only; not label-error classifications",
+  "spectral_proxy": "mean absolute training-reference z score of unconditional per-source 18-channel means; nodata/validity confounded",
+  "queue_sources": 30
+}

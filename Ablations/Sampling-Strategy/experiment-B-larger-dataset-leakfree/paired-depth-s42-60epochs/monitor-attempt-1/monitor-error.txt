@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\paired-depth-s42-60epochs\monitor_adaptive.py", line 84, in <module>
+    try:main(a.hours)
+        ~~~~^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\paired-depth-s42-60epochs\monitor_adaptive.py", line 75, in main
+    execute([HERE/'adaptive_train.py','preflight','--job',job],'preflight-'+job)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\paired-depth-s42-60epochs\monitor_adaptive.py", line 42, in execute
+    raise RuntimeError(f'{label} failed with exit code {proc.returncode}; see {err.name}')
+RuntimeError: preflight-se-only-s42 failed with exit code 1; see preflight-se-only-s42-error.txt

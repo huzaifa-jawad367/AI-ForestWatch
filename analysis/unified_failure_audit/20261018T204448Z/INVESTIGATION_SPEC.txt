@@ -1,0 +1,151 @@
+Codex investigation specification: AI-ForestWatch unified cross-model failure audit
+You are the lead research engineer and forensic ML auditor for AI-ForestWatch. Your task is to implement and execute a reproducible, primarily inference-only investigation explaining why the available segmentation models produce similar aggregate performance. Work in the existing repository, discover the actual paths and interfaces, and ground every result in real artifacts. Do not fabricate metrics, model availability, provenance, geospatial alignment, or plots. Do not initiate new full-model training.
+0. Research questions and decision criteria
+Answer, separately:
+1. How similar are model errors at the same labelled source pixels? What percentage of each model's errors is shared, and how much complementary correct prediction exists?
+2. Are shared errors concentrated near annotation boundaries, particular regions, low-validity tiles, specific spectral conditions, or suspicious annotation patterns?
+3. Do the architectural variants correct baseline mistakes or merely exchange false positives for false negatives?
+4. Does the historical authors' Model 69 checkpoint show similar scores and errors to newer models on the exact same labelled pixels, even though its original training membership may be unknown or contaminated? Treat this as a mandatory descriptive comparison, not an independent held-out benchmark.
+5. How does the answer change across RGB-only and 18-band multispectral models, across random seeds, and across different threshold/calibration behavior?
+6. What can and cannot be inferred about data validity? Distinguish demonstrated label problems, plausible anomalies, and unverified suspicions.
+This is not an exercise in proving that the dataset is defective. Report counterevidence and alternative explanations. A plateau does not establish an intrinsic performance ceiling.
+1. Known context to verify against repository, not blindly assume
+- Larger frozen split reportedly temp_split_seed42_leakfree: 929 train / 116 validation / 117 test source tiles, each 256×256. Evaluate each source tile once using four non-overlapping 128×128 quadrants, reconstructing original spatial coordinates.
+- Input modalities: MS = 18 channels, RGB = bands 4/3/2 in that order. Normalization must use each checkpoint's recorded training statistics and input convention; do not normalize RGB/MS interchangeably.
+- Source labels reportedly: 0 = unknown/ignore, 1 and 2 = forest/nonforest; verify exact class mapping in current code before any inference. Unknown pixels must never enter confusion matrices, error maps, boundaries or denominators.
+- Frozen selection: minimum validation focal loss; hard decision threshold 0.5. Preserve original checkpoints; no test-driven checkpoint or threshold selection.
+- Available models reportedly include MS U-Net, U-Net+SE, U-Net+MFF+SE for seeds 42, 123, 2024; RGB SegFormer-B3 seed 42; RGB U-Net, SE, MFF+SE seed 42. The latest uploaded report had only four of fifteen additional runs completed; discover newer runs rather than assuming they exist. The 18-band SegFormer may not yet exist.
+- Authors' historical Model 69 checkpoint has unknown training membership, historical preprocessing and uncertain exact architecture. Its inclusion in the numerical and visual comparison is mandatory whenever it can be loaded and spatially aligned. Treat as a descriptive historical comparator, not a clean independently held-out baseline. Possible prior exposure to evaluation tiles is a caveat, not a reason to omit it.
+- Prior MS U-Net means on large test: Forest IoU ~0.5278, U-Net+SE ~0.5220, MFF+SE ~0.5206. These are reference consistency checks, not numbers to write into new output without recomputing.
+- Previous exploratory region findings: difficult Karak/Hangu and easier Kohistan; region labels may be derived from filenames and do not establish geographical disjointness.
+- Original 369-tile collection is a subset of the larger collection. Of its 37 original test tiles, approximately 28 map to current large-train, 5 to large-validation, 4 to large-test. Never label the historical small test set as independent for large-trained models.
+- Prior investigation raised concerns about absent historical GroundTruth/{region}_2015.tif, questionable geospatial correspondence, and invalid Karak/Hangu reference rasters. These are hypotheses requiring verification, not proof that pickle masks are wrong.
+2. Hard constraints
+1. Read-only science: do not alter raw datasets, labels, splits, pretrained weights, existing checkpoints, saved configs or historical logs. Put all new outputs in a timestamped analysis/unified_failure_audit/<run_id>/ or appropriate repository-native equivalent.
+2. No new end-to-end training, architecture search, augmentation search, checkpoint selection, or test-set tuning. If a model is missing, mark unavailable and continue with valid comparisons; never quietly replace it with a different checkpoint.
+3. Use the exact source-tile IDs and masks; prohibit overlap-based double counting. For cross-model comparison, intersect on the same source IDs, pixel coordinates, and valid-label mask. Assert alignment.
+4. Default inferential dataset = validation, for diagnostic exploration. The locked test set may be used for descriptive confirmation of prespecified analyses if the project protocol permits, but never to select new thresholds, hyperparameters, model versions, or hypotheses and then report an unbiased test estimate. Mark analyses as exploratory or confirmatory.
+5. Historical checkpoint contamination: attempt provenance recovery; report train-membership as known_train, known_val, known_test, unknown for each tile/model. If unknown, retain unknown; do not guess. Still evaluate Model 69 on the shared evaluation tiles and include it in all applicable descriptive comparisons; report contamination limitations alongside every historical comparison. Unknown training membership is not an exclusion criterion.
+6. Cache logits/probabilities and masks with hashes and manifest; no loss of floating-point information. Never infer predictions from already colorized plots.
+7. Do not claim that model agreement proves an annotation error. An error is defined relative to provided annotation, not independent ground truth.
+8. Never silently reconcile mismatched preprocessing, class order, shapes, pixel grids, normalization or missing tiles. Fail with actionable diagnostics.
+9. Implement tests and run a small smoke test before full inference. Provide progress updates in report files; do not require user interaction for routine repo discovery.
+3. Phase A: artifact and provenance inventory (must precede inference)
+Inspect repository, experiment directories, manifests, dataset loaders, evaluation code, old model code, and checkpoints. Create inventory.csv and INVENTORY.md recording:
+- Model ID, architecture, modality, seed, checkpoint absolute/relative path, SHA-256, epoch/step, checkpoint-selection criterion, training split ID/hash, preprocessing code/config hash, normalization stats, class order, output activation (logits vs probabilities), image channels and order, model input dimensions, training data membership if known, evaluation eligibility.
+- Source inventory: source ID, file path/hash, region label and how derived, 256×256 shape, valid-pixel count, forest/nonforest counts, split, whether present in 369 subset, and metadata provenance.
+- Identify identical source tiles by content hash as well as filename; check duplicate source IDs and possible overlap, and report without modifying splits.
+- Prioritize loading Model 69, reconstructing its historical architecture, channel order, normalization and output semantics. Do not drop it merely because training membership is unknown. If exact preprocessing cannot be recovered, first search historical scripts/configs and check whether the previously validated inference path can be reproduced. If a defensible historical inference path exists, run it with an explicit preprocessing-uncertainty flag. Exclude quantitative results only if inference is genuinely uninterpretable (e.g. class mapping cannot be established, predictions cannot be aligned, or checkpoint cannot be loaded), and document the concrete blocker.
+- Check model output ordering by known sample/ground truth, not assumptions; verify probabilities sum to one if applicable.
+- Make a comparability matrix: which pairs are apples-to-apples (same modality, split, preprocessing) and which are descriptive only (e.g. RGB SegFormer vs MS U-Net, historical Model 69).
+Gate A: Do not proceed to full inference until a preflight report confirms source IDs, masks, shapes, label semantics, model loading and normalization for every included model.
+4. Phase B: deterministic unified inference
+Implement reusable CLI python -m <repo_module>.unified_audit infer --config ... (adapt module name to repo), with deterministic seeds, eval mode, torch.inference_mode(), and fixed inference transforms. For each eligible model/source:
+- Reconstruct full-resolution logits/probabilities on 256×256 grid from four non-overlapping quadrants. Preserve spatial order. If historical architecture requires different preprocessing, document and apply its authentic inference recipe; still map predictions onto same source grid before comparing.
+- Save compressed arrays for p_forest, pred_0p5, valid-label mask, and optional logits, indexed by source ID; record dtype, axis order, class order, hashes, checkpoint ID and transform provenance. Prefer chunked storage/memory mapping over a giant RAM allocation.
+- Enforce pixel-level assertions: same source ID, same dimensions, same mask hash, identical label values, finite probabilities, valid range, no uninitialized tiles. Invalid pixels are excluded from every metric and error analysis.
+- Produce aggregate metrics via global pixel-count confusion matrix (not average of per-tile IoUs): forest/nonforest precision, recall, F1, IoU, accuracy, mIoU; confusion matrix and counts. Also produce per-source and per-region metrics with support counts and macro averages explicitly differentiated from micro/global averages.
+- Independently re-evaluate one known checkpoint and compare with logged reference within stated tolerance. If discrepancy exceeds e.g. 1e-5 for deterministic metrics, investigate before scaling.
+- Produce metrics_reproduction.csv comparing recomputed values to existing recorded results, with discrepancies and explanations. Do not overwrite original logs.
+Gate B: If metrics don't reproduce, stop error analysis for affected models until discrepancy is resolved or explicitly flagged as blocking.
+5. Phase C: pixel-level error overlap and complementarity
+On the same valid pixels for each comparable group (start with 18-band U-Net family, same seed 42; then seeds 123/2024; separately RGB family including SegFormer):
+- Define error masks E_m = valid & (prediction_m != label); FP_m = valid & pred_forest & true_nonforest; FN_m = valid & pred_nonforest & true_forest.
+- Compute per-model error counts/rates, pairwise error-mask Jaccard |E_a ∩ E_b| / |E_a ∪ E_b|, overlap coefficient, conditional P(E_b | E_a), disagreement P(pred_a != pred_b | valid), shared FP and FN intersections, and exact four-way contingency for correctness (2^M patterns; for >5 models summarize common patterns and don't make unreadable tables).
+- Distinguish intersection(all E) divided by union(any E) from intersection divided by all valid pixels and from fraction of each model's errors shared. Report all denominators.
+- Compute baseline rescue/harm: for baseline U-Net versus each variant, number and fraction of baseline errors corrected; number and fraction of baseline correct pixels broken; FP↔FN changes; net change in error count. Show separately for forest and nonforest.
+- Compute descriptive oracle coverage: P(any model correct | valid) and oracle confusion-based upper bound with explicit unrealizable perfect selector assumption; compare against simple majority vote at threshold 0.5 as a diagnostic only. Do not claim deployable ensemble performance from oracle.
+- Calculate error correlations within each region and stratify by forest prevalence, valid-mask fraction, and tile difficulty. Report tile support and caution for tiny regions.
+- Multi-seed: compute within-architecture seed variability in error masks versus between-architecture variability at matched seeds. Separate genuine architecture effects from random-seed effects. Do not pool all 9 checkpoints as independent training-data replications.
+- For RGB vs MS comparisons, label as modality + architecture confounded unless same-model RGB/MS comparisons are available; don't attribute differences to transformer design alone.
+- Mandatory historical Model 69 comparison: include Model 69 as a named row/column in global performance tables, per-region/per-tile comparisons, pairwise error-overlap and prediction-disagreement matrices, shared-error visualizations, rescue/harm analysis versus vanilla U-Net, and ranked qualitative panels, wherever aligned predictions are available. Distinguish it visually and annotate historical; train membership unknown / possible leakage. Include it in an all-available-models descriptive shared-error intersection while retaining a separate clean-provenance analysis for controlled comparisons. Do not omit Model 69 from figures simply because its provenance is uncertain.
+5.1 Required Model 69 historical-comparator investigation
+Motivation: The original authors supplied Model 69, and its observed aggregate accuracy is in roughly the same range as newer models. It is possible that Model 69 was trained on some of the evaluation sources; if so, exposure could give it an advantage. Therefore, a lack of advantage or substantially overlapping errors is an interesting diagnostic, even though it cannot establish a causal explanation or prove leakage. Do not infer that Model 69 must outperform newer models if leakage occurred: architecture, training quality, label noise, evaluation protocol and domain differences can outweigh memorization effects.
+Perform all of the following on exactly matched source IDs and valid pixel coordinates, using each model's authentic input preprocessing:
+1. Report Model 69 alongside each newer model: overall accuracy, Forest precision/recall/F1/IoU, nonforest metrics, mIoU, confusion counts, and per-tile/per-region scores. Explicitly report the number of comparable source tiles and valid pixels.
+2. Compare Model 69 with each model's same-pixel errors: Jaccard, overlap coefficient, conditional shared-error fraction, shared FP/FN, prediction disagreement, and baseline-error rescue versus newly introduced errors. Include at least one visual panel where Model 69 and newer models all fail, one where Model 69 succeeds and others fail, and one with the opposite pattern, if such tiles exist.
+3. Partition results by known Model 69 exposure (known_train, known_val, known_test, unknown) if provenance is recovered. Do not fabricate this partition if metadata are unavailable. Optionally add a clearly labelled possible exposure sensitivity analysis using tile hashes or historical manifest matches, never equating a match to proof of training.
+4. Explicitly ask: Does the historical checkpoint make the same mistakes as the new models, or does it show evidence of memorizing particular scenes? Check for unexpectedly high Model 69 performance on known/possibly exposed tiles, and compare shared-error maps across those strata. Interpret any pattern descriptively.
+5. Add a report subsection Historical Model 69: same-score paradox and leakage caveats that discusses both hypotheses: (a) possible exposure could inflate performance, and (b) comparable performance/shared failures could reflect persistent data/label/representation limitations or simply Model 69's inferior optimization, different architecture/preprocessing, or test-distribution mismatch. Clearly state what would discriminate these explanations.
+6. Never use Model 69's uncertain membership to assert an independent replication, an unbiased generalization estimate, an intrinsic dataset ceiling, or proof that the authors' original training data leaked.
+Required extra deliverables: model69_comparison.csv, model69_error_overlap.csv, model69_provenance.md, and a dedicated Model 69 subsection and gallery links in REPORT.md.
+Deliver pairwise_overlap.csv, rescue_harm.csv, model69_comparison.csv, model69_error_overlap.csv, model69_provenance.md, correctness_patterns.csv, oracle_diagnostics.csv, per_region_error.csv, and a clear heatmap of pairwise error-mask Jaccard and prediction disagreement.
+6. Phase D: spatial and boundary diagnostics
+- Construct forest/nonforest boundaries only where both neighboring pixels have known labels. Never treat the edge of unknown regions as a class boundary. State 4- or 8-connectivity, and distance-transform metric.
+- Calculate error proportions within distance bands 0–1, 1–3, 3–5, 5–10, >10 pixels from a verified class boundary; also report error rates per available valid pixel in each band, so boundary prevalence doesn't distort interpretation.
+- Separate shared FP/FN and architecture-specific errors, per region and per tile.
+- Measure connected components of common errors (area, location, perimeter, bounding box, distance to unknown regions), identify unusually large coherent errors and thin boundary halos.
+- Evaluate whether suspicious errors align with rectangular/text-like unknown masks, circular cutouts, abrupt straight lines, or spectral discontinuities. Label these as visual anomalies requiring review, not proven misannotations.
+- Produce per-source composite images: RGB (correct band order and meaningful robust contrast stretch), optionally false-color composite, ground truth with unknown transparent/hatched, each model's prediction, error map, probability heatmap, all-model agreement count, FP/FN overlay, and boundary-distance overlay. Include legend, source ID, region, split, valid pixel counts, and model/checkpoint IDs. Do not modify images to make labels look better.
+- Rank source tiles by (i) all-model shared error rate, (ii) baseline-rescue potential, (iii) disagreement, (iv) large shared interior-error components, (v) extreme region shift, and (vi) suspicious annotation geometry. Include strong-performing control tiles and random representative tiles to avoid selection bias.
+- Create at least 30 review-ready panels if available, with deliberate diversity: hard Karak/Hangu, Kohistan controls, highest shared error, highest disagreement, high-FP and high-FN, plus random sample. Avoid generating thousands of full-size PNGs by default.
+7. Phase E: data validity and distribution audit (non-destructive)
+Use only available source artifacts. For each tile/region/split report:
+- Valid fraction, forest prevalence among valid pixels, unknown-mask morphology, spatial label fragmentation, number/size of forest components, label-boundary length and forest/nonforest transition complexity.
+- Per-band distributions (finite fraction, mean/SD, robust quantiles, saturation/extremes), image quality proxies, RGB and false-color inspection. Fit any normalization/reference statistics only on allowed training sources; no learned preprocessing fitted to test.
+- Region-wise covariate shifts via interpretable statistics and e.g. MMD or classifier two-sample test if justified; use source-tile-level sampling and report uncertainty. Do not equate distribution shift with invalid labels.
+- Investigate whether Karak/Hangu low performance tracks class prevalence, unknown fraction, image spectral distribution, boundary density, or suspected registration.
+- For source-to-ground-truth provenance: locate original raster paths, CRS, affine transforms, acquisition dates, annotation source dates and transformation history. Compare geospatial grids only when valid source metadata exist. If historical ground-truth TIFFs are absent or invalid, explicitly state alignment cannot be verified, not 'misaligned'.
+- Do not optimize translations or label edits to improve model scores; exploratory spatial cross-correlation may be used only as a suspicious-pattern flag, with caution that correlation is not ground-truth registration proof.
+- Provide an audit queue of 20–30 tiles for independent human/geospatial review, with why each was selected and what evidence would confirm or reject the suspected issue.
+- For old 369 vs new 1,162 source collection, map membership and split contamination; compare descriptive label/image characteristics of original subset versus additional sources. Do not claim independent evaluation on old test tiles if present in large-train.
+Deliver dataset_audit.csv, provenance_findings.md, manual_review_queue.csv, and manual_review_gallery/index.html or contact sheet.
+8. Phase F: representation investigation (optional second-stage, no full retraining)
+Only after Phases A–E pass and primary report exists. Representation analysis is not a substitute for label validity checks.
+8.1 CKA
+- Use explicit layer hooks for U-Net encoder stages, pre/post-SE activations, MFF outputs and SegFormer encoder stages where available.
+- Extract representations at matched spatial locations/source tiles; align resolution with documented interpolation/pooling, and sample identical valid pixels/locations. Prevent sample count and spatial autocorrelation from dominating; consider tile-level aggregation or balanced spatial sampling.
+- Compute linear CKA on properly centered feature matrices; report sample counts, feature dimensions, layer definitions, uncertainty across source tiles and heatmaps. CKA is similarity, not class separability or proof of functional equivalence.
+- Compare within-architecture seeds as a baseline for interpreting between-architecture CKA.
+8.2 Frozen linear probes
+- If compute/time allows, freeze encoder features, train simple regularized linear probes on training source tiles only, tune regularization on validation only, evaluate on a separately reserved analysis holdout if available. Avoid repeatedly selecting hyperparameters on test. Match feature spatial resolution, feature budget and probe complexity as fairly as possible.
+- Report forest IoU/F1, region-specific scores, class prevalence and caveats. Distinguish probe quality from end-to-end segmentation performance.
+8.3 SE and MFF mechanism checks
+- Quantify SE gate variability across tiles/regions, per layer and channel; compare before/after SE activations, but do not interpret latent channels as Landsat bands. Note that positive per-channel scalar gates do not change interchannel Pearson correlations within an individual image merely by rescaling.
+- Compare fused features with baseline skip features using controlled norms, effective rank, CKA and simple decoder-relevant probes. Report any channel bottleneck in the specific loaded architecture, not presumed historical source code.
+- Treat attention/activation plots as descriptive; no unsupported causal conclusions.
+Deliver representation_report.md, CKA matrices/figures, probe results and mechanism plots if feasible. Mark missing stages explicitly.
+9. Statistical rigor
+- Primary unit for uncertainty = source tile, not individual pixel. For paired differences in IoU/F1, use paired bootstrap resampling of source IDs and reaggregate confusion counts within each bootstrap; 2,000 replicates default, fixed RNG seed, 95% percentile or BCa CI with method documented. Consider region-cluster bootstrap as a sensitivity analysis when enough regions exist; if too few, say inference is unstable.
+- Provide per-tile paired deltas and distribution plots. For small region sample sizes, avoid sweeping claims even if means differ.
+- Distinguish descriptive model-seed SD from inferential uncertainty over geographic source tiles. Do not assume seeds and source tiles are interchangeable replicates.
+- Prespecify primary comparison: MS vanilla U-Net vs MS SE and MFF+SE on validation, matched seeds; primary metric Forest IoU; secondary Forest F1, mIoU, shared-error Jaccard, rescue/harm. RGB comparisons separate; historical checkpoint separate.
+- No p-value fishing. Label exploratory multiple comparisons and avoid overstated significance.
+10. Engineering implementation and tests
+Build modular, documented scripts with CLI arguments and config YAML/JSON, not a giant one-off notebook. Suggested modules: inventory.py, inference.py, metrics.py, error_overlap.py, spatial_audit.py, dataset_audit.py, visualize.py, representation.py, report.py.
+Required automated tests with tiny synthetic arrays:
+- 256×256 quadrant reconstruction restores exact pixel coordinates; no overlaps or holes.
+- Unknown-label masking excludes pixels from every denominator, boundary calculation and overlap statistic.
+- Class mapping/softmax/threshold direction is correct; logits and probabilities handled explicitly.
+- Hand-computed confusion matrix, Forest IoU/F1 and pairwise Jaccard match implementation, including zero-union cases.
+- All-model error intersection, error union, rescue/harm, oracle coverage and per-region aggregation are exact.
+- A class boundary next to an unknown region is not counted as a known-class transition.
+- Identical source IDs with different image/mask hashes fail validation.
+- Source-tile bootstrap resamples whole tiles, not pixels.
+- Historical checkpoint with unknown train membership cannot be auto-labelled held out.
+- Re-running the pipeline with same inputs produces identical outputs/hashes or documents nondeterministic GPU kernels.
+Performance: batch inference sensibly, cache per-model predictions, resume interrupted runs without duplicating work, and use memory-bounded computations. Record Python/PyTorch/GPU environment, git SHA, exact command, config hash and timing.
+11. Final output contract
+Produce a single navigable REPORT.md plus machine-readable files and plots. Required report sections:
+1. Executive findings: 5–10 evidence-grounded findings, with confidence labels (confirmed, supported but noncausal, hypothesis, unresolved).
+2. Provenance and comparability: checkpoint inventory, splits, modality, historical checkpoint limitations, exclusions. Include Model 69 regardless of unknown training membership when its predictions are validly aligned.
+3. Reproduction gate: current recomputed metrics versus historical logs, exact discrepancies.
+4. Global and regional performance: confusion matrices, Forest IoU/F1/mIoU, paired source-tile uncertainty.
+5. Error-overlap results: matrices, all-model intersections/unions, seed-versus-architecture comparison, rescue/harm, oracle coverage; include Model 69 in descriptive pairwise and all-model comparisons.
+6. Spatial and label-validity diagnostics: boundary/interior errors, selected panels, region-specific phenomena, what is and is not verified about annotations.
+7. Dataset composition: 369-versus-1,162 membership, valid-label fractions, class prevalence, spectral/regional shift and leakage cautions. Include a dedicated Historical Model 69: same-score paradox and leakage caveats subsection.
+8. Representations (if run): CKA, linear probes, SE/MFF mechanism observations and limitations.
+9. Alternative explanations and falsification: list evidence against the favored data-quality explanation, e.g. optimization mismatch, modality, architecture initialization, difficult-but-valid scenes, domain shift.
+10. Prioritized next experiments: at most 3, each with hypothesis, expected discriminating result, cost, stopping criterion and what outcome would falsify it.
+11. Reproduction appendix: exact commands, file paths, hashes, tests, seeds, environment, artifact manifest.
+Required outputs: REPORT.md, INVENTORY.md, inventory.csv, comparability_matrix.csv, metrics_reproduction.csv, per_tile_metrics.csv, per_region_metrics.csv, pairwise_overlap.csv, rescue_harm.csv, model69_comparison.csv, model69_error_overlap.csv, model69_provenance.md, correctness_patterns.csv, oracle_diagnostics.csv, per_region_error.csv, dataset_audit.csv, provenance_findings.md, manual_review_queue.csv, manual_review_gallery/, figures/, config_resolved.yaml, artifact_manifest.json, and test logs. Mark any genuinely unavailable artifact as not_run with a reason rather than creating fake/empty results presented as complete.
+12. Execution order and stop conditions
+1. Inventory and provenance -> Gate A.
+2. One-source smoke inference and synthetic unit tests.
+3. Full validation inference, cached predictions -> Gate B.
+4. Error overlap, region and spatial diagnostics.
+5. Dataset audit and ranked manual-review gallery.
+6. Write initial complete report with prioritized hypotheses.
+7. Only then optional representation investigation and prespecified test-set confirmation.
+If an essential model/checkpoint/normalization file is missing, proceed with the valid subset, document the gap, and explicitly say which research questions remain unanswered. If all models cannot be aligned to identical source labels, stop cross-model error comparison instead of generating misleading overlap metrics.
+Success criterion: A skeptical reviewer can reproduce every comparison and can tell whether shared model failure is primarily a data/provenance concern, a domain/region shift pattern, an optimization/protocol confound, or genuinely unresolved. Do not force a single explanation.

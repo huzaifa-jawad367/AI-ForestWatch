@@ -1,0 +1,175 @@
+{
+  "binding": "251c5d50a02ed1798568b3f842b295e632a367c2c8f170a9c4e5c690e2432998",
+  "tiles": {
+    "KP-shangla_2015_17": {
+      "district": "shangla",
+      "region": "E",
+      "all": {
+        "tn": 30497,
+        "fp": 14188,
+        "fn": 1271,
+        "tp": 3238
+      },
+      "no_wooded": {
+        "tn": 30497,
+        "fp": 14188,
+        "fn": 1271,
+        "tp": 3238
+      },
+      "wooded_pixels": 0
+    },
+    "KP-shangla_2015_29": {
+      "district": "shangla",
+      "region": "E",
+      "all": {
+        "tn": 28344,
+        "fp": 5633,
+        "fn": 2214,
+        "tp": 3436
+      },
+      "no_wooded": {
+        "tn": 28344,
+        "fp": 5633,
+        "fn": 2214,
+        "tp": 3436
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_105": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 26396,
+        "fp": 14758,
+        "fn": 658,
+        "tp": 8364
+      },
+      "no_wooded": {
+        "tn": 26396,
+        "fp": 14758,
+        "fn": 658,
+        "tp": 8364
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_113": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 33553,
+        "fp": 6069,
+        "fn": 4792,
+        "tp": 5762
+      },
+      "no_wooded": {
+        "tn": 33553,
+        "fp": 6069,
+        "fn": 4792,
+        "tp": 5762
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_124": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 29043,
+        "fp": 13066,
+        "fn": 1376,
+        "tp": 1369
+      },
+      "no_wooded": {
+        "tn": 29043,
+        "fp": 13066,
+        "fn": 1376,
+        "tp": 1369
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_140": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 425,
+        "fp": 12211,
+        "fn": 207,
+        "tp": 15288
+      },
+      "no_wooded": {
+        "tn": 425,
+        "fp": 12211,
+        "fn": 207,
+        "tp": 15288
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_60": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 31167,
+        "fp": 235,
+        "fn": 0,
+        "tp": 0
+      },
+      "no_wooded": {
+        "tn": 31167,
+        "fp": 235,
+        "fn": 0,
+        "tp": 0
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_71": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 8402,
+        "fp": 13422,
+        "fn": 798,
+        "tp": 27554
+      },
+      "no_wooded": {
+        "tn": 8402,
+        "fp": 13422,
+        "fn": 798,
+        "tp": 27554
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_82": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 17951,
+        "fp": 9150,
+        "fn": 676,
+        "tp": 12712
+      },
+      "no_wooded": {
+        "tn": 17951,
+        "fp": 9150,
+        "fn": 676,
+        "tp": 12712
+      },
+      "wooded_pixels": 0
+    },
+    "KP-swat_2015_90": {
+      "district": "swat",
+      "region": "E",
+      "all": {
+        "tn": 6852,
+        "fp": 10506,
+        "fn": 2989,
+        "tp": 29829
+      },
+      "no_wooded": {
+        "tn": 6852,
+        "fp": 10506,
+        "fn": 2989,
+        "tp": 29829
+      },
+      "wooded_pixels": 0
+    }
+  }
+}

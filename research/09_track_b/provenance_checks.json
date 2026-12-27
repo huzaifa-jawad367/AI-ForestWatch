@@ -1,0 +1,140 @@
+[
+  {
+    "district": "karak",
+    "roles": {
+      "train": 877,
+      "val": 59,
+      "test": 66,
+      "calibration": 51
+    },
+    "verified_source_hashes": 1053,
+    "pickle_payload": [
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256,
+          11
+        ],
+        "dtype": "float32"
+      },
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint16"
+      }
+    ],
+    "rasters": [
+      {
+        "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_karak.tif",
+        "metadata": {
+          "GDAL_METADATA": "<GDALMetadata>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">B1</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">B2</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">B3</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">B4</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">B5</Item>\n  <Item name=\"DESCRIPTION\" sample=\"5\" role=\"description\">B6</Item>\n  <Item name=\"DESCRIPTION\" sample=\"6\" role=\"description\">B7</Item>\n  <Item name=\"DESCRIPTION\" sample=\"7\" role=\"description\">B8</Item>\n  <Item name=\"DESCRIPTION\" sample=\"8\" role=\"description\">B9</Item>\n  <Item name=\"DESCRIPTION\" sample=\"9\" role=\"description\">B10</Item>\n  <Item name=\"DESCRIPTION\" sample=\"10\" role=\"description\">B11</Item>\n  <Item name=\"DESCRIPTION\" sample=\"11\" role=\"description\">BQA</Item>\n</GDALMetadata>",
+          "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.74861683140115, 33.37757811792391, 0.0)",
+          "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+          "GeoAsciiParamsTag": "WGS 84|"
+        },
+        "shape": [
+          2635,
+          3291,
+          11
+        ],
+        "exact_stride256_grid_matches": {}
+      }
+    ]
+  },
+  {
+    "district": "hangu",
+    "roles": {
+      "train": 898,
+      "val": 59,
+      "test": 40,
+      "calibration": 51
+    },
+    "verified_source_hashes": 1048,
+    "pickle_payload": [
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256,
+          11
+        ],
+        "dtype": "float32"
+      },
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint16"
+      }
+    ],
+    "rasters": [
+      {
+        "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_hangu.tif",
+        "metadata": {
+          "GDAL_METADATA": "<GDALMetadata>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">B1</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">B2</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">B3</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">B4</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">B5</Item>\n  <Item name=\"DESCRIPTION\" sample=\"5\" role=\"description\">B6</Item>\n  <Item name=\"DESCRIPTION\" sample=\"6\" role=\"description\">B7</Item>\n  <Item name=\"DESCRIPTION\" sample=\"7\" role=\"description\">B8</Item>\n  <Item name=\"DESCRIPTION\" sample=\"8\" role=\"description\">B9</Item>\n  <Item name=\"DESCRIPTION\" sample=\"9\" role=\"description\">B10</Item>\n  <Item name=\"DESCRIPTION\" sample=\"10\" role=\"description\">B11</Item>\n  <Item name=\"DESCRIPTION\" sample=\"11\" role=\"description\">BQA</Item>\n</GDALMetadata>",
+          "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.48922829311165, 33.61024177651087, 0.0)",
+          "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+          "GeoAsciiParamsTag": "WGS 84|"
+        },
+        "shape": [
+          1788,
+          3322,
+          11
+        ],
+        "exact_stride256_grid_matches": {}
+      }
+    ]
+  },
+  {
+    "district": "kohistan",
+    "roles": {
+      "train": 781,
+      "val": 44,
+      "test": 186,
+      "calibration": 51
+    },
+    "verified_source_hashes": 1062,
+    "pickle_payload": [
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256,
+          11
+        ],
+        "dtype": "float32"
+      },
+      {
+        "type": "ndarray",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint16"
+      }
+    ],
+    "rasters": [
+      {
+        "path": "Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_kohistan.tif",
+        "metadata": {
+          "GDAL_METADATA": "<GDALMetadata>\n  <Item name=\"DESCRIPTION\" sample=\"0\" role=\"description\">B1</Item>\n  <Item name=\"DESCRIPTION\" sample=\"1\" role=\"description\">B2</Item>\n  <Item name=\"DESCRIPTION\" sample=\"2\" role=\"description\">B3</Item>\n  <Item name=\"DESCRIPTION\" sample=\"3\" role=\"description\">B4</Item>\n  <Item name=\"DESCRIPTION\" sample=\"4\" role=\"description\">B5</Item>\n  <Item name=\"DESCRIPTION\" sample=\"5\" role=\"description\">B6</Item>\n  <Item name=\"DESCRIPTION\" sample=\"6\" role=\"description\">B7</Item>\n  <Item name=\"DESCRIPTION\" sample=\"7\" role=\"description\">B8</Item>\n  <Item name=\"DESCRIPTION\" sample=\"8\" role=\"description\">B9</Item>\n  <Item name=\"DESCRIPTION\" sample=\"9\" role=\"description\">B10</Item>\n  <Item name=\"DESCRIPTION\" sample=\"10\" role=\"description\">B11</Item>\n  <Item name=\"DESCRIPTION\" sample=\"11\" role=\"description\">BQA</Item>\n</GDALMetadata>",
+          "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.68426168985769, 35.89039054642724, 0.0)",
+          "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+          "GeoAsciiParamsTag": "WGS 84|"
+        },
+        "shape": [
+          4438,
+          5737,
+          11
+        ],
+        "exact_stride256_grid_matches": {}
+      }
+    ]
+  }
+]

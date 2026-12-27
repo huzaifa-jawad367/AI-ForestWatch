@@ -1,0 +1,1 @@
+global_step,budget_epoch,source_id,valid_pixels,ignored_pixels,forest_pixels,nonforest_pixels,forest_tn,forest_fp,forest_fn,forest_tp,forest_precision,forest_recall,forest_f1,forest_iou,nonforest_precision,nonforest_recall,nonforest_f1,nonforest_iou,miou,weighted_focal_loss

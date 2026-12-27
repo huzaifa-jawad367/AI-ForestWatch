@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "architecture": "CustomSegformer",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 58.70670820000669,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.16515436955089122,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\cpu-smokes\\segformerb3-rgb-s42\\artifacts\\models\\ExperimentB_SegFormerB3_RGB_smoke\\CustomSegformer\\segformerb3-rgb-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "457f11e25a727a79b5b6d35ff6cf7b0a4b669d95c536615661d1d729f7d3d49f"
+    },
+    "best_val_forest_iou": {
+      "value": 0.0025993672592855687,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\cpu-smokes\\segformerb3-rgb-s42\\artifacts\\models\\ExperimentB_SegFormerB3_RGB_smoke\\CustomSegformer\\segformerb3-rgb-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "6c38fd88e4627eb03bfa2adff2bd6d0445e364b3b096610a1d79d6f67cd0a84a"
+    },
+    "best_val_miou": {
+      "value": 0.36836838876235684,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\cpu-smokes\\segformerb3-rgb-s42\\artifacts\\models\\ExperimentB_SegFormerB3_RGB_smoke\\CustomSegformer\\segformerb3-rgb-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "b899d4614dc0fad80d1e5ebafb6a7d8ea1ac96fdf84b5a845bedb671a8f5a696"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\rgb-segformer\\cpu-smokes\\segformerb3-rgb-s42\\artifacts\\models\\ExperimentB_SegFormerB3_RGB_smoke\\CustomSegformer\\segformerb3-rgb-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116
+}

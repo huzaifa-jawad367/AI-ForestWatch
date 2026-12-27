@@ -1,0 +1,68 @@
+{
+  "stage": "finished",
+  "pid": 20600,
+  "started_utc": "2026-12-17T01:10:32.360585+00:00",
+  "jobs": [
+    {
+      "district": "karak",
+      "architecture": "UNet",
+      "run_id": "karak-unet-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-17T01:10:32.361633+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T02:31:51.881011+00:00",
+      "runtime_seconds": 4879.73
+    },
+    {
+      "district": "karak",
+      "architecture": "UNetSE",
+      "run_id": "karak-unetse-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-17T02:31:51.969170+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T03:40:41.691658+00:00",
+      "runtime_seconds": 4129.82
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNet",
+      "run_id": "hangu-unet-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-17T03:40:41.700865+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T04:48:31.439600+00:00",
+      "runtime_seconds": 4069.76
+    },
+    {
+      "district": "hangu",
+      "architecture": "UNetSE",
+      "run_id": "hangu-unetse-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-16T23:10:56.918015+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-16T23:48:23.694607+00:00",
+      "runtime_seconds": 2246.78
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNet",
+      "run_id": "kohistan-unet-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-16T23:48:23.700804+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T00:29:02.486464+00:00",
+      "runtime_seconds": 2438.79
+    },
+    {
+      "district": "kohistan",
+      "architecture": "UNetSE",
+      "run_id": "kohistan-unetse-ms-s42",
+      "state": "completed",
+      "started_utc": "2026-12-17T00:29:02.493138+00:00",
+      "return_code": 0,
+      "ended_utc": "2026-12-17T01:10:31.935872+00:00",
+      "runtime_seconds": 2489.44
+    }
+  ],
+  "ended_utc": "2026-12-17T04:48:31.447009+00:00"
+}

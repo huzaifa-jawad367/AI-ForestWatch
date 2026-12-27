@@ -1,0 +1,3 @@
+run_id,global_step,budget_epoch,epoch,learning_rate,batch_loss_weighted_focal,batch_common_unweighted_focal,preclip_grad_norm,clip_threshold,clipped,crops_this_step,crops_seen,source_exposures_cumulative,unique_training_sources_seen,data_loader_wait_seconds,step_wall_seconds,elapsed_seconds,scheduler_epoch_position
+unet-se-ms-s42-smoke,1,0.002150537634408602,1,0.0003,0.25225767493247986,0.2727302227815755,3.3339109420776367,0.5,True,32,32,32,29,0.14148380000006,0.29605259999993905,0.5638066000000208,0
+unet-se-ms-s42-smoke,2,0.004301075268817204,1,0.0003,0.19607120752334595,0.20926699318454264,1.976361870765686,0.5,True,32,64,64,61,0.14714389999994637,0.3676472999999305,4.3454531000001,0

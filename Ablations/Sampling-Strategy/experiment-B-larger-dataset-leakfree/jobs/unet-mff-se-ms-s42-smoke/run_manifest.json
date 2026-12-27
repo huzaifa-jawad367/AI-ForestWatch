@@ -1,0 +1,69 @@
+{
+  "experiment_id": "B-larger-dataset-architecture-comparison-v1",
+  "run_id": "unet-mff-se-ms-s42-smoke",
+  "architecture": "UNetMFFSE",
+  "seed": 42,
+  "role": "smoke",
+  "status": "smoke_passed",
+  "resolved_config_sha256": "8532c9c0bc8216ea5c3d1aa9983d3fcc44622433b51e97e54dc031041c25d074",
+  "split_sha256": "3d38ae25c6ed9cd17f2069b1d7d6a699b3a8f4feb30bf93d855bd9f8017e55a8",
+  "normalization_sha256": "e748073fff167e334b7479539e42ceedd65a0f79225f9733e930cfe308897a70",
+  "training_summary": {
+    "status": "completed",
+    "architecture": "UNetMFFSE",
+    "seed": 42,
+    "total_optimizer_steps": 2,
+    "budget_epoch": 0.004301075268817204,
+    "crops_seen": 64,
+    "source_exposures_cumulative": 64,
+    "unique_training_sources_seen": 62,
+    "runtime_seconds": 8.07181150000008,
+    "best_checkpoints": {
+      "best_val_loss": {
+        "value": 0.16600101936369133,
+        "global_step": 2,
+        "budget_epoch": 0.004301075268817204,
+        "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\jobs\\unet-mff-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetMFFSE_MS_v3\\UNetMFFSE\\unet-mff-se-ms-s42-smoke\\checkpoints\\best_val_loss.pth",
+        "sha256": "1873c7ebfe1b1bf2d878ce5053de0bb8fcee987bebed7f2bc3d7b68f33804257"
+      },
+      "best_val_forest_iou": {
+        "value": 0.0,
+        "global_step": 1,
+        "budget_epoch": 0.002150537634408602,
+        "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\jobs\\unet-mff-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetMFFSE_MS_v3\\UNetMFFSE\\unet-mff-se-ms-s42-smoke\\checkpoints\\best_val_forest_iou.pth",
+        "sha256": "ecec308c3a658c3daf763ffa2fa1237e521ac89e38db4bf7f33ce28512766c08"
+      },
+      "best_val_miou": {
+        "value": 0.3681269817464703,
+        "global_step": 1,
+        "budget_epoch": 0.002150537634408602,
+        "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\jobs\\unet-mff-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetMFFSE_MS_v3\\UNetMFFSE\\unet-mff-se-ms-s42-smoke\\checkpoints\\best_val_miou.pth",
+        "sha256": "39c0b012a7f73f8d487347ca95936504d7020a1254074902b0377c1f10efb10c"
+      }
+    },
+    "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\jobs\\unet-mff-se-ms-s42-smoke\\artifacts\\models\\ExperimentB_ForestDataset1162_UNetMFFSE_MS_v3\\UNetMFFSE\\unet-mff-se-ms-s42-smoke\\model_last.pth",
+    "class_weights": [
+      10.0,
+      16.015226643744583
+    ],
+    "validation_schedule": [
+      1,
+      2
+    ],
+    "validation_population": "unique source pixels, full validation tiles",
+    "rng_preserved_during_validation": true,
+    "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+    "max_budget_epochs": 60,
+    "updates_per_budget_epoch": 465,
+    "bad_validation_epochs_at_stop": 0,
+    "stop_reason": "max_epoch_budget_reached",
+    "validation_source_count": 116
+  },
+  "checkpoint_reload_and_resume": true,
+  "validation_sources": 116,
+  "test_status": "not_run",
+  "python": "3.14.5",
+  "pytorch": "2.14.0.dev20260627+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

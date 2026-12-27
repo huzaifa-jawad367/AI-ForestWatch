@@ -1,0 +1,69 @@
+{
+  "status": "screened",
+  "architecture": "CustomSegformer",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 8.30075449999913,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.16513064459809976,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\smokes\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_loss.pth",
+      "sha256": "7cb3781358979b1b2da2034234c807250cd4cafe3860b996ae72ff62b27cf0f2"
+    },
+    "best_val_forest_iou": {
+      "value": 0.002516157679214564,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\smokes\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "e62f6a1aa79f1fc7964d9eb91553e21cb4323352019772dce1fd0552fac96741"
+    },
+    "best_val_miou": {
+      "value": 0.3683357045945084,
+      "global_step": 2,
+      "budget_epoch": 0.004301075268817204,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\smokes\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_miou.pth",
+      "sha256": "2d5a21e66a7cba3d6717d6c9574402e0dc93419dc1436d369da8621570ee54c2"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\smokes\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping": false,
+  "actual_stage_epochs": 0.004301075268817204,
+  "scheduler_horizon": 27900,
+  "tuning_spec": {
+    "modality": "RGB",
+    "encoder_lr": 6e-05,
+    "head_mult": 1.0,
+    "weight_decay": 0.01,
+    "no_decay_norm_bias": false,
+    "warmup": 0.05,
+    "gamma": 2.0,
+    "forest_weight": 16.015226643744583,
+    "input_norm": "dataset",
+    "augmentation": "A1",
+    "grad_clip": 0.5,
+    "ms_input_init": "random"
+  },
+  "test_used": false
+}

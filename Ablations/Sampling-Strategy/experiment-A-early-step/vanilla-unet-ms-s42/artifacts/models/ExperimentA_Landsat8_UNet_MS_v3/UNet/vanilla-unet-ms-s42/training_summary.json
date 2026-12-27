@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "architecture": "UNet",
+  "seed": 42,
+  "total_optimizer_steps": 5000,
+  "budget_epoch": 2.1186440677966103,
+  "crops_seen": 160000,
+  "source_exposures_cumulative": 160000,
+  "unique_training_sources_seen": 295,
+  "runtime_seconds": 1025.2796181000012,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.10844833398923025,
+      "global_step": 2000,
+      "budget_epoch": 0.847457627118644,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "7182b6023a761d37cdaac78bdc50b56157e14312deabd7f3a7bd50f875df9817"
+    },
+    "best_val_forest_iou": {
+      "value": 0.43706776916431395,
+      "global_step": 2360,
+      "budget_epoch": 1.0,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "62288b0f767db84becee2faa6d51ba30efd9177f6453a4e52302ddd31e82f443"
+    },
+    "best_val_miou": {
+      "value": 0.6069319687837893,
+      "global_step": 5000,
+      "budget_epoch": 2.1186440677966103,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "0c33d5503343d480f55a6ab112745f6ee98feeefb9d7d0f51185f7b2cb1cb026"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    100,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2360,
+    3000,
+    4000,
+    5000
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "completed_after_validation_checkpoint_lock"
+}

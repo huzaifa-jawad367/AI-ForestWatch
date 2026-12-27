@@ -1,0 +1,14 @@
+[
+    {
+        "Path":  "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\tune.py",
+        "Hash":  "ED418840673C00E42C26CD09AF7D829A93FC9F62AEF9DFEDFDEBE8CB6E5D0CB0"
+    },
+    {
+        "Path":  "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\model\\models\\segformer.py",
+        "Hash":  "9F3416BCB56C387BBFD8505349C460E287F445979470DA9256DF52FEC56AC385"
+    },
+    {
+        "Path":  "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\paired-depth-s42-60epochs\\run_pair.py",
+        "Hash":  "C86E43DF302E1E9DD6FEC04124154533734B0D7098CF88C3CD8226C33D89736F"
+    }
+]

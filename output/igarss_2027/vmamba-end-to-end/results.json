@@ -1,0 +1,154 @@
+{
+  "recipe": {
+    "pilot_recipe": {
+      "setups": [
+        "K",
+        "K-A",
+        "N"
+      ],
+      "weights_revision": "2ed52ead062a51a64521ed3871d52914bf532876",
+      "weights_sha256": "09739f6d95638e5caf0d33fcbca85b7cff62b8ca16ec2926d781109939c6b201",
+      "upstream_sha256": "572207a2b6553ff85d81b602eebda2041623073f01fc0c6d1280c5a2add040f6",
+      "manifest_sha256": "c1e9582f0240588bb9f7b4468687ecabfb160e216db9e94e5914a6e3fbfb6abd",
+      "nepal_manifest_sha256": "15b53d744c280610770ac60c962580c19ff24b3df0a1a6d1e627d165acfaabea",
+      "seed": 42,
+      "tile_size": 224,
+      "batch": 8,
+      "rate": 0.001,
+      "weight_decay": 0.01,
+      "max_epochs": 30,
+      "patience": 5,
+      "input_mean": [
+        1087.0,
+        1342.0,
+        1433.0,
+        2734.0,
+        1958.0,
+        1363.0
+      ],
+      "input_std": [
+        2248.0,
+        2179.0,
+        2178.0,
+        1850.0,
+        1242.0,
+        1049.0
+      ],
+      "initialization": "ImageNet VMamba-Tiny (s2l5), fixed BGR plus averaged infrared kernels",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "torch": "2.14.0.dev20260627+cu132",
+      "code": {
+        "vmamba_pilot.py": "896575419f66e0e238a7a053bf124390164bb4b7075e607f176c1fce584f8ddf",
+        "vmamba_model.py": "cecdd467fa09a5926e8209a5357ff0f93421414ad6836c3a687e8f9f3a13d12b",
+        "nepal_pilot.py": "109ec9928add43fb9bf8ba7de122235f2def443cccd2dd79aa864a341ee72e68",
+        "models.py": "5ce305d72de8b27be0a77af6a5ed7fe32f2eec23ce57e605036eac03cd503025",
+        "protocol.py": "3bdf2d2e0bb29981f53d026be31b431291fab7854114d0663456e53af7d175da"
+      }
+    },
+    "baseline_sha256": "e30c0ca1cd3f175f97c341f9923dc291da1399f40c8f3f232bcbe5424bd577cc",
+    "trainable": "encoder and decoder",
+    "learning_rate": 0.0001,
+    "setup": "K",
+    "seed": 42,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "runner_sha256": "d4493db16b509475baae8973c3ca01781cfcd2314eee4f8a6d038f89f7c65a50"
+  },
+  "status": {
+    "identity": "6c027422213aff111c4c78b6bc8db4126f9e653b201c92a700265723d725cea0",
+    "complete": true,
+    "best_epoch": 7,
+    "best_validation_loss": 0.8881213789762452,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.3071780829202562,
+        "validation_loss": 1.230123475540516,
+        "seconds": 1.8446697999970638
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.1989249047778903,
+        "validation_loss": 0.9948875446652257,
+        "seconds": 1.7972927000009804
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.019501180875869,
+        "validation_loss": 0.9199235369992811,
+        "seconds": 1.7840606000027037
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.9450991778146653,
+        "validation_loss": 0.9292695854985437,
+        "seconds": 1.7875688999993145
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.8949258724848429,
+        "validation_loss": 0.8895896908848785,
+        "seconds": 1.7805776000022888
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.8269504762831188,
+        "validation_loss": 0.9441584930863491,
+        "seconds": 1.7828124000006937
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.8162905857676551,
+        "validation_loss": 0.8881213789762452,
+        "seconds": 1.7834829999992508
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.7966399079277402,
+        "validation_loss": 0.9144300333289213,
+        "seconds": 1.7841546999989077
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.7513527813411894,
+        "validation_loss": 0.9300454425257306,
+        "seconds": 1.7833854999989853
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.7240183296657744,
+        "validation_loss": 0.9537247266880301,
+        "seconds": 1.7825212000025203
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.6929852082615807,
+        "validation_loss": 0.9908476527347121,
+        "seconds": 1.7807020999971428
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.6623080117361886,
+        "validation_loss": 0.9606271732685178,
+        "seconds": 1.7946365000025253
+      }
+    ],
+    "peak_mib": 3990.7,
+    "best_sha256": "b14b758fca120bdbdb5cb7a153c789e7b2a9878fb6764362dea40b78ba2a1046"
+  },
+  "targets": {
+    "KP": {
+      "tiles": 70,
+      "frozen_iou": 0.3515207137667081,
+      "end_to_end_iou": 0.3689268960892014,
+      "delta": 0.017406182322493247
+    },
+    "NP": {
+      "tiles": 75,
+      "frozen_iou": 0.6323900840790755,
+      "end_to_end_iou": 0.6291806872088412,
+      "delta": -0.003209396870234249
+    }
+  }
+}

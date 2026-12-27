@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "note": "All available same-checkpoint validation references reproduced. Missing historical validation reference flagged; historical preprocessing is descriptive.",
+  "models": 27
+}

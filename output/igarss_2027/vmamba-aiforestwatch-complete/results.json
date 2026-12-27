@@ -1,0 +1,86 @@
+{
+  "district_macro_forest_iou": 0.3689640638674891,
+  "district_iou": {
+    "abbottabad": 0.07082492431886983,
+    "battagram": 0.52516288923532,
+    "buner": 0.43275663809324694,
+    "chitral": 0.5669058099862619,
+    "hangu": 0.06997677119628339,
+    "haripur": 0.3278575862374745,
+    "karak": 0.2739410157139604,
+    "kohat": 0.15655284847387013,
+    "kohistan": 0.6006887409584738,
+    "lower_dir": 0.21545848822800495,
+    "malakand": 0.22868417343918823,
+    "mansehra": 0.4899030721648107,
+    "nowshehra": 0.44093033365938483,
+    "shangla": 0.3671943954104148,
+    "swat": 0.5829813160032494,
+    "upper_dir": 0.5536060187610113
+  },
+  "trainable_parameters": 30194897,
+  "status": {
+    "identity": "3b857bd9637b98636d7b2394b3b4cdf10e6da593fc138c0961a7d453dc7a7564",
+    "complete": true,
+    "best_epoch": 4,
+    "best_validation_loss": 0.8337300358147457,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9783055399924485,
+        "validation_loss": 0.8695921137415129,
+        "seconds": 18.25950869999997
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8502872885877529,
+        "validation_loss": 0.8448842517260847,
+        "seconds": 17.5950342000001
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8061934432377728,
+        "validation_loss": 0.8455302591981559,
+        "seconds": 17.52309749999995
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.7473025345699651,
+        "validation_loss": 0.8337300358147457,
+        "seconds": 17.518076800000017
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.7139043184989748,
+        "validation_loss": 0.8408469742742078,
+        "seconds": 17.501391499999954
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.6713881059534711,
+        "validation_loss": 0.8780399684248299,
+        "seconds": 17.510378099999798
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.6576551998393014,
+        "validation_loss": 0.8623087837778288,
+        "seconds": 17.514810600000146
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6399227028514135,
+        "validation_loss": 0.8420704233235327,
+        "seconds": 17.505923100000018
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.6067399397989649,
+        "validation_loss": 0.863850737440175,
+        "seconds": 17.50198589999991
+      }
+    ],
+    "peak_mib": 4749.1,
+    "best_sha256": "3d55c023af0a8f085f36bde952247ea555605922dcf1d4df415eb57f7e7743ff"
+  }
+}

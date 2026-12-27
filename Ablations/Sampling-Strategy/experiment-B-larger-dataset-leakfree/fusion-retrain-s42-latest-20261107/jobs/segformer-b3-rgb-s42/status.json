@@ -1,0 +1,5 @@
+{
+  "stage": "completed",
+  "optimizer_steps": 27900,
+  "epochs": 60.0
+}

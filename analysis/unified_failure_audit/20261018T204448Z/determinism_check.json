@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "model": "vanilla-unet-ms-s42",
+  "source_id": "abbottabad_2015_12.pkl",
+  "probability_sha256": "4079669fdcf41f79ec50b5070f1f686bdb61668f83690c0552d5bc78b5f0f153",
+  "repeat_probability_sha256": "4079669fdcf41f79ec50b5070f1f686bdb61668f83690c0552d5bc78b5f0f153",
+  "exact_float32_equal": true,
+  "protocol": "two fresh strict-load eval-mode one-source runs, same batch shape"
+}

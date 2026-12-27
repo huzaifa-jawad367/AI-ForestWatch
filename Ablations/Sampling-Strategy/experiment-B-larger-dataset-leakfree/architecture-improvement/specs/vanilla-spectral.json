@@ -1,0 +1,23 @@
+{
+  "name": "vanilla-spectral",
+  "architecture": {
+    "input_channels": 18,
+    "num_classes": 2,
+    "topology": "ENC_4_DEC_4",
+    "use_mff": false,
+    "use_se": false,
+    "full_width": false,
+    "residual_mff": false,
+    "identity_se": false,
+    "se_reduction": 16,
+    "dropout_p": 0.6,
+    "se_flags": {
+      "input": false,
+      "encoder": false,
+      "decoder": false,
+      "bottleneck": false
+    }
+  },
+  "augmentation": "spectral",
+  "hypothesis": "Paired Vanilla control for the same generalization intervention."
+}

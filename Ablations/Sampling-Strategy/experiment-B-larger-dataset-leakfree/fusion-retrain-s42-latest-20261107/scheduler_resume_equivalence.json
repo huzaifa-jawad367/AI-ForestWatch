@@ -1,0 +1,18 @@
+{
+  "unet": {
+    "passed": true,
+    "weights_equal": true,
+    "adamw_moments_equal": true,
+    "learning_rates_equal": true,
+    "scheduler_position": 3,
+    "transient_validation_flag_not_restored": true
+  },
+  "segformer": {
+    "passed": true,
+    "weights_equal": true,
+    "adamw_moments_equal": true,
+    "learning_rates_equal": true,
+    "scheduler_position": 3,
+    "transient_validation_flag_not_restored": true
+  }
+}

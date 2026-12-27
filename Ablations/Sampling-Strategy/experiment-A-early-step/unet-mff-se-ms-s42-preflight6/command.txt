@@ -1,0 +1,1 @@
+python Ablations/Sampling-Strategy/experiment-A-early-step/run_experiment_A.py --arch UNetMFFSE

@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "architecture": "UNetMFF",
+  "seed": 42,
+  "total_optimizer_steps": 1,
+  "budget_epoch": 0.002150537634408602,
+  "crops_seen": 32,
+  "source_exposures_cumulative": 32,
+  "unique_training_sources_seen": 32,
+  "runtime_seconds": 3.526005099993199,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.17668302530273286,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\research\\09_track_b\\overnight-district-pilot\\architecture-extension\\jobs\\karak-unetmff-ms-s42-smoke\\artifacts\\models\\TrackB_DistrictHoldout\\UNetMFF\\karak-unetmff-ms-s42-smoke\\checkpoints\\best_val_loss.pth",
+      "sha256": "8e8faa1e0c7fb7d1de9415cebeed27dfe820882a8a6577138bf28b3815728123"
+    },
+    "best_val_forest_iou": {
+      "value": 0.30263152992499487,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\research\\09_track_b\\overnight-district-pilot\\architecture-extension\\jobs\\karak-unetmff-ms-s42-smoke\\artifacts\\models\\TrackB_DistrictHoldout\\UNetMFF\\karak-unetmff-ms-s42-smoke\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "c743c2f063a7d46715a12b0e0ed4f4429d25798f923ca7602dbbbc3090d45e88"
+    },
+    "best_val_miou": {
+      "value": 0.15131576496249743,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\research\\09_track_b\\overnight-district-pilot\\architecture-extension\\jobs\\karak-unetmff-ms-s42-smoke\\artifacts\\models\\TrackB_DistrictHoldout\\UNetMFF\\karak-unetmff-ms-s42-smoke\\checkpoints\\best_val_miou.pth",
+      "sha256": "c8b64eca9801c0998bd0f951e03ba04e125a19071c0178a98372877fb6556363"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\research\\09_track_b\\overnight-district-pilot\\architecture-extension\\jobs\\karak-unetmff-ms-s42-smoke\\artifacts\\models\\TrackB_DistrictHoldout\\UNetMFF\\karak-unetmff-ms-s42-smoke\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.122603205278228
+  ],
+  "validation_schedule": [
+    1
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 0,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 59
+}

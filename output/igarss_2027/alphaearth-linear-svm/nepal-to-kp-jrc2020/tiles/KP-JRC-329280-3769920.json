@@ -1,0 +1,10 @@
+{
+  "binding": "23018823cc9a40a9f2e0f9c2f519e1bd9f7f99acbe7726be41eb8c2e1edb3a53",
+  "file_sha256": "f6ac9a096f6a53bdc89b7389fea9a3ee48b58d96e7e1c37a887b29dc94b2cd4c",
+  "counts": {
+    "tn": 35275,
+    "fp": 3594,
+    "fn": 3052,
+    "tp": 8238
+  }
+}

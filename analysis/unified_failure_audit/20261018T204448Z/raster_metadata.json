@@ -1,0 +1,104 @@
+[
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\\District_Shapefiles_as_Clipping_bands\\hangu_shapefile.tif",
+    "shape": "(1490, 2768)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.0002694945852601138, 0.00026949458523490086, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.489273209, 33.610286692, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|",
+      "GDAL_NODATA": "999"
+    }
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\\District_Shapefiles_as_Clipping_bands\\karak_shapefile.tif",
+    "shape": "(2196, 2743)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00026949458512577574, 0.0002694945851548273, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.748527, 33.377712865, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|",
+      "GDAL_NODATA": "999"
+    }
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\District_Shapefiles_as_Clipping_bands-20210913T193233Z-001\\District_Shapefiles_as_Clipping_bands\\kohistan_shapefile.tif",
+    "shape": "(3698, 4780)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00026949458514644357, 0.00026949458518117907, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.684306606, 35.890480378, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|",
+      "GDAL_NODATA": "999"
+    }
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_hangu.tif",
+    "shape": "(3140, 3560)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.4738313345527, 34.45488272240425, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    },
+    "finite_fraction": 0.0,
+    "finite_values": []
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_karak.tif",
+    "shape": "(3140, 3560)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.4738313345527, 34.45488272240425, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    },
+    "finite_fraction": 0.0,
+    "finite_values": []
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\fnf_self_2015_region_kohistan.tif",
+    "shape": "(4438, 5737)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.68426168985769, 35.89039054642724, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    },
+    "finite_fraction": 1.0,
+    "finite_values": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_hangu.tif",
+    "shape": "(1788, 3322, 12)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.48922829311165, 33.61024177651087, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    }
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_karak.tif",
+    "shape": "(2635, 3291, 12)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 70.74861683140115, 33.37757811792391, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    }
+  },
+  {
+    "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Data\\AI_ForestWatch\\Forest-Dataset\\all_billion_tree_regions\\landsat-8\\train_data\\landsat8_2015_region_kohistan.tif",
+    "shape": "(4438, 5737, 12)",
+    "tags": {
+      "ModelPixelScaleTag": "(0.00022457882102988038, 0.00022457882102988038, 0.0)",
+      "ModelTiepointTag": "(0.0, 0.0, 0.0, 72.68426168985769, 35.89039054642724, 0.0)",
+      "GeoKeyDirectoryTag": "(1, 1, 0, 7, 1024, 0, 1, 2, 1025, 0, 1, 1, 2048, 0, 1, 4326, 2049, 34737, 7, 0, 2054, 0, 1, 9102, 2057, 34736, 1, 1, 2059, 34736, 1, 0)",
+      "GeoAsciiParamsTag": "WGS 84|"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 326, in <module>
+    elif a.action=='report':report()
+         ^^^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 304, in suite
+    ('ms-rgb-preserve',dict(chosen,modality='MS',input_norm='dataset',ms_input_init='rgb_preserve'),'ms-transfer')]:
+                                                             ^^^^^^^^^^^^
+  File "C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\tune.py", line 277, in execute
+    while proc.poll() is None:status('training',active_job=job,target_epochs=target,child_pid=proc.pid);time.sleep(20)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Trial ms-rgb-preserve failed; see suite-error.txt; stopped instead of propagating an invalid ranking

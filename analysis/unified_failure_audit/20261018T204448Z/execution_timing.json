@@ -1,0 +1,6 @@
+{
+  "initial_redirect_file_creation_utc": "2026-10-18T20:48:10.857146+00:00",
+  "final_report_write_utc": "2026-10-21T00:31:59.646748+00:00",
+  "artifact_wall_span_seconds": 186228.78960180283,
+  "interpretation": "observed artifact wall-clock span including retries and QA; not GPU-only runtime or per-model training time"
+}

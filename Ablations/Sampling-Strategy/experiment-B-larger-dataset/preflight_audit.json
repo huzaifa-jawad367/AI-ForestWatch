@@ -1,0 +1,229 @@
+{
+  "dataset_root": "Data\\AI_ForestWatch\\Forest-Dataset\\pickle_data",
+  "dataset_version": "Forest-Dataset/pickle_data as present on disk",
+  "inventory_count": 1162,
+  "manifest_source_count": 1162,
+  "inventory_equals_manifest": true,
+  "inventory_name_size_sha256": "FDA6DD38AD0347F717F85253ED07198105E089CA7FADC82D318BAA353C80887C",
+  "split_seed": 42,
+  "split_algorithm": "author_single_shuffle_80_10_10_deterministic_v1",
+  "split_membership_matches_seed_manifest": true,
+  "older_small_dataset": {
+    "inventory_count": 369,
+    "same_source_tile_arrays": {
+      "files_checked": 369,
+      "image_11_band_exact_matches": 369,
+      "mask_exact_matches": 369,
+      "missing_in_large": [],
+      "mismatches": []
+    },
+    "old_split_sources_assigned_to_large_split": {
+      "train": {
+        "train": 235,
+        "test": 32,
+        "val": 28
+      },
+      "val": {
+        "train": 33,
+        "test": 1,
+        "val": 3
+      },
+      "test": {
+        "val": 5,
+        "train": 28,
+        "test": 4
+      }
+    }
+  },
+  "split_counts": {
+    "train": 929,
+    "val": 116,
+    "test": 117
+  },
+  "split_hash": "0576c10d24e23cd6b7a103db1e7452b3b84e1a575f64d82431be2e7e9ba4d541",
+  "normalization_hash": "3ecb9ec8e82ddde4072d2630bc169efae336179102d82fda1086ca8bacb8f685",
+  "source_overlap": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "exact_duplicate_hashes_across_all_files": {},
+  "feature_shapes": {
+    "(256, 256, 11)": 1162
+  },
+  "stored_raw_band_dtypes": {
+    "float32": 1162
+  },
+  "bad_shapes_or_pickle": [],
+  "bad_features": [],
+  "unexpected_raw_labels": [],
+  "label_pixel_counts": {
+    "train": {
+      "0": 13890065,
+      "1": 34277891,
+      "2": 12714988
+    },
+    "val": {
+      "1": 4288110,
+      "2": 1535467,
+      "0": 1778599
+    },
+    "test": {
+      "0": 2162726,
+      "1": 3907632,
+      "2": 1597354
+    }
+  },
+  "label_tile_presence": {
+    "train": {
+      "0": 0,
+      "1": 929,
+      "2": 836
+    },
+    "val": {
+      "1": 116,
+      "2": 101,
+      "0": 0
+    },
+    "test": {
+      "0": 0,
+      "1": 117,
+      "2": 107
+    }
+  },
+  "valid_labeled_finite_nonzero_pixels": {
+    "train": 46920757,
+    "val": 5809734,
+    "test": 5492480
+  },
+  "unknown_label_0_pixels": {
+    "train": 13890065,
+    "val": 1778599,
+    "test": 2162726
+  },
+  "normalization_recomputed": {
+    "population_pixels_recomputed": 46920757,
+    "stored_population_pixels": 46920757,
+    "pixel_count_matches": true,
+    "max_abs_mean_delta": 1.1368683772161603e-13,
+    "max_abs_std_delta": 2.9407942747639026e-10,
+    "means": [
+      0.22055327271121108,
+      0.21136087717306865,
+      0.20738756949537768,
+      0.2074726889087548,
+      0.3029427398158837,
+      0.16026444636513415,
+      0.11300451173332324,
+      0.2053982369554398,
+      0.0040816060412573575,
+      293.5586995329601,
+      292.15168722895567,
+      0.30400079019479187,
+      0.21533096378271194,
+      0.17850600342764744,
+      0.15962641388542897,
+      0.27510746687425286,
+      0.42536065066770345,
+      0.16844462099069754
+    ],
+    "stds": [
+      0.19901391522826858,
+      0.2098172895885401,
+      0.21119710229893474,
+      0.22408690392021008,
+      0.15637104988621345,
+      0.07708849777664523,
+      0.05832599210284869,
+      0.21743752047382162,
+      0.006384133973926611,
+      10.747303307695832,
+      9.834517982699792,
+      0.22729301556294004,
+      1.1069518000354615,
+      0.1413226465710196,
+      0.132595066327249,
+      0.2876827044635176,
+      0.24625990664522765,
+      0.09792513504372259
+    ],
+    "stored_valid_pixels_by_training_split": 46920757
+  },
+  "aligned_near_duplicate_candidates_per_band_normalized_r_ge_0_985": [],
+  "near_duplicate_method": "Similarity of 16x16 block-mean spatial patterns, normalized independently per stored band; candidate screen only, cannot detect shifted partial overlaps.",
+  "region_counts_by_split": {
+    "train": {
+      "kohistan": 148,
+      "buner": 39,
+      "chitral": 60,
+      "swat": 113,
+      "shangla": 36,
+      "haripur": 49,
+      "mansehra": 94,
+      "upper": 68,
+      "lower": 32,
+      "karak": 52,
+      "kohat": 68,
+      "abbottabad": 43,
+      "hangu": 28,
+      "malakand": 23,
+      "battagram": 27,
+      "nowshehra": 36,
+      "tor": 13
+    },
+    "val": {
+      "shangla": 5,
+      "kohistan": 21,
+      "kohat": 7,
+      "swat": 18,
+      "karak": 6,
+      "lower": 4,
+      "buner": 5,
+      "tor": 2,
+      "chitral": 3,
+      "mansehra": 9,
+      "hangu": 9,
+      "upper": 9,
+      "malakand": 3,
+      "abbottabad": 6,
+      "battagram": 6,
+      "haripur": 2,
+      "nowshehra": 1
+    },
+    "test": {
+      "karak": 8,
+      "shangla": 2,
+      "kohistan": 17,
+      "upper": 17,
+      "hangu": 3,
+      "abbottabad": 2,
+      "swat": 10,
+      "mansehra": 14,
+      "buner": 5,
+      "chitral": 11,
+      "haripur": 4,
+      "kohat": 10,
+      "lower": 3,
+      "battagram": 5,
+      "malakand": 3,
+      "nowshehra": 3
+    }
+  },
+  "mapping": {
+    "raw_0": "unknown/ignore",
+    "raw_1": "non-forest -> model class 0",
+    "raw_2": "forest -> model class 1",
+    "ignore_index": -100
+  },
+  "feature_order": [
+    "stored bands 1-11",
+    "NDVI",
+    "EVI",
+    "SAVI",
+    "MSAVI",
+    "NDMI",
+    "NBR",
+    "NBR2"
+  ],
+  "input_clip": 10.0
+}

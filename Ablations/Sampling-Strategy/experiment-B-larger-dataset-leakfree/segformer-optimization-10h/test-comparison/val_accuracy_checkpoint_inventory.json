@@ -1,0 +1,379 @@
+[
+  {
+    "job": "ms-reference",
+    "best_val_accuracy": 0.8352467658703531,
+    "best_epoch": 6.0,
+    "best_step": 2790,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-reference\\checkpoints\\best_val_forest_iou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-reference\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-reference\\checkpoints\\best_val_miou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-reference\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "ms-rgb-preserve",
+    "best_val_accuracy": 0.8360530425644714,
+    "best_epoch": 13.0,
+    "best_step": 6045,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-rgb-preserve\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-rgb-preserve\\checkpoints\\best_val_forest_iou.pth",
+        "step": 9300,
+        "epoch": 20.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-rgb-preserve\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-rgb-preserve\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-rgb-preserve\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-rgb-preserve\\checkpoints\\best_val_miou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-rgb-preserve\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-rgb-preserve\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "ms-transfer",
+    "best_val_accuracy": 0.8321574401538409,
+    "best_epoch": 15.0,
+    "best_step": 6975,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-transfer\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-transfer\\checkpoints\\best_val_forest_iou.pth",
+        "step": 6510,
+        "epoch": 14.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-transfer\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-transfer\\checkpoints\\best_val_loss.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-transfer\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-transfer\\checkpoints\\best_val_miou.pth",
+        "step": 7905,
+        "epoch": 17.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\ms-transfer\\models\\SegFormerB3_Optimization\\CustomSegformer\\ms-transfer\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "refine-ce",
+    "best_val_accuracy": 0.8363214510597755,
+    "best_epoch": 18.0,
+    "best_step": 8370,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-ce\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-ce\\checkpoints\\best_val_forest_iou.pth",
+        "step": 2790,
+        "epoch": 6.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-ce\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-ce\\checkpoints\\best_val_loss.pth",
+        "step": 465,
+        "epoch": 1.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-ce\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-ce\\checkpoints\\best_val_miou.pth",
+        "step": 7905,
+        "epoch": 17.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-ce\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-ce\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "refine-clip1",
+    "best_val_accuracy": 0.8379919961007184,
+    "best_epoch": 18.0,
+    "best_step": 8370,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-clip1\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-clip1\\checkpoints\\best_val_forest_iou.pth",
+        "step": 2325,
+        "epoch": 5.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-clip1\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-clip1\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-clip1\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-clip1\\checkpoints\\best_val_miou.pth",
+        "step": 2325,
+        "epoch": 5.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-clip1\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-clip1\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "refine-imagenet",
+    "best_val_accuracy": 0.8383201482624054,
+    "best_epoch": 18.0,
+    "best_step": 8370,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-imagenet\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-imagenet\\checkpoints\\best_val_forest_iou.pth",
+        "step": 2790,
+        "epoch": 6.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-imagenet\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-imagenet\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-imagenet\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-imagenet\\checkpoints\\best_val_miou.pth",
+        "step": 7905,
+        "epoch": 17.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-imagenet\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-imagenet\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "refine-wd1e3",
+    "best_val_accuracy": 0.8376463238022621,
+    "best_epoch": 18.0,
+    "best_step": 8370,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-wd1e3\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-wd1e3\\checkpoints\\best_val_forest_iou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-wd1e3\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-wd1e3\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-wd1e3\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-wd1e3\\checkpoints\\best_val_miou.pth",
+        "step": 2325,
+        "epoch": 5.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\refine-wd1e3\\models\\SegFormerB3_Optimization\\CustomSegformer\\refine-wd1e3\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-head10",
+    "best_val_accuracy": 0.8398517586187685,
+    "best_epoch": 16.0,
+    "best_step": 7440,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head10\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head10\\checkpoints\\best_val_forest_iou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head10\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head10\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head10\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head10\\checkpoints\\best_val_miou.pth",
+        "step": 4650,
+        "epoch": 10.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head10\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head10\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-head3",
+    "best_val_accuracy": 0.8361509801290112,
+    "best_epoch": 12.0,
+    "best_step": 5580,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head3\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head3\\checkpoints\\best_val_forest_iou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head3\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head3\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head3\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head3\\checkpoints\\best_val_miou.pth",
+        "step": 2790,
+        "epoch": 6.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-head3\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-head3\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-lr1e4",
+    "best_val_accuracy": 0.8379173603180816,
+    "best_epoch": 13.0,
+    "best_step": 6045,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr1e4\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr1e4\\checkpoints\\best_val_forest_iou.pth",
+        "step": 2790,
+        "epoch": 6.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr1e4\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr1e4\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr1e4\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr1e4\\checkpoints\\best_val_miou.pth",
+        "step": 3255,
+        "epoch": 7.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr1e4\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr1e4\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-lr2e5",
+    "best_val_accuracy": 0.8384368323732883,
+    "best_epoch": 18.0,
+    "best_step": 8370,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr2e5\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr2e5\\checkpoints\\best_val_forest_iou.pth",
+        "step": 2325,
+        "epoch": 5.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr2e5\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr2e5\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr2e5\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr2e5\\checkpoints\\best_val_miou.pth",
+        "step": 2325,
+        "epoch": 5.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-lr2e5\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-lr2e5\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-no-decay-norm",
+    "best_val_accuracy": 0.8363042813257417,
+    "best_epoch": 12.0,
+    "best_step": 5580,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-no-decay-norm\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-no-decay-norm\\checkpoints\\best_val_forest_iou.pth",
+        "step": 4650,
+        "epoch": 10.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-no-decay-norm\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-no-decay-norm\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-no-decay-norm\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-no-decay-norm\\checkpoints\\best_val_miou.pth",
+        "step": 4650,
+        "epoch": 10.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-no-decay-norm\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-no-decay-norm\\model_last.pth",
+        "step": 9300,
+        "epoch": 20.0
+      }
+    ]
+  },
+  {
+    "job": "rgb-reference",
+    "best_val_accuracy": 0.839353836331788,
+    "best_epoch": 40.0,
+    "best_step": 18600,
+    "checkpoint": null,
+    "available": [
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_forest_iou.pth",
+        "step": 16275,
+        "epoch": 35.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_loss.pth",
+        "step": 1395,
+        "epoch": 3.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\checkpoints\\best_val_miou.pth",
+        "step": 17670,
+        "epoch": 38.0
+      },
+      {
+        "path": "Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\segformer-optimization-10h\\jobs\\rgb-reference\\models\\SegFormerB3_Optimization\\CustomSegformer\\rgb-reference\\model_last.pth",
+        "step": 27900,
+        "epoch": 60.0
+      }
+    ]
+  }
+]

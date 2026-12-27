@@ -1,0 +1,56 @@
+{
+  "pilot_recipe": {
+    "setups": [
+      "K",
+      "K-A",
+      "N"
+    ],
+    "weights_revision": "2ed52ead062a51a64521ed3871d52914bf532876",
+    "weights_sha256": "09739f6d95638e5caf0d33fcbca85b7cff62b8ca16ec2926d781109939c6b201",
+    "upstream_sha256": "572207a2b6553ff85d81b602eebda2041623073f01fc0c6d1280c5a2add040f6",
+    "manifest_sha256": "c1e9582f0240588bb9f7b4468687ecabfb160e216db9e94e5914a6e3fbfb6abd",
+    "nepal_manifest_sha256": "15b53d744c280610770ac60c962580c19ff24b3df0a1a6d1e627d165acfaabea",
+    "seed": 42,
+    "tile_size": 224,
+    "batch": 8,
+    "rate": 0.001,
+    "weight_decay": 0.01,
+    "max_epochs": 30,
+    "patience": 5,
+    "input_mean": [
+      1087.0,
+      1342.0,
+      1433.0,
+      2734.0,
+      1958.0,
+      1363.0
+    ],
+    "input_std": [
+      2248.0,
+      2179.0,
+      2178.0,
+      1850.0,
+      1242.0,
+      1049.0
+    ],
+    "initialization": "ImageNet VMamba-Tiny (s2l5), fixed BGR plus averaged infrared kernels",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "torch": "2.14.0.dev20260627+cu132",
+    "code": {
+      "vmamba_pilot.py": "896575419f66e0e238a7a053bf124390164bb4b7075e607f176c1fce584f8ddf",
+      "vmamba_model.py": "cecdd467fa09a5926e8209a5357ff0f93421414ad6836c3a687e8f9f3a13d12b",
+      "nepal_pilot.py": "109ec9928add43fb9bf8ba7de122235f2def443cccd2dd79aa864a341ee72e68",
+      "models.py": "5ce305d72de8b27be0a77af6a5ed7fe32f2eec23ce57e605036eac03cd503025",
+      "protocol.py": "3bdf2d2e0bb29981f53d026be31b431291fab7854114d0663456e53af7d175da"
+    }
+  },
+  "baseline_sha256": "e30c0ca1cd3f175f97c341f9923dc291da1399f40c8f3f232bcbe5424bd577cc",
+  "trainable": "encoder and decoder",
+  "learning_rate": 0.0001,
+  "setup": "K",
+  "seed": 42,
+  "batch": 8,
+  "max_epochs": 30,
+  "patience": 5,
+  "runner_sha256": "d4493db16b509475baae8973c3ca01781cfcd2314eee4f8a6d038f89f7c65a50"
+}

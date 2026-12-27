@@ -1,0 +1,56 @@
+
+############################################################
+# Training Log - 2026-10-12 12:34:15
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Resumed - 2026-10-12 14:24:30
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\jobs\vanilla-unet-ms-s42\artifacts\models\ExperimentB_ForestDataset1162_UNet_MS_v3\UNet\vanilla-unet-ms-s42\model_last.pth
+# Resume epoch: 33
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 42
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-10-12 14:28:18
+############################################################

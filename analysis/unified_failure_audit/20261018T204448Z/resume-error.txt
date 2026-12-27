@@ -1,0 +1,65 @@
+C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG11_Weights.IMAGENET1K_V1`. You can also use `weights=VGG11_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 102054.36it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.weight                     | UNEXPECTED |                                                                                                  
+classifier.bias                       | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 44610.43it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 82382.73it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 61513.85it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key                                   | Status     |                                                                                                  
+--------------------------------------+------------+--------------------------------------------------------------------------------------------------
+classifier.weight                     | UNEXPECTED |                                                                                                  
+classifier.bias                       | UNEXPECTED |                                                                                                  
+stages.0.patch_embeddings.proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([64, 3, 7, 7]) vs model:torch.Size([64, 18, 7, 7])
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 81735.96it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/628 [00:00<?, ?it/s]Loading weights: 100%|##########| 628/628 [00:00<00:00, 57832.15it/s]
+[transformers] [1mSegformerModel LOAD REPORT[0m from: C:\Users\Huzaifa Jawad\.cache\huggingface\hub\models--nvidia--mit-b3\snapshots\0e0522cf0515903a0d35abc5adc9df78a25fde7c
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+<tifffile.TiffPage 0 @8257946> parsing GDAL_NODATA tag raised ValueError: 999 is not castable to int16
+<tifffile.TiffPage 0 @12060798> parsing GDAL_NODATA tag raised ValueError: 999 is not castable to int16
+<tifffile.TiffPage 0 @35375434> parsing GDAL_NODATA tag raised ValueError: 999 is not castable to int16

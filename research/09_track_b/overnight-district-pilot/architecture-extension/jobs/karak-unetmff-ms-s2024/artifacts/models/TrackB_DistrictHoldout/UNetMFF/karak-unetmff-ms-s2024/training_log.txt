@@ -1,0 +1,83 @@
+
+############################################################
+# Training Log - 2026-12-20 14:23:37
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 2024
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Resumed - 2026-12-21 09:33:20
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\research\09_track_b\overnight-district-pilot\architecture-extension\jobs\karak-unetmff-ms-s2024\artifacts\models\TrackB_DistrictHoldout\UNetMFF\karak-unetmff-ms-s2024\model_last.pth
+# Resume epoch: 10
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 2024
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Resumed - 2026-12-21 15:14:04
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\research\09_track_b\overnight-district-pilot\architecture-extension\jobs\karak-unetmff-ms-s2024\artifacts\models\TrackB_DistrictHoldout\UNetMFF\karak-unetmff-ms-s2024\model_last.pth
+# Resume epoch: 31
+############################################################
+Train data shape: torch.Size([18, 128, 128])
+Val data shape: torch.Size([18, 128, 128])
+Test data shape: torch.Size([18, 128, 128])
+Model architecture: UNet
+Optimizer: AdamW
+Learning rate: 0.0003
+Gradient clipping max norm: 0.5
+LR scheduler interval: epoch
+Epochs: 60
+Seed: 2024
+Initial state path: None
+Initial state SHA-256: None
+Numeric precision: FP32
+Autocast enabled: False
+Autocast dtype: torch.float32
+GradScaler enabled: False
+Unknown-label masking enabled: True
+Unknown source label: 0
+Loss/metric ignore index: -100
+TF32 matmul: False
+TF32 cuDNN: False
+
+############################################################
+# Training Complete - 2026-12-21 15:21:24
+############################################################

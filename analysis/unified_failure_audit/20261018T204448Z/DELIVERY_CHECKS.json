@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "models": 27,
+  "sources": 1162,
+  "validation_sources": 116,
+  "probability_cache_files": 3132,
+  "all_input_checkpoint_and_source_hashes_unchanged": true,
+  "all_cached_probabilities_and_masks_valid": true,
+  "reproduction_passed": 156,
+  "historical_missing_reference_metrics": 6,
+  "pairwise_comparisons": 351,
+  "review_panels_indexed": 30,
+  "training_restarted": false
+}

@@ -1,0 +1,19 @@
+{
+  "modules": [
+    "Ablations/Sampling-Strategy/evaluate_datamap.py",
+    "Ablations/Sampling-Strategy/evaluate_historical.py",
+    "Ablations/Sampling-Strategy/evaluate_nonoverlap.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset/build_experiment_B_report.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/build_experiment_B_report.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/common.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/refine_provenance.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/architecture-improvement/suite.py",
+    "Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/diagnostics/run_diagnostics.py",
+    "analysis/unified_failure_audit/curation.py",
+    "analysis/unified_failure_audit/final_checks.py",
+    "analysis/unified_failure_audit/pipeline_audit_report.py",
+    "analysis/unified_failure_audit/report.py"
+  ],
+  "scope": "Historical Markdown reads only; native writes retain original destinations; republish with Docs/tools/organize_experiment_reports.py --refresh",
+  "training_settings_changed": false
+}

@@ -1,0 +1,14 @@
+# Publication contribution mapping
+
+These are conditional narratives for advisor and Phase 6 review. No experimental design is frozen.
+
+| Paper | Phase 5 contribution and evidence needed | Scope and fallback |
+| --- | --- | --- |
+| A · Forest omission under accuracy-led selection | I01 establishes metric support, I04 separates ranking and prevalence, and XF01 translates recorded omissions and commissions into a checkpoint-policy trade-off. I05 adds local portability only if eligible. I07 provides an optional class-specific failure panel. | Best route to one IGARSS full paper. Existing frozen predictions are enough for the core measurements. Exact prior stride or new geographic proof is not required for a carefully bounded same-support claim, but must be verified for such reproduction/transfer claims. |
+| A-alt · Forest inference support and tiling | I01/I02 quantify weighting, coverage and prediction aggregation using shared masks. Pair with an omission example. | An alternate January narrative if a materially informative decomposition is reproducible and A is weak. Overlaps too strongly to form a second January paper from the same leads. |
+| B · Usable complementary Forest predictions | I10 assesses candidate coverage, I11 estimates label-free competence with the same expert access as baselines, I12 extends to measured cost–coverage. | A scientifically independent later paper needs independently evaluated decision gain or a rigorously bounded negative. A label-aware upper bound alone is background. |
+| C · Depth pathway and time to quality | I13–I15 differentiate censored optimization profiles, route sensitivity and training attribution. | Later separate methods paper only if controls and seeds warrant it. |
+| D · Conditional spectral benefit | I16–I18 test physical observations versus deterministic transforms and matched initialization under specified conditions. | Later applied paper if independent measurement or transfer addresses close precedent. |
+| J · JARS extension of A | I03 geographic/acquisition validation, I06 policy transport, I08 independent reference and XF02 ambiguity scenarios. | Substantive extension with new evidence and reporting. Cite and disclose related proceedings under verified policies. |
+
+**Timeline.** Dec 20 assessment/priority lock and identify protocol objections. Jan 2 target for essential authorized results only. Jan 6 draft, Jan 7–10 professor feedback and verification, early Jan 11 local upload (official 23:59 AoE). Preserve the previous 4–6 focused-day core package and short CPU work by treating XF01 as a compact outcome or substitution for thin I05 support. Avoid making XF02 or any rerun a January dependency. Optional stitched inference needs the existing capped pilot. [Official deadline](https://2027.ieeeigarss.org/papers.php) · [Phase 3.1 feasible schedule](../igarss_2027/deadline_feasibility.md) · [Publication strategy](../igarss_2027/multi_publication_strategy.md)

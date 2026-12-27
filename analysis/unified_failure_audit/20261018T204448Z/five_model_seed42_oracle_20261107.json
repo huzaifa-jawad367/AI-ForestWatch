@@ -1,0 +1,139 @@
+{
+  "calculated_date": "2026-11-07",
+  "split": "validation",
+  "source_tiles": 116,
+  "sampling": "four nonoverlapping 128x128 quadrants per 256x256 source",
+  "threshold": 0.5,
+  "cache_sha256_verified": true,
+  "test_used": false,
+  "groups": {
+    "three_ms_unets_seed42": {
+      "models": [
+        "vanilla-unet-ms-s42",
+        "unet-se-ms-s42",
+        "unet-mff-se-ms-s42"
+      ],
+      "oracle": {
+        "accuracy": 0.8680374538475797,
+        "forest_precision": 0.7210676143614316,
+        "forest_recall": 0.8148842690389454,
+        "forest_f1": 0.7651107592716236,
+        "forest_iou": 0.6195784480398723,
+        "valid_pixels": 5707718,
+        "tn": 3727796,
+        "fp": 474534,
+        "fn": 278671,
+        "tp": 1226717
+      },
+      "majority": {
+        "accuracy": 0.8338379716727421,
+        "forest_precision": 0.6592208730731365,
+        "forest_recall": 0.7659380837365516,
+        "forest_f1": 0.7085839370663277,
+        "forest_iou": 0.5486875666209837,
+        "valid_pixels": 5707718,
+        "tn": 3606278,
+        "fp": 596052,
+        "fn": 352354,
+        "tp": 1153034
+      }
+    },
+    "three_ms_unets_plus_ms_segformer": {
+      "models": [
+        "vanilla-unet-ms-s42",
+        "unet-se-ms-s42",
+        "unet-mff-se-ms-s42",
+        "segformerb3-ms-s42"
+      ],
+      "oracle": {
+        "accuracy": 0.8831993802076417,
+        "forest_precision": 0.7460641667991764,
+        "forest_recall": 0.8446327458435965,
+        "forest_f1": 0.7922945229486567,
+        "forest_iou": 0.6560328970959645,
+        "valid_pixels": 5707718,
+        "tn": 3769553,
+        "fp": 432777,
+        "fn": 233888,
+        "tp": 1271500
+      },
+      "majority": {
+        "accuracy": 0.8381812135778257,
+        "forest_precision": 0.673556352146021,
+        "forest_recall": 0.749907665000651,
+        "forest_f1": 0.7096843547849703,
+        "forest_iou": 0.5500083312302255,
+        "valid_pixels": 5707718,
+        "tn": 3655200,
+        "fp": 547130,
+        "fn": 376486,
+        "tp": 1128902
+      }
+    },
+    "three_ms_unets_plus_rgb_segformer": {
+      "models": [
+        "vanilla-unet-ms-s42",
+        "unet-se-ms-s42",
+        "unet-mff-se-ms-s42",
+        "segformerb3-rgb-s42"
+      ],
+      "oracle": {
+        "accuracy": 0.8862081132950156,
+        "forest_precision": 0.7578764308457687,
+        "forest_recall": 0.8354670025269233,
+        "forest_f1": 0.7947825141805608,
+        "forest_iou": 0.6594515293147944,
+        "valid_pixels": 5707718,
+        "tn": 3800524,
+        "fp": 401806,
+        "fn": 247686,
+        "tp": 1257702
+      },
+      "majority": {
+        "accuracy": 0.8383921560245268,
+        "forest_precision": 0.6754706599774377,
+        "forest_recall": 0.7453739501045578,
+        "forest_f1": 0.708702739813413,
+        "forest_iou": 0.5488300499538027,
+        "valid_pixels": 5707718,
+        "tn": 3663229,
+        "fp": 539101,
+        "fn": 383311,
+        "tp": 1122077
+      }
+    },
+    "proposed_five_models_seed42": {
+      "models": [
+        "vanilla-unet-ms-s42",
+        "unet-se-ms-s42",
+        "unet-mff-se-ms-s42",
+        "segformerb3-ms-s42",
+        "segformerb3-rgb-s42"
+      ],
+      "oracle": {
+        "accuracy": 0.89667867263239,
+        "forest_precision": 0.7746103189964954,
+        "forest_recall": 0.8578705290596178,
+        "forest_f1": 0.8141171946535711,
+        "forest_iou": 0.686507293118012,
+        "valid_pixels": 5707718,
+        "tn": 3826561,
+        "fp": 375769,
+        "fn": 213960,
+        "tp": 1291428
+      },
+      "majority": {
+        "accuracy": 0.8352607819797685,
+        "forest_precision": 0.6611053174450674,
+        "forest_recall": 0.7702114006488693,
+        "forest_f1": 0.711499902277202,
+        "forest_iou": 0.5521923541446799,
+        "valid_pixels": 5707718,
+        "tn": 3607966,
+        "fp": 594364,
+        "fn": 345921,
+        "tp": 1159467
+      }
+    }
+  }
+}

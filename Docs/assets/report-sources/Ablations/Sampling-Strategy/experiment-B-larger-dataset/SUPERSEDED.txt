@@ -1,0 +1,7 @@
+﻿# Superseded Experiment B run set
+
+On 2026-10-12 the first two seed-42 jobs were run with `Data/AI_ForestWatch/Forest-Dataset/temp_split_seed42` by mistake. The user specified `temp_split_seed42_leakfree`.
+
+The first Vanilla UNet-MS training run and the partial UNet-SE seed-42 run, along with all three smoke runs in this directory, are invalid for Experiment B and must not be included in its report or reused as checkpoints. The replications and MFF+SE pilot were not started. No test inference was run.
+
+Corrected preflight, configs, smoke checks, and all new Experiment B runs are isolated under `Ablations/Sampling-Strategy/experiment-B-larger-dataset-leakfree/` and use the requested split with its own train-only normalization.

@@ -1,0 +1,82 @@
+{
+  "identity": "6c027422213aff111c4c78b6bc8db4126f9e653b201c92a700265723d725cea0",
+  "complete": true,
+  "best_epoch": 7,
+  "best_validation_loss": 0.8881213789762452,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3071780829202562,
+      "validation_loss": 1.230123475540516,
+      "seconds": 1.8446697999970638
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1989249047778903,
+      "validation_loss": 0.9948875446652257,
+      "seconds": 1.7972927000009804
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.019501180875869,
+      "validation_loss": 0.9199235369992811,
+      "seconds": 1.7840606000027037
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9450991778146653,
+      "validation_loss": 0.9292695854985437,
+      "seconds": 1.7875688999993145
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8949258724848429,
+      "validation_loss": 0.8895896908848785,
+      "seconds": 1.7805776000022888
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8269504762831188,
+      "validation_loss": 0.9441584930863491,
+      "seconds": 1.7828124000006937
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.8162905857676551,
+      "validation_loss": 0.8881213789762452,
+      "seconds": 1.7834829999992508
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7966399079277402,
+      "validation_loss": 0.9144300333289213,
+      "seconds": 1.7841546999989077
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7513527813411894,
+      "validation_loss": 0.9300454425257306,
+      "seconds": 1.7833854999989853
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7240183296657744,
+      "validation_loss": 0.9537247266880301,
+      "seconds": 1.7825212000025203
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6929852082615807,
+      "validation_loss": 0.9908476527347121,
+      "seconds": 1.7807020999971428
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6623080117361886,
+      "validation_loss": 0.9606271732685178,
+      "seconds": 1.7946365000025253
+    }
+  ],
+  "peak_mib": 3990.7,
+  "best_sha256": "b14b758fca120bdbdb5cb7a153c789e7b2a9878fb6764362dea40b78ba2a1046"
+}

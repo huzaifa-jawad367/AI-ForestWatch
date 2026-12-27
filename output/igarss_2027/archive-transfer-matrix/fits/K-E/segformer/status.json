@@ -1,0 +1,76 @@
+{
+  "identity": "b6e2e2c4ff3f03a67006b27c42e66623893dfac3327a206f74df8557a3ba70fb",
+  "complete": true,
+  "best_epoch": 6,
+  "best_validation_loss": 0.9148482065934401,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.288902101062593,
+      "validation_loss": 1.2198091910435602,
+      "seconds": 1.0694529000029434
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0664199420383997,
+      "validation_loss": 1.120552820425767,
+      "seconds": 1.004606499998772
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0016159216562908,
+      "validation_loss": 0.9726461474712078,
+      "seconds": 0.9851421999992453
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9031259502683368,
+      "validation_loss": 0.922614351602701,
+      "seconds": 0.9741632000004756
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.910444662684486,
+      "validation_loss": 0.9982601495889517,
+      "seconds": 0.9892410999964341
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8588836760748,
+      "validation_loss": 0.9148482065934401,
+      "seconds": 0.9829757999978028
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7771659550212678,
+      "validation_loss": 0.9462794854090764,
+      "seconds": 0.9837393999987398
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7668228291329884,
+      "validation_loss": 0.9284367561340332,
+      "seconds": 0.9867181999943568
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7437926559221177,
+      "validation_loss": 1.0009332390931935,
+      "seconds": 0.9929938999994192
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7571770009540376,
+      "validation_loss": 0.9745832562446595,
+      "seconds": 0.9978355999992345
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.7587462720416841,
+      "validation_loss": 0.9360455879798302,
+      "seconds": 0.9852086000028066
+    }
+  ],
+  "peak_mib": 2777.5,
+  "best_sha256": "732534a1862f74dde2d94b651d4428c703379a4cc2cae4a6d64de92bac535d51"
+}

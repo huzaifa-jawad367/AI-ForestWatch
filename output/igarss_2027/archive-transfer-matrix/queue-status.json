@@ -1,0 +1,216 @@
+{
+  "updated": "2026-12-26T22:00:05.687708-08:00",
+  "state": "finished",
+  "jobs": [
+    {
+      "setup": "K",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 8
+    },
+    {
+      "setup": "K",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 8
+    },
+    {
+      "setup": "K-A",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 13
+    },
+    {
+      "setup": "K-A",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 9
+    },
+    {
+      "setup": "N",
+      "model": "unet",
+      "status": "reused",
+      "best_epoch": 18
+    },
+    {
+      "setup": "N",
+      "model": "prithvi",
+      "status": "reused",
+      "best_epoch": 23
+    },
+    {
+      "setup": "K-B",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 7
+    },
+    {
+      "setup": "K-B",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 7
+    },
+    {
+      "setup": "K-C",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 12
+    },
+    {
+      "setup": "K-C",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 11
+    },
+    {
+      "setup": "K-D",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 9
+    },
+    {
+      "setup": "K-D",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 8
+    },
+    {
+      "setup": "K-E",
+      "model": "unet",
+      "status": "complete",
+      "best_epoch": 11
+    },
+    {
+      "setup": "K-E",
+      "model": "prithvi",
+      "status": "complete",
+      "best_epoch": 3
+    },
+    {
+      "setup": "K",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 11
+    },
+    {
+      "setup": "K-A",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 11
+    },
+    {
+      "setup": "N",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 18
+    },
+    {
+      "setup": "K-B",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 7
+    },
+    {
+      "setup": "K-C",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 9
+    },
+    {
+      "setup": "K-D",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 16
+    },
+    {
+      "setup": "K-E",
+      "model": "unet-se",
+      "status": "complete",
+      "best_epoch": 9
+    },
+    {
+      "setup": "K",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 8
+    },
+    {
+      "setup": "K-A",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 12
+    },
+    {
+      "setup": "N",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 21
+    },
+    {
+      "setup": "K-B",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 10
+    },
+    {
+      "setup": "K-C",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 13
+    },
+    {
+      "setup": "K-D",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 16
+    },
+    {
+      "setup": "K-E",
+      "model": "unet-mff-se",
+      "status": "complete",
+      "best_epoch": 5
+    },
+    {
+      "setup": "K",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 11
+    },
+    {
+      "setup": "K-A",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 5
+    },
+    {
+      "setup": "N",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 8
+    },
+    {
+      "setup": "K-B",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 7
+    },
+    {
+      "setup": "K-C",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 4
+    },
+    {
+      "setup": "K-D",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 5
+    },
+    {
+      "setup": "K-E",
+      "model": "segformer",
+      "status": "complete",
+      "best_epoch": 6
+    }
+  ]
+}

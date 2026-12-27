@@ -1,0 +1,23 @@
+# RGB / MS architecture diagnostics
+
+Validation only. Shared errors do not establish annotation mistakes. Unknown-mask edges are excluded from known-class boundary measurements. Threshold 0.5; all sources and preprocessing are frozen. Checkpoint-policy comparisons are validation-only and do not change the primary minimum-loss selection rule.
+
+## RGB
+
+Completed models: 5. Common errors cover 10.00% of labelled validation pixels; 57.99% lie within three pixels of an adjacent known forest/nonforest boundary. Partial groups are provisional; shared-error counts change as models finish.
+
+![Validation PR, seed 42](diagnostics/RGB_validation_pr.png)
+
+![Shared validation errors: blue missed forest; red false forest](diagnostics/RGB_shared_errors_1.png)
+
+[Detailed counts and included models](diagnostics/RGB_shared_errors.json)
+
+## MS
+
+Completed models: 10. Common errors cover 9.72% of labelled validation pixels; 57.85% lie within three pixels of an adjacent known forest/nonforest boundary. Partial groups are provisional; shared-error counts change as models finish.
+
+![Validation PR, seed 42](diagnostics/MS_validation_pr.png)
+
+![Shared validation errors: blue missed forest; red false forest](diagnostics/MS_shared_errors_1.png)
+
+[Detailed counts and included models](diagnostics/MS_shared_errors.json)

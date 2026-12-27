@@ -1,0 +1,64 @@
+﻿{
+    "experiment_id":  "B-larger-dataset-architecture-comparison-v1",
+    "run_id":  "unet-se-ms-s42",
+    "architecture":  "UNetSE",
+    "seed":  42,
+    "role":  "pilot",
+    "status":  "invalidated_wrong_split",
+    "started_utc":  "2026-10-12T14:27:54.052831+00:00",
+    "repo_sha":  "77e0b5db27331638df8094c1dd319ed25e124d37",
+    "branch":  "ablations/sampling-strategy",
+    "dirty_worktree":  true,
+    "resolved_config_sha256":  "72390e666843e7c0dcbc66b75f46390f8ce391f50075b80cfc18bf7d2f3e35fe",
+    "split_sha256":  "0576c10d24e23cd6b7a103db1e7452b3b84e1a575f64d82431be2e7e9ba4d541",
+    "normalization_sha256":  "3ecb9ec8e82ddde4072d2630bc169efae336179102d82fda1086ca8bacb8f685",
+    "train_val_test_sources":  {
+                                   "train":  929,
+                                   "val":  116,
+                                   "test":  117
+                               },
+    "sampling":  {
+                     "strategy":  "random-16",
+                     "crops_per_tile_per_sampling_epoch":  16,
+                     "source_tile_count":  929,
+                     "crops_per_sampling_epoch":  14864,
+                     "batch_size":  32,
+                     "optimizer_updates_per_budget_epoch":  465,
+                     "crop_batches_per_budget_epoch":  465,
+                     "seed":  42,
+                     "history_path":  "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset\\jobs\\unet-se-ms-s42\\sampling_epochs.jsonl"
+                 },
+    "optimizer":  {
+                      "type":  "AdamW",
+                      "args":  {
+                                   "lr":  0.0003,
+                                   "weight_decay":  0.0001
+                               }
+                  },
+    "scheduler":  {
+                      "type":  "CosineAnnealingLR",
+                      "args":  {
+                                   "T_max":  60,
+                                   "eta_min":  1E-06
+                               }
+                  },
+    "class_weights":  [
+                          10.0,
+                          16.015226643744583
+                      ],
+    "focal_gamma":  2,
+    "dropout":  0.6,
+    "gradient_clip":  0.5,
+    "precision":  "fp32",
+    "max_budget_epochs":  60,
+    "early_stopping_patience":  10,
+    "checkpoint_policy":  "minimum full-validation corrected W1 focal loss",
+    "threshold":  0.5,
+    "test_status":  "not_run",
+    "python":  "3.14.5",
+    "pytorch":  "2.14.0.dev20260627+cu132",
+    "cuda":  "13.2",
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti",
+    "invalidation_reason":  "Invalid for Experiment B: training used temp_split_seed42. The user-specified split is temp_split_seed42_leakfree. Do not reuse these checkpoints or metrics.",
+    "invalidation_utc":  "2026-10-12T19:33:31.6203615Z"
+}

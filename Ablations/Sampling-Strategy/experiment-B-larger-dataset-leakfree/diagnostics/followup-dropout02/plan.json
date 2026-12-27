@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "baseline_run": "unet-mff-se-ms-s42",
+  "run_id": "unet-mff-se-ms-s42-dropout02",
+  "architecture": "UNetMFFSE",
+  "seed": 42,
+  "changed_training_hyperparameters": {
+    "dropout_p": {
+      "baseline": 0.6,
+      "followup": 0.2
+    }
+  },
+  "rationale": "Evaluation-mode fitting is limited: seed-42 MFF+SE Forest F1 is 0.6954 train versus 0.7037 validation at the selected checkpoint and 0.7049 train at the final checkpoint. Test only the dropout hypothesis, with all other training settings fixed.",
+  "checkpoint_rule": "minimum full validation W1 focal loss",
+  "test_used_for_selection": false,
+  "maximum_epochs": 60,
+  "patience": 10,
+  "run_from_scratch": true,
+  "config_sha256": "30fa798cc5a31903304b86fe004ce200f61455f35f1b25d27b7ed2a2c92b8ce5"
+}

@@ -1,0 +1,18 @@
+
+############################################################
+# Training Log - 2026-10-21 15:27:31
+############################################################
+
+############################################################
+# Training Complete - 2026-10-21 15:57:08
+############################################################
+
+############################################################
+# Training Resumed - 2026-10-22 04:22:30
+# Checkpoint: C:\Users\Huzaifa Jawad\projects\personal\RemoteSensing\AI-ForestWatch\AI-ForestWatch\Ablations\Sampling-Strategy\experiment-B-larger-dataset-leakfree\segformer-optimization-10h\jobs\rgb-reference\models\SegFormerB3_Optimization\CustomSegformer\rgb-reference\model_last.pth
+# Resume epoch: 21
+############################################################
+
+############################################################
+# Training Complete - 2026-10-22 05:20:45
+############################################################

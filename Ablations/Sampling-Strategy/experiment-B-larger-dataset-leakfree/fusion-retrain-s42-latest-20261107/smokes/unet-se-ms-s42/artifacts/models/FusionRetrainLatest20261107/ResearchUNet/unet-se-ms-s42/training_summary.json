@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "architecture": "ResearchUNet",
+  "seed": 42,
+  "total_optimizer_steps": 2,
+  "budget_epoch": 0.004301075268817204,
+  "crops_seen": 64,
+  "source_exposures_cumulative": 64,
+  "unique_training_sources_seen": 64,
+  "runtime_seconds": 8.273883899993962,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.1719735040516883,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-se-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-se-ms-s42\\checkpoints\\best_val_loss.pth",
+      "sha256": "9e04da50eb4029b98acb90a00f946417fbb85e4b989b339d57dc0f0effee8ea6"
+    },
+    "best_val_forest_iou": {
+      "value": 0.3984750389277992,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-se-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-se-ms-s42\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "8324423ec29784e30d5a712e64273301cc96d91cc0297352b2f9dd533deb88e5"
+    },
+    "best_val_miou": {
+      "value": 0.48450309600872643,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-se-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-se-ms-s42\\checkpoints\\best_val_miou.pth",
+      "sha256": "0eeafcc97153114f525b0b30b0ef0cd3cff609cca513284015d35b688878f69d"
+    },
+    "best_val_accuracy": {
+      "value": 0.665652367548642,
+      "global_step": 1,
+      "budget_epoch": 0.002150537634408602,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-se-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-se-ms-s42\\checkpoints\\best_val_accuracy.pth",
+      "sha256": "0302e65167e4223d1c294041da56282cf2dc3ec8e50ba5ad6d1eae06c9f310c2"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-B-larger-dataset-leakfree\\fusion-retrain-s42-latest-20261107\\smokes\\unet-se-ms-s42\\artifacts\\models\\FusionRetrainLatest20261107\\ResearchUNet\\unet-se-ms-s42\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1,
+    2
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_all_architecture_seed_checkpoints",
+  "max_budget_epochs": 60,
+  "updates_per_budget_epoch": 465,
+  "bad_validation_epochs_at_stop": 1,
+  "stop_reason": "max_epoch_budget_reached",
+  "validation_source_count": 116,
+  "early_stopping": false,
+  "recipe": {
+    "family": "UNet",
+    "modality": "MS",
+    "architecture": {
+      "input_channels": 18,
+      "num_classes": 2,
+      "topology": "ENC_4_DEC_4",
+      "use_mff": false,
+      "use_se": true,
+      "full_width": false,
+      "residual_mff": false,
+      "identity_se": false,
+      "se_reduction": 16,
+      "dropout_p": 0.6,
+      "se_flags": {
+        "input": false,
+        "encoder": true,
+        "decoder": false,
+        "bottleneck": false
+      }
+    }
+  },
+  "scheduler_restored_on_resume": true,
+  "primary_selection": "minimum validation loss",
+  "secondary_selection": "maximum validation accuracy",
+  "test_used_for_selection": false
+}

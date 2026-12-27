@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "architecture": "SegFormerB3",
+      "modality": "RGB",
+      "output_shape": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "finite_gradients": true,
+      "normalization_channels": 3
+    },
+    {
+      "architecture": "SegFormerB3",
+      "modality": "MS",
+      "output_shape": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "finite_gradients": true,
+      "normalization_channels": 18
+    },
+    {
+      "architecture": "UNet",
+      "modality": "RGB",
+      "output_shape": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "finite_gradients": true,
+      "normalization_channels": 3
+    },
+    {
+      "architecture": "UNetSE",
+      "modality": "RGB",
+      "output_shape": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "finite_gradients": true,
+      "normalization_channels": 3
+    },
+    {
+      "architecture": "UNetMFFSE",
+      "modality": "RGB",
+      "output_shape": [
+        2,
+        2,
+        128,
+        128
+      ],
+      "finite_gradients": true,
+      "normalization_channels": 3
+    }
+  ],
+  "segformer_scheduler_total_steps": 27900,
+  "warmup_steps": 1395
+}

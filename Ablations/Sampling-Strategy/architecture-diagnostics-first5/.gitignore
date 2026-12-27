@@ -1,0 +1,4 @@
+results/
+*.txt
+scheduler_status.json
+__pycache__/

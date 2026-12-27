@@ -1,0 +1,144 @@
+{
+  "source_ids": [
+    "abbottabad_2015_1.pkl",
+    "abbottabad_2015_10.pkl",
+    "abbottabad_2015_11.pkl",
+    "abbottabad_2015_13.pkl",
+    "abbottabad_2015_14.pkl",
+    "abbottabad_2015_15.pkl",
+    "abbottabad_2015_16.pkl",
+    "abbottabad_2015_17.pkl"
+  ],
+  "mode": "one train-mode forward/backward per model; no optimizer steps; checkpoint files unchanged",
+  "models": [
+    {
+      "model_id": "vanilla-unet-ms-s42",
+      "checkpoint_sha256": "0062c72201d75b5025341ad4533c9dfee0f812f01b725a3caae185749e8ccf60",
+      "loss": 0.13858984410762787,
+      "explicit_focal_loss": 0.13858984410762787,
+      "labelled_pixels": 436918,
+      "softmax_matches": true,
+      "dropout": [
+        {
+          "name": "dropout",
+          "p": 0.6
+        }
+      ],
+      "gates": []
+    },
+    {
+      "model_id": "unet-se-ms-s42",
+      "checkpoint_sha256": "d048a2e5c950ef20bf607a0f5b582d6962c76604eb4cf9e485c7cf00d0b1a8ea",
+      "loss": 0.14456449449062347,
+      "explicit_focal_loss": 0.14456449449062347,
+      "labelled_pixels": 436918,
+      "softmax_matches": true,
+      "dropout": [
+        {
+          "name": "dropout",
+          "p": 0.6
+        }
+      ],
+      "gates": [
+        {
+          "name": "encoder_1.se",
+          "mean": 0.4861336350440979,
+          "min": 0.11132839322090149,
+          "max": 0.8549097776412964
+        },
+        {
+          "name": "encoder_2.se",
+          "mean": 0.486244261264801,
+          "min": 0.1610904186964035,
+          "max": 0.8619139194488525
+        },
+        {
+          "name": "encoder_3.se",
+          "mean": 0.4692766070365906,
+          "min": 0.0021929771173745394,
+          "max": 0.998967170715332
+        },
+        {
+          "name": "encoder_4.se",
+          "mean": 0.47903791069984436,
+          "min": 0.05803382396697998,
+          "max": 0.942044198513031
+        }
+      ]
+    },
+    {
+      "model_id": "unet-mff-se-ms-s42",
+      "checkpoint_sha256": "62d01656357bcab9bc1c59600061ac23e765edc8f7d6a2ac670f2ebe150323b7",
+      "loss": 0.14361751079559326,
+      "explicit_focal_loss": 0.14361751079559326,
+      "labelled_pixels": 436918,
+      "softmax_matches": true,
+      "dropout": [
+        {
+          "name": "dropout",
+          "p": 0.6
+        }
+      ],
+      "gates": [
+        {
+          "name": "encoder_1.se",
+          "mean": 0.4901007115840912,
+          "min": 0.16540363430976868,
+          "max": 0.7412844300270081
+        },
+        {
+          "name": "encoder_2.se",
+          "mean": 0.5100702047348022,
+          "min": 0.09839732199907303,
+          "max": 0.926773190498352
+        },
+        {
+          "name": "encoder_3.se",
+          "mean": 0.46532735228538513,
+          "min": 0.030612561851739883,
+          "max": 0.973162055015564
+        },
+        {
+          "name": "encoder_4.se",
+          "mean": 0.3709070682525635,
+          "min": 0.012851068750023842,
+          "max": 0.9698882102966309
+        },
+        {
+          "name": "decoder_4.se",
+          "mean": 0.46969708800315857,
+          "min": 0.09854649752378464,
+          "max": 0.8936629891395569
+        },
+        {
+          "name": "decoder_3.se",
+          "mean": 0.47326841950416565,
+          "min": 0.15603423118591309,
+          "max": 0.8953837752342224
+        },
+        {
+          "name": "decoder_2.se",
+          "mean": 0.5057677030563354,
+          "min": 0.0658976137638092,
+          "max": 0.9309947490692139
+        },
+        {
+          "name": "decoder_1.se",
+          "mean": 0.4692780375480652,
+          "min": 0.11144393682479858,
+          "max": 0.8936991691589355
+        }
+      ]
+    },
+    {
+      "model_id": "segformerb3-rgb-s42",
+      "checkpoint_sha256": "7a6a7b34701e58d25ea0761e4ef8a657de8081e7b3c325520c1db5b40ad696fa",
+      "loss": 0.15292558073997498,
+      "explicit_focal_loss": 0.15292558073997498,
+      "labelled_pixels": 436918,
+      "softmax_matches": true,
+      "dropout": [],
+      "gates": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "architecture": "UNet",
+  "seed": 42,
+  "total_optimizer_steps": 1,
+  "budget_epoch": 0.000423728813559322,
+  "crops_seen": 32,
+  "source_exposures_cumulative": 32,
+  "unique_training_sources_seen": 31,
+  "runtime_seconds": 2.641063800001575,
+  "best_checkpoints": {
+    "best_val_loss": {
+      "value": 0.1722130472111106,
+      "global_step": 1,
+      "budget_epoch": 0.000423728813559322,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight6\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42-preflight6\\checkpoints\\best_val_loss.pth",
+      "sha256": "5e1e95499a2d82a6ebf7d00132792e91c3f50688a36a3e76c80245d1e4596cef"
+    },
+    "best_val_forest_iou": {
+      "value": 0.2540034814351625,
+      "global_step": 1,
+      "budget_epoch": 0.000423728813559322,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight6\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42-preflight6\\checkpoints\\best_val_forest_iou.pth",
+      "sha256": "8abfe22cfcaac5b240c8f2ec62e40fa5748538c7b49bb33f55067c7ed6c421fc"
+    },
+    "best_val_miou": {
+      "value": 0.2700639045319599,
+      "global_step": 1,
+      "budget_epoch": 0.000423728813559322,
+      "path": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight6\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42-preflight6\\checkpoints\\best_val_miou.pth",
+      "sha256": "b6c9ff3f1ee13c69a41ebab3deced150c310683d006231f834f236f835682798"
+    }
+  },
+  "last_checkpoint": "C:\\Users\\Huzaifa Jawad\\projects\\personal\\RemoteSensing\\AI-ForestWatch\\AI-ForestWatch\\Ablations\\Sampling-Strategy\\experiment-A-early-step\\vanilla-unet-ms-s42-preflight6\\artifacts\\models\\ExperimentA_Landsat8_UNet_MS_v3\\UNet\\vanilla-unet-ms-s42-preflight6\\model_last.pth",
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "validation_schedule": [
+    1
+  ],
+  "validation_population": "unique source pixels, full validation tiles",
+  "rng_preserved_during_validation": true,
+  "test_status": "not_run_pending_final_selection"
+}

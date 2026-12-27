@@ -1,0 +1,72 @@
+{
+  "status": "frozen from validation before any new test evaluation",
+  "selected_job": "weighting-W1",
+  "selected_config_sha256": "42da62337d761d30d095c566bd42698dff373e3c414e3dfb039a40191db965c5",
+  "optimizer": {
+    "type": "AdamW",
+    "args": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    }
+  },
+  "lr_scheduler": {
+    "type": "CosineAnnealingLR",
+    "args": {
+      "T_max": 60,
+      "eta_min": 1e-06
+    }
+  },
+  "class_weights": [
+    10.0,
+    16.015226643744583
+  ],
+  "loss": "corrected focal loss on logits",
+  "gamma": 2,
+  "weighting": "W1",
+  "batch_size": 32,
+  "dropout": 0.6,
+  "grad_clip_max_norm": 0.5,
+  "seed": 42,
+  "patience": 10,
+  "max_epochs": 60,
+  "sampling": "fixed dense stride-8 grid, 256 crops/tile",
+  "augmentation": "Existing A1 paired flips",
+  "precision": "fp32",
+  "normalization": {
+    "data_dir": "Data/train/training_2015_pickled_data_18bands",
+    "data_split_lists_path": "Data/train/temp_split_18bands",
+    "batch_size": 32,
+    "model_input_size": 128,
+    "bands": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "num_classes": 2,
+    "one_hot": true,
+    "split_manifest": "config/protocol_v3/artifacts/small/split.json",
+    "split_manifest_sha256": "a3e3f43bad7d3d94e17073d0b1581b9c429f3030c707b51fce669793d41ee2f1",
+    "normalization_path": "config/protocol_v3/artifacts/small/normalization.json",
+    "normalization_sha256": "5835d8c93a1904ebe06d81ce00058d5f23bf3f5bc930d717e4168dabf676f0be",
+    "input_clip": 10.0,
+    "num_workers": 0
+  },
+  "checkpoint_rule": "min val_loss",
+  "apply_to": "All UNet-family architectures; set dropout explicitly to 0.6",
+  "evidence_limit": "One seed; numerical validation gains are exploratory, not a statistical significance claim"
+}

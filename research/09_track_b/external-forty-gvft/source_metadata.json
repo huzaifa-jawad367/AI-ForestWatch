@@ -1,0 +1,253 @@
+{
+  "files": [
+    {
+      "id": 67011833,
+      "name": "gvft_v0p6_forty_v1_2020.csv",
+      "size": 921504,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/67011833",
+      "supplied_md5": "30445735da90201df7d178f867fe40d9",
+      "computed_md5": "30445735da90201df7d178f867fe40d9",
+      "mimetype": "text/csv"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 21078431,
+      "full_name": "Maxim Neumann",
+      "first_name": "Maxim",
+      "last_name": "Neumann",
+      "is_active": true,
+      "url_name": "Maxim_Neumann",
+      "orcid_id": "0000-0002-1967-318X"
+    },
+    {
+      "id": 21191229,
+      "full_name": "Anton Raichuk",
+      "first_name": "Anton",
+      "last_name": "Raichuk",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0009-0000-4700-0815"
+    },
+    {
+      "id": 8017241,
+      "full_name": "Myroslava Lesiv",
+      "first_name": "Myroslava",
+      "last_name": "Lesiv",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-9846-3342"
+    },
+    {
+      "id": 1360020,
+      "full_name": "Ivelina Georgieva",
+      "first_name": "Ivelina",
+      "last_name": "Georgieva",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 7390665,
+      "full_name": "Maria Shchepashchenko",
+      "first_name": "Maria",
+      "last_name": "Shchepashchenko",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 6957725,
+      "full_name": "Steffen Fritz",
+      "first_name": "Steffen",
+      "last_name": "Fritz",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "Research Institution(s)",
+      "value": "Google DeepMind, International Institute for Applied Systems Analysis",
+      "settings": {
+        "validations": {
+          "min_length": 1,
+          "max_length": 250
+        },
+        "placeholder": "List research organization affiliations"
+      },
+      "field_type": "text",
+      "order": null,
+      "is_mandatory": false
+    },
+    {
+      "name": "Contact email",
+      "value": "maximneumann@google.com",
+      "settings": {
+        "placeholder": "Add a contact email address for questions about this work"
+      },
+      "field_type": "email",
+      "order": null,
+      "is_mandatory": false
+    },
+    {
+      "name": "Associated Preprint DOI",
+      "value": [],
+      "settings": {
+        "placeholder": "Link to the DOI of an associated preprint if applicable",
+        "is_multiple": false
+      },
+      "field_type": "url",
+      "order": null,
+      "is_mandatory": false
+    },
+    {
+      "name": "I confirm there is no human personally identifiable information in the files or description shared",
+      "value": [
+        "Yes"
+      ],
+      "settings": {
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "Make a selection",
+        "is_multiple": false
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    },
+    {
+      "name": "I confirm the files and description shared may be publicly distributed under the license selected",
+      "value": [
+        "Yes"
+      ],
+      "settings": {
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "Make a selection",
+        "is_multiple": false
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    },
+    {
+      "name": "Competing Interest Statement",
+      "value": "",
+      "settings": {
+        "validations": {
+          "min_length": 1,
+          "max_length": 2000
+        },
+        "placeholder": "Describe commercial support or authors' competing interests"
+      },
+      "field_type": "textarea",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://plus.figshare.com/articles/dataset/Global_Validation_of_Forest_Types_GVFT_2020/33093404",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\"><b>Summary</b></p><p dir=\"ltr\">The Global Validation of Forest Types (GVFT) dataset v0.6 provides 9,100 globally distributed validation sample sites for the Forest Typology (ForTy) v1 map for the year 2020. Of these, 8,190 sites have been fully resolved through expert consensus and are used for all accuracy reporting in the companion manuscript. The remaining sites include 738 samples pending consensus resolution and 172 samples marked as uncertain due to insufficient satellite imagery or inherent land-use complexity. The dataset was collected using IIASA's Geo-Wiki platform through a structured expert annotation campaign.</p><p dir=\"ltr\"><b>Sampling Design</b></p><p dir=\"ltr\">A global stratified random sampling design was adopted with seven preliminary map-based strata to ensure coverage of rare classes: the six Forest Typology classes (1=Primary Forest, 2=Naturally Regenerating Forest, 3=Planted Forest, 4=Plantation Forest, 5=Tree Crops and Agroforestry, 6=Other Land) plus a seventh Potential Forest stratum. Exactly 1,300 sample sites were randomly distributed per stratum, totaling 9,100 sites.</p><p dir=\"ltr\">Two trained experts independently evaluated each site using very high resolution imagery, contextual geospatial layers, and long-term satellite time series (Google Earth, Sentinel-2, Landsat). Disagreements were resolved through structured consensus meetings.</p><p dir=\"ltr\"><b>Technical Specifications</b></p><ul><li>Total samples: 9,100 (1,300 per stratum)</li><li>Resolved samples (v0.6): 8,190 (expert consensus reached)</li><li>Unresolved samples (v0.6): 738 (pending consensus)</li><li>Uncertain samples (v0.6): 172 (labeled \"not sure\" by at least one expert)</li><li>Spatial scope: Global land areas (latitude range: 55°S to 82°N)</li><li>Spatial resolution: 10 meters</li><li>Temporal scope: Expert interpretation for the year 2020</li><li>Data format: Comma-separated values (CSV), UTF-8 encoded</li><li>File size: ~900 KB</li><li>Version: 0.6</li></ul><p dir=\"ltr\"><b>Column Descriptions</b></p><table><tr><th><p dir=\"ltr\">Column     </p></th><th><p dir=\"ltr\">Type</p></th><th><p dir=\"ltr\">Description</p></th></tr><tr><td><p dir=\"ltr\">sampleid</p></td><td><p dir=\"ltr\">Integer</p></td><td><p dir=\"ltr\">Unique sample site identifier</p></td></tr><tr><td><p dir=\"ltr\">lat</p></td><td><p dir=\"ltr\">Float</p></td><td><p dir=\"ltr\">WGS84 latitude of sample center (decimal degrees)</p></td></tr><tr><td><p dir=\"ltr\">lon</p></td><td><p dir=\"ltr\">Float</p></td><td><p dir=\"ltr\">WGS84 longitude of sample center (decimal degrees)</p></td></tr><tr><td><p dir=\"ltr\">strata</p></td><td><p dir=\"ltr\">Integer (1–7)</p></td><td><p dir=\"ltr\">Sampling stratum: 1=Primary Forest, 2=Naturally Regenerating Forest, 3=Planted Forest, 4=Plantation Forest, 5=Tree Crops and Agroforestry, 6=Other Land, 7=Potential Forest</p></td></tr><tr><td><p dir=\"ltr\">ann1</p></td><td><p dir=\"ltr\">Integer (0–6)</p></td><td><p dir=\"ltr\">Expert 1 annotation. Class 1–6 for annotated samples; 0 indicates \"not sure\"</p></td></tr><tr><td><p dir=\"ltr\">ann2</p></td><td><p dir=\"ltr\">Integer (0–6)</p></td><td><p dir=\"ltr\">Expert 2 annotation. Class 1–6 for annotated samples; 0 indicates \"not sure\"</p></td></tr><tr><td><p dir=\"ltr\">unsure</p></td><td><p dir=\"ltr\">Boolean</p></td><td><p dir=\"ltr\">True if at least one expert labeled the site \"not sure\"</p></td></tr><tr><td><p dir=\"ltr\">unresolved</p></td><td><p dir=\"ltr\">Boolean</p></td><td><p dir=\"ltr\">True if the two experts disagreed and consensus has not yet been reached</p></td></tr><tr><td><p dir=\"ltr\">pred_v1_2020</p></td><td><p dir=\"ltr\">Integer (1–6)</p></td><td><p dir=\"ltr\">Forest Typology v1 predicted class at the sample location (argmax of probability scores)</p></td></tr><tr><td><p dir=\"ltr\">s1_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 1 (Primary Forest)</p></td></tr><tr><td><p dir=\"ltr\">s2_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 2 (Naturally Regenerating Forest)</p></td></tr><tr><td><p dir=\"ltr\">s3_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 3 (Planted Forest)</p></td></tr><tr><td><p dir=\"ltr\">s4_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 4 (Plantation Forest)</p></td></tr><tr><td><p dir=\"ltr\">s5_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 5 (Tree Crops and Agroforestry)</p></td></tr><tr><td><p dir=\"ltr\">s6_v1_2020</p></td><td><p dir=\"ltr\">Float (0–1)</p></td><td><p dir=\"ltr\">Forest Typology v1 model probability score for Class 6 (Other Land)</p></td></tr></table><p dir=\"ltr\"><b>Usage Notes</b></p><p dir=\"ltr\">For all resolved samples (unsure=False, unresolved=False), ann1 and ann2 are identical and represent the expert consensus label. For unresolved samples, ann1 and ann2 reflect the two experts' independent, disagreeing annotations. For uncertain samples, at least one annotation is 0 (not sure).</p><p dir=\"ltr\">The scores (s1–s6) are relative confidence scores from the Forest Typology v1 model and sum to 1.0 for each sample. The predicted class (pred_v1_2020) corresponds to the argmax of these scores.</p><p dir=\"ltr\"><b>Version History</b></p><ul><li>v0.6 (2026): Initial public release with 8,190 resolved consensus samples. 738 unresolved and 172 uncertain samples are included with metadata but without consensus labels. Future versions will incorporate additional resolved samples as the consensus campaign progresses.</li></ul><p dir=\"ltr\"><b>Related Datasets</b></p><ul><li>Forest Typology 2020 (v1) — probability maps: <a href=\"https://doi.org/10.25452/figshare.plus.32288616\" target=\"_blank\">https://doi.org/10.25452/figshare.plus.32288616</a></li><li>Forest Typology 2020 (v1) — classification layer: <a href=\"https://doi.org/10.25452/figshare.plus.32301177\" target=\"_blank\">https://doi.org/10.25452/figshare.plus.32301177</a></li></ul><p><br></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 921504,
+  "created_date": "2026-07-27T21:02:35Z",
+  "modified_date": "2026-07-27T21:02:36Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "Forest types",
+    "EUDR",
+    "Land Cover Mapping"
+  ],
+  "keywords": [
+    "Forest types",
+    "EUDR",
+    "Land Cover Mapping"
+  ],
+  "categories": [
+    {
+      "id": 24235,
+      "title": "Terrestrial ecology",
+      "parent_id": 24211,
+      "path": "/24130/24211/24235",
+      "source_id": "310308",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 24019,
+      "title": "Forest ecosystems",
+      "parent_id": 24010,
+      "path": "/23812/24010/24019",
+      "source_id": "300703",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 24031,
+      "title": "Forestry management and environment",
+      "parent_id": 24010,
+      "path": "/23812/24010/24031",
+      "source_id": "300707",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [
+    "https://doi.org/10.31223/X58R27"
+  ],
+  "has_linked_file": false,
+  "citation": "Neumann, Maxim; Raichuk, Anton; Lesiv, Myroslava; Georgieva, Ivelina; Shchepashchenko, Maria; Fritz, Steffen (2026). Global Validation of Forest Types (GVFT) 2020. Figshare+. Dataset. https://doi.org/10.25452/figshare.plus.33093404.v1",
+  "related_materials": [
+    {
+      "id": 283545146,
+      "identifier": "10.31223/X58R27",
+      "title": "Global forest typology at 10-meter resolution for forest and land-use monitoring",
+      "relation": "IsSupplementTo",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.31223/X58R27"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 33093404,
+  "title": "Global Validation of Forest Types (GVFT) 2020",
+  "doi": "10.25452/figshare.plus.33093404.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/33093404",
+  "published_date": "2026-07-27T21:02:35Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 36075,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/33093404",
+  "url_public_api": "https://api.figshare.com/v2/articles/33093404",
+  "url_private_html": "https://figshare.com/account/articles/33093404",
+  "url_public_html": "https://plus.figshare.com/articles/dataset/Global_Validation_of_Forest_Types_GVFT_2020/33093404",
+  "timeline": {
+    "posted": "2026-07-27T21:02:35"
+  },
+  "resource_title": "Global forest typology at 10-meter resolution for forest and land-use monitoring",
+  "resource_doi": "10.31223/X58R27"
+}

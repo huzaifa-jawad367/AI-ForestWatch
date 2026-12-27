@@ -1,0 +1,76 @@
+{
+  "identity": "70cc031050aa8b9bfe7f54db4a8baa5c5a57fc05423e5a665e668fae11e52e3a",
+  "complete": true,
+  "best_epoch": 6,
+  "best_validation_loss": 0.8911211637483127,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.244736631711324,
+      "validation_loss": 1.1742665076601333,
+      "seconds": 0.06985900000290712
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0341228473754156,
+      "validation_loss": 0.9683230242867401,
+      "seconds": 0.06930190000275616
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9144509945596967,
+      "validation_loss": 0.9274079298627549,
+      "seconds": 0.0701788000005763
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.915702433813186,
+      "validation_loss": 0.9245028314383134,
+      "seconds": 0.06732850000116741
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8255472126461211,
+      "validation_loss": 0.923107625781626,
+      "seconds": 0.0671100999970804
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.796042243639628,
+      "validation_loss": 0.8911211637483127,
+      "seconds": 0.06678139999712585
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7387453970454988,
+      "validation_loss": 0.9001084868458734,
+      "seconds": 0.06714530000317609
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7293387254079183,
+      "validation_loss": 0.9315540660982546,
+      "seconds": 0.06748130000050878
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7319582643963042,
+      "validation_loss": 0.9223370983980704,
+      "seconds": 0.06809600000269711
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7013541374887738,
+      "validation_loss": 0.8987642284752666,
+      "seconds": 0.06673510000109673
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6649907855760484,
+      "validation_loss": 0.9143549678982168,
+      "seconds": 0.06881969999813009
+    }
+  ],
+  "peak_mib": 185.8,
+  "best_sha256": "007461e51066afe69afda76bbb66f3f3b1734f1d0233040e739cdc197d0ab1f8"
+}

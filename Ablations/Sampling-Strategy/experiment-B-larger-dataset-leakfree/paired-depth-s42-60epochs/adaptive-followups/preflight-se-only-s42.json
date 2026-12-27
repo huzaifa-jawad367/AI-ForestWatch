@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "variant": "se-only-s42",
+  "batch_size": 32,
+  "precision": "fp32",
+  "backward_and_validation": true,
+  "shared_initialization": true,
+  "canonical_sha256": "fe3580dbfcf201ffe0ee319aad0a57b2c2db5802296ce479f32b2a2e9652f1f2"
+}

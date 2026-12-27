@@ -1,0 +1,15 @@
+{
+  "status": "running",
+  "job": {
+    "architecture": "UNet",
+    "modality": "RGB",
+    "seed": 123,
+    "run_id": "unet-rgb-s123"
+  },
+  "smoke": false,
+  "pid": 34336,
+  "global_step": 14800,
+  "budget_epoch": 31.827956989247312,
+  "elapsed_seconds": 2553.734281900004,
+  "bad_validation_epochs": 5
+}

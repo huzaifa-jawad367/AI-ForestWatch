@@ -1,0 +1,25 @@
+split,region,source_id,baseline_f1,selection
+train,karak,karak_2015_1.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+train,karak,karak_2015_63.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+train,hangu,hangu_2015_19.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+train,hangu,hangu_2015_10.pkl,0.01373283395755306,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+train,kohistan,kohistan_2015_1.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+train,kohistan,kohistan_2015_76.pkl,0.6242990654205607,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_30.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_45.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_64.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_10.pkl,0.09182209469153516,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_38.pkl,0.098806860551827,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,karak,karak_2015_7.pkl,0.33841524573721166,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_18.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_30.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_37.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_4.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_1.pkl,0.07585139318885449,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,hangu,hangu_2015_25.pkl,0.33973203792211865,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_102.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_7.pkl,nan,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_117.pkl,0.4118598382749326,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_178.pkl,0.7588111093064804,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_144.pkl,0.7969400489668379,training worst/median or complete difficult validation group; Kohistan stratified F1 control
+val,kohistan,kohistan_2015_160.pkl,0.9212398416864278,training worst/median or complete difficult validation group; Kohistan stratified F1 control
