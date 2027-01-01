@@ -408,6 +408,24 @@ class Trainer(BaseTrainer):
             elif metric == 'classification_report':
                 self.tb_writer.add_text(tag, f"Epoch {epoch}\n```\n{value}\n```", epoch)
         
+        # Keep the upstream dashboard tags, using the protocol's masked epoch metrics.
+        upstream_metrics = {
+            'F1_Score': 'f1_score',
+            'Precision': 'precision',
+            'Recall': 'recall',
+            'Accuracy': 'accuracy',
+        }
+        for prefix, label in (('', 'Train'), ('val_', 'Val')):
+            for suffix, name in (('Class_0', 'iou_non_forest'),
+                                 ('Class_1', 'iou_forest'), ('Mean', 'mean_iou')):
+                value = log.get(prefix + name)
+                if isinstance(value, (int, float)):
+                    self.tb_writer.add_scalar(f'IoU/{label}_{suffix}', value, epoch)
+            for tag, name in upstream_metrics.items():
+                value = log.get(prefix + name)
+                if isinstance(value, (int, float)):
+                    self.tb_writer.add_scalar(f'{tag}/{label}', value, epoch)
+
         # Log learning rate if available
         if self.lr_scheduler is not None:
             self.tb_writer.add_scalar('train/learning_rate',
